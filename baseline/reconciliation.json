@@ -1,0 +1,1290 @@
+[
+  {
+    "name": "Gmail Light",
+    "url": "https://mail.google.com/mail/u/0/h/",
+    "category": "Email (Lite)",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Basic HTML ritirato nel 2024; conservare Gmail ufficiale, gli altri endpoint storici non sono verificati."
+  },
+  {
+    "name": "Gmail Mobile Light",
+    "url": "https://mail.google.com/mail/u/0/x/",
+    "category": "Email (Lite)",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Basic HTML ritirato nel 2024; conservare Gmail ufficiale, gli altri endpoint storici non sono verificati."
+  },
+  {
+    "name": "Gmail Mobile",
+    "url": "https://mail.google.com/mail/mu/",
+    "category": "Email (Lite)",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Basic HTML ritirato nel 2024; conservare Gmail ufficiale, gli altri endpoint storici non sono verificati."
+  },
+  {
+    "name": "Yahoo Light",
+    "url": "https://mail.yahoo.com/b/",
+    "category": "Email (Lite)",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Vecchi endpoint email non verificati: non ripristinare per login; usare Yahoo ufficiale."
+  },
+  {
+    "name": "Yahoo Mobile",
+    "url": "https://mail.yahoo.com/m/folders/1?reason=mobile&.src=ym",
+    "category": "Email (Lite)",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Vecchi endpoint email non verificati: non ripristinare per login; usare Yahoo ufficiale."
+  },
+  {
+    "name": "Yahoo Mobile Light",
+    "url": "https://mail.yahoo.com/mb/?.src=ym&reason=myc",
+    "category": "Email (Lite)",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Vecchi endpoint email non verificati: non ripristinare per login; usare Yahoo ufficiale."
+  },
+  {
+    "name": "Facebook Basic",
+    "url": "https://mbasic.facebook.com/",
+    "category": "Social – Frontend Alternativi",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Endpoint storico non verificato; mantenere Facebook Mobile ufficiale."
+  },
+  {
+    "name": "Twitter – Nitter (Lite)",
+    "url": "https://nitter.net/",
+    "category": "Social – Frontend Alternativi",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Sospensioni riportate nel 2026; stato non confermato. Non ripristinare automaticamente."
+  },
+  {
+    "name": "Mastodon – Pinafore (Lite)",
+    "url": "https://pinafore.social/",
+    "category": "Social – Frontend Alternativi",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Istanza o frontend storico non verificato; preferire le alternative/indici della 2.0. Non dichiarato morto."
+  },
+  {
+    "name": "Reddit – Teddit",
+    "url": "https://teddit.net/",
+    "category": "Social – Frontend Alternativi",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Istanza o frontend storico non verificato; preferire le alternative/indici della 2.0. Non dichiarato morto."
+  },
+  {
+    "name": "Reddit – Kddit",
+    "url": "https://kddit.kalli.st/",
+    "category": "Social – Frontend Alternativi",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Istanza o frontend storico non verificato; preferire le alternative/indici della 2.0. Non dichiarato morto."
+  },
+  {
+    "name": "Reddit – Eddrit",
+    "url": "https://eddrit.com/",
+    "category": "Social – Frontend Alternativi",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Istanza o frontend storico non verificato; preferire le alternative/indici della 2.0. Non dichiarato morto."
+  },
+  {
+    "name": "Reddit – Troddit",
+    "url": "https://www.troddit.com/",
+    "category": "Social – Frontend Alternativi",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Istanza o frontend storico non verificato; preferire le alternative/indici della 2.0. Non dichiarato morto."
+  },
+  {
+    "name": "Reddit – Old (Lite)",
+    "url": "https://old.reddit.com/",
+    "category": "Social – Frontend Alternativi",
+    "decision": "maintained",
+    "target_id": "b071",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Telegram – HTML Ultralite",
+    "url": "https://mp.nnchan.ru/",
+    "category": "Social – Frontend Alternativi",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Endpoint storico non verificato, assente nella 2.0; conservato per eventuale recupero, non riproposto come operativo."
+  },
+  {
+    "name": "Redlib (Reddit ultralight)",
+    "url": "https://redlib.frontendfriendly.site/",
+    "category": "Nuovi frontend Reddit",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Istanza o frontend storico non verificato; preferire le alternative/indici della 2.0. Non dichiarato morto."
+  },
+  {
+    "name": "Libreddit (se attivo)",
+    "url": "https://lr.riverside.rocks/",
+    "category": "Nuovi frontend Reddit",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Istanza o frontend storico non verificato; preferire le alternative/indici della 2.0. Non dichiarato morto."
+  },
+  {
+    "name": "ProxiTok",
+    "url": "https://proxitok.pabloferreiro.es/",
+    "category": "TikTok – Alternative Lite",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Istanza o frontend storico non verificato; preferire le alternative/indici della 2.0. Non dichiarato morto."
+  },
+  {
+    "name": "Invidious (YouTube Lite)",
+    "url": "https://yewtu.be/",
+    "category": "YouTube – Frontend ultra-light",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Istanza o frontend storico non verificato; preferire le alternative/indici della 2.0. Non dichiarato morto."
+  },
+  {
+    "name": "Piped (YouTube Lite)",
+    "url": "https://piped.video/",
+    "category": "YouTube – Frontend ultra-light",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Istanza o frontend storico non verificato; preferire le alternative/indici della 2.0. Non dichiarato morto."
+  },
+  {
+    "name": "CloudTube (senza JS)",
+    "url": "https://tube.cadence.moe/",
+    "category": "YouTube – Frontend ultra-light",
+    "decision": "maintained",
+    "target_id": "b075",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Poketube",
+    "url": "https://poketube.fun/",
+    "category": "YouTube – Frontend ultra-light",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Istanza o frontend storico non verificato; preferire le alternative/indici della 2.0. Non dichiarato morto."
+  },
+  {
+    "name": "Hyperpipe – YouTube Music Lite",
+    "url": "https://hyperpipe.surge.sh/",
+    "category": "YouTube – Frontend ultra-light",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Istanza o frontend storico non verificato; preferire le alternative/indici della 2.0. Non dichiarato morto."
+  },
+  {
+    "name": "PeerTube – SimpleerTube",
+    "url": "https://simpleertube.esmailelbob.xyz/",
+    "category": "YouTube – Frontend ultra-light",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Istanza o frontend storico non verificato; preferire le alternative/indici della 2.0. Non dichiarato morto."
+  },
+  {
+    "name": "DuckDuckGo Lite",
+    "url": "https://lite.duckduckgo.com/",
+    "category": "Motori di ricerca – Lite / Privacy",
+    "decision": "maintained",
+    "target_id": "b005",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "4get (Meta search)",
+    "url": "https://4get.ca/",
+    "category": "Motori di ricerca – Lite / Privacy",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Lista istanze già presente nella 2.0; evitare dipendenza da singola istanza."
+  },
+  {
+    "name": "Araa",
+    "url": "https://tailsx.com/",
+    "category": "Motori di ricerca – Lite / Privacy",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Istanza o frontend storico non verificato; preferire le alternative/indici della 2.0. Non dichiarato morto."
+  },
+  {
+    "name": "Whoogle",
+    "url": "https://search.garudalinux.org/",
+    "category": "Motori di ricerca – Lite / Privacy",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Progetto terminato il 24 luglio 2026 e repository archiviato il 14 agosto. Fonte https://github.com/benbusby/whoogle-search/blob/main/README.md. Non ripristinare."
+  },
+  {
+    "name": "SearXNG – ricerca decentralizzata",
+    "url": "https://searx.space/",
+    "category": "Motori di ricerca – Lite / Privacy",
+    "decision": "maintained",
+    "target_id": "b010",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "LibreX – ricerca ultralight",
+    "url": "https://librex.be/",
+    "category": "Motori di ricerca – Lite / Privacy",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Istanza o frontend storico non verificato; preferire le alternative/indici della 2.0. Non dichiarato morto."
+  },
+  {
+    "name": "Wiby – motore “old web”",
+    "url": "https://wiby.me/",
+    "category": "Motori di ricerca – Lite / Privacy",
+    "decision": "maintained",
+    "target_id": "b012",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Marginalia – ricerca web testuale",
+    "url": "https://search.marginalia.nu/",
+    "category": "Motori di ricerca – Lite / Privacy",
+    "decision": "maintained",
+    "target_id": "b006",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Google News – 68k",
+    "url": "https://68k.news/",
+    "category": "Notizie – Text-only / Lite",
+    "decision": "maintained",
+    "target_id": "b022",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Textise (solo testo)",
+    "url": "https://www.textise.net/",
+    "category": "Notizie – Text-only / Lite",
+    "decision": "maintained",
+    "target_id": "b018",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Slashdot – Lite",
+    "url": "https://alterslash.org/",
+    "category": "Notizie – Text-only / Lite",
+    "decision": "maintained",
+    "target_id": "b026",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "HackerNews – HackerWeb",
+    "url": "https://hackerweb.app/",
+    "category": "Notizie – Text-only / Lite",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Endpoint storico non verificato, assente nella 2.0; conservato per eventuale recupero, non riproposto come operativo."
+  },
+  {
+    "name": "HckrNews",
+    "url": "https://www.hckrnws.com/",
+    "category": "Notizie – Text-only / Lite",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Endpoint storico non verificato, assente nella 2.0; conservato per eventuale recupero, non riproposto come operativo."
+  },
+  {
+    "name": "Gutenberg Mobile",
+    "url": "http://m.gutenberg.org/",
+    "category": "Notizie – Text-only / Lite",
+    "decision": "equivalent",
+    "target_id": "b030",
+    "reason": "Stesso servizio, endpoint aggiornato nella 2.0; equivalenza editoriale, redirect non verificato."
+  },
+  {
+    "name": "Televideo – Solo testo",
+    "url": "https://www.televideo.rai.it/televideo/pub/solotesto.jsp",
+    "category": "Notizie – Text-only / Lite",
+    "decision": "maintained",
+    "target_id": "b027",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "CNN Lite",
+    "url": "https://lite.cnn.com/",
+    "category": "Notizie – Text-only / Lite",
+    "decision": "maintained",
+    "target_id": "b021",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "NPR – Text-only",
+    "url": "https://text.npr.org/",
+    "category": "Notizie – Text-only / Lite",
+    "decision": "maintained",
+    "target_id": "b025",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "AP News Tiny",
+    "url": "https://apnews.com/hub/apf-news?format=tiny",
+    "category": "Notizie – Text-only / Lite",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Endpoint storico non verificato, assente nella 2.0; conservato per eventuale recupero, non riproposto come operativo."
+  },
+  {
+    "name": "Wttr.in – Testuale",
+    "url": "https://wttr.in/rimini?lang=it&0",
+    "category": "Meteo – Text based",
+    "decision": "maintained",
+    "target_id": "b046",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Wttr – Immagine",
+    "url": "https://wttr.in/rimini.png?lang=it&0p",
+    "category": "Meteo – Text based",
+    "decision": "restored",
+    "target_id": "b191",
+    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+  },
+  {
+    "name": "Wttr – Help",
+    "url": "https://wttr.in/:help",
+    "category": "Meteo – Text based",
+    "decision": "restored",
+    "target_id": "b192",
+    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+  },
+  {
+    "name": "Foreca Mobile",
+    "url": "https://foreca.mobi/",
+    "category": "Meteo – Text based",
+    "decision": "maintained",
+    "target_id": "b043",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "MeteoAM",
+    "url": "https://www.meteoam.it/",
+    "category": "Meteo – Text based",
+    "decision": "equivalent",
+    "target_id": "b044",
+    "reason": "Stesso servizio, endpoint aggiornato nella 2.0; equivalenza editoriale, redirect non verificato."
+  },
+  {
+    "name": "OpenWeatherMap",
+    "url": "https://openweathermap.org/",
+    "category": "Meteo – Text based",
+    "decision": "restored",
+    "target_id": "b193",
+    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+  },
+  {
+    "name": "Lingva (Google Translate Lite)",
+    "url": "https://lingva.ml/",
+    "category": "Traduzione – Frontend alternativi",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Istanza o frontend storico non verificato; preferire le alternative/indici della 2.0. Non dichiarato morto."
+  },
+  {
+    "name": "SimplyTranslate",
+    "url": "https://simplytranslate.org/",
+    "category": "Traduzione – Frontend alternativi",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Istanza o frontend storico non verificato; preferire le alternative/indici della 2.0. Non dichiarato morto."
+  },
+  {
+    "name": "Google Maps – Indicazioni testuali",
+    "url": "https://gdir.telae.net/",
+    "category": "Mappe – Testuali / Lite",
+    "decision": "maintained",
+    "target_id": "b052",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Viaggiatreno",
+    "url": "http://www.viaggiatreno.it/",
+    "category": "Mappe – Testuali / Lite",
+    "decision": "equivalent",
+    "target_id": "b061",
+    "reason": "Stesso servizio, endpoint aggiornato nella 2.0; equivalenza editoriale, redirect non verificato."
+  },
+  {
+    "name": "OSM (classico, non leggerissimo)",
+    "url": "https://openstreetmap.org/",
+    "category": "Mappe – Testuali / Lite",
+    "decision": "equivalent",
+    "target_id": "b148",
+    "reason": "Stesso servizio, endpoint aggiornato nella 2.0; equivalenza editoriale, redirect non verificato."
+  },
+  {
+    "name": "Qwant Maps (medio-lievi)",
+    "url": "https://maps.qwant.com/",
+    "category": "Mappe – Testuali / Lite",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Endpoint storico non verificato, assente nella 2.0; conservato per eventuale recupero, non riproposto come operativo."
+  },
+  {
+    "name": "Rimgo (Imgur Lite)",
+    "url": "https://rimgo.totaldarkness.net/",
+    "category": "Immagini – Frontend leggeri",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Istanza o frontend storico non verificato; preferire le alternative/indici della 2.0. Non dichiarato morto."
+  },
+  {
+    "name": "Gmail",
+    "url": "https://mail.google.com/",
+    "category": "Email",
+    "decision": "maintained",
+    "target_id": "b079",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Libero",
+    "url": "https://mail.libero.it/",
+    "category": "Email",
+    "decision": "maintained",
+    "target_id": "b080",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Outlook",
+    "url": "https://outlook.live.com/",
+    "category": "Email",
+    "decision": "maintained",
+    "target_id": "b081",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "ProtonMail",
+    "url": "https://mail.protonmail.com/",
+    "category": "Email",
+    "decision": "equivalent",
+    "target_id": "b082",
+    "reason": "Stesso servizio, endpoint aggiornato nella 2.0; equivalenza editoriale, redirect non verificato."
+  },
+  {
+    "name": "Yahoo",
+    "url": "https://mail.yahoo.com/",
+    "category": "Email",
+    "decision": "maintained",
+    "target_id": "b084",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Binternet",
+    "url": "https://binternet.ahwx.org/",
+    "category": "Social",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Istanza o frontend storico non verificato; preferire le alternative/indici della 2.0. Non dichiarato morto."
+  },
+  {
+    "name": "Facebook Mobile",
+    "url": "https://m.facebook.com/",
+    "category": "Social",
+    "decision": "maintained",
+    "target_id": "b086",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Fosstodon",
+    "url": "https://fosstodon.org/",
+    "category": "Social",
+    "decision": "maintained",
+    "target_id": "b087",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Instagram",
+    "url": "https://www.instagram.com/",
+    "category": "Social",
+    "decision": "maintained",
+    "target_id": "b088",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "LinkedIn",
+    "url": "https://www.linkedin.com/",
+    "category": "Social",
+    "decision": "maintained",
+    "target_id": "b090",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Reddit",
+    "url": "https://reddit.com/",
+    "category": "Social",
+    "decision": "equivalent",
+    "target_id": "b093",
+    "reason": "Stesso servizio, endpoint aggiornato nella 2.0; equivalenza editoriale, redirect non verificato."
+  },
+  {
+    "name": "Telegram Web",
+    "url": "https://web.telegram.org/",
+    "category": "Social",
+    "decision": "maintained",
+    "target_id": "b094",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Twitter / X",
+    "url": "https://twitter.com/",
+    "category": "Social",
+    "decision": "maintained",
+    "target_id": "b097",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "DropBox",
+    "url": "https://www.dropbox.com/",
+    "category": "Cloud Storage",
+    "decision": "maintained",
+    "target_id": "b098",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "FileTransfer",
+    "url": "https://filetransfer.io/",
+    "category": "Cloud Storage",
+    "decision": "restored",
+    "target_id": "b194",
+    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+  },
+  {
+    "name": "Google Calendar",
+    "url": "https://calendar.google.com/",
+    "category": "Cloud Storage",
+    "decision": "maintained",
+    "target_id": "b099",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Google Drive",
+    "url": "https://drive.google.com/",
+    "category": "Cloud Storage",
+    "decision": "maintained",
+    "target_id": "b100",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Google Foto",
+    "url": "http://photos.google.com/",
+    "category": "Cloud Storage",
+    "decision": "equivalent",
+    "target_id": "b101",
+    "reason": "Stesso servizio, endpoint aggiornato nella 2.0; equivalenza editoriale, redirect non verificato."
+  },
+  {
+    "name": "Google Keep",
+    "url": "https://keep.google.com/",
+    "category": "Cloud Storage",
+    "decision": "maintained",
+    "target_id": "b102",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "WeTransfer",
+    "url": "https://wetransfer.com/",
+    "category": "Cloud Storage",
+    "decision": "maintained",
+    "target_id": "b105",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Ansa",
+    "url": "https://www.ansa.it/",
+    "category": "Notizie – Standard",
+    "decision": "maintained",
+    "target_id": "b122",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "AskaNews",
+    "url": "https://www.askanews.it/",
+    "category": "Notizie – Standard",
+    "decision": "maintained",
+    "target_id": "b123",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Canali SAT",
+    "url": "http://canalisat.altervista.org/",
+    "category": "Notizie – Standard",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Endpoint storico non verificato, assente nella 2.0; conservato per eventuale recupero, non riproposto come operativo."
+  },
+  {
+    "name": "Euronews",
+    "url": "https://www.euronews.com/",
+    "category": "Notizie – Standard",
+    "decision": "maintained",
+    "target_id": "b124",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Google News",
+    "url": "https://news.google.com/",
+    "category": "Notizie – Standard",
+    "decision": "maintained",
+    "target_id": "b126",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Il Resto del Carlino",
+    "url": "https://www.ilrestodelcarlino.it/",
+    "category": "Notizie – Standard",
+    "decision": "maintained",
+    "target_id": "b127",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Il Sole 24 Ore",
+    "url": "https://www.ilsole24ore.com/",
+    "category": "Notizie – Standard",
+    "decision": "maintained",
+    "target_id": "b128",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "La Repubblica",
+    "url": "https://www.repubblica.it/",
+    "category": "Notizie – Standard",
+    "decision": "maintained",
+    "target_id": "b129",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "La Stampa",
+    "url": "https://www.lastampa.it/",
+    "category": "Notizie – Standard",
+    "decision": "maintained",
+    "target_id": "b130",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Rainews",
+    "url": "https://www.rainews.it/",
+    "category": "Notizie – Standard",
+    "decision": "maintained",
+    "target_id": "b132",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Slashdot",
+    "url": "https://slashdot.org/",
+    "category": "Notizie – Standard",
+    "decision": "maintained",
+    "target_id": "b133",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "TheOldReader",
+    "url": "https://theoldreader.com/",
+    "category": "Notizie – Standard",
+    "decision": "maintained",
+    "target_id": "b134",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "AccuWeather",
+    "url": "https://www.accuweather.com/",
+    "category": "Meteo",
+    "decision": "restored",
+    "target_id": "b195",
+    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+  },
+  {
+    "name": "ilMeteo",
+    "url": "https://www.ilmeteo.it/",
+    "category": "Meteo",
+    "decision": "restored",
+    "target_id": "b196",
+    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+  },
+  {
+    "name": "MSN Meteo",
+    "url": "https://www.msn.com/it-it/meteo",
+    "category": "Meteo",
+    "decision": "restored",
+    "target_id": "b197",
+    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+  },
+  {
+    "name": "Wunderground",
+    "url": "https://www.wunderground.com/",
+    "category": "Meteo",
+    "decision": "restored",
+    "target_id": "b198",
+    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+  },
+  {
+    "name": "Bing",
+    "url": "https://www.bing.com/",
+    "category": "Portali / Motori",
+    "decision": "maintained",
+    "target_id": "b002",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Ho Mobile",
+    "url": "https://www.ho-mobile.it/",
+    "category": "Portali / Motori",
+    "decision": "maintained",
+    "target_id": "b135",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "IFTTT",
+    "url": "https://ifttt.com/",
+    "category": "Portali / Motori",
+    "decision": "maintained",
+    "target_id": "b103",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Kena Mobile",
+    "url": "https://www.kenamobile.it/",
+    "category": "Portali / Motori",
+    "decision": "maintained",
+    "target_id": "b136",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Tiscali",
+    "url": "https://www.tiscali.it/",
+    "category": "Portali / Motori",
+    "decision": "maintained",
+    "target_id": "b137",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Virgilio",
+    "url": "http://www.virgilio.it/",
+    "category": "Portali / Motori",
+    "decision": "equivalent",
+    "target_id": "b138",
+    "reason": "Stesso servizio, endpoint aggiornato nella 2.0; equivalenza editoriale, redirect non verificato."
+  },
+  {
+    "name": "Yahoo Search",
+    "url": "https://it.search.yahoo.com/",
+    "category": "Portali / Motori",
+    "decision": "restored",
+    "target_id": "b199",
+    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+  },
+  {
+    "name": "Zapier",
+    "url": "https://zapier.com/",
+    "category": "Portali / Motori",
+    "decision": "maintained",
+    "target_id": "b107",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Autostrade",
+    "url": "https://www.autostrade.it/it/news",
+    "category": "Viaggi / Turismo",
+    "decision": "maintained",
+    "target_id": "b139",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "BlaBlaCar",
+    "url": "https://www.blablacar.it/",
+    "category": "Viaggi / Turismo",
+    "decision": "restored",
+    "target_id": "b200",
+    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+  },
+  {
+    "name": "Booking",
+    "url": "https://www.booking.com/",
+    "category": "Viaggi / Turismo",
+    "decision": "maintained",
+    "target_id": "b140",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Deepl",
+    "url": "https://www.deepl.com/",
+    "category": "Viaggi / Turismo",
+    "decision": "maintained",
+    "target_id": "b034",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "EasyJet",
+    "url": "https://www.easyjet.com/it/",
+    "category": "Viaggi / Turismo",
+    "decision": "maintained",
+    "target_id": "b141",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "EdenRed",
+    "url": "https://beneficiari.edenred.it/",
+    "category": "Viaggi / Turismo",
+    "decision": "maintained",
+    "target_id": "b181",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "EdenRed4You",
+    "url": "https://edenred4you.it/",
+    "category": "Viaggi / Turismo",
+    "decision": "restored",
+    "target_id": "b201",
+    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+  },
+  {
+    "name": "Europcar",
+    "url": "https://www.europcar.com/",
+    "category": "Viaggi / Turismo",
+    "decision": "restored",
+    "target_id": "b202",
+    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+  },
+  {
+    "name": "Exibart",
+    "url": "https://www.exibart.com/",
+    "category": "Viaggi / Turismo",
+    "decision": "maintained",
+    "target_id": "b164",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Flight Aware",
+    "url": "https://it.flightaware.com/",
+    "category": "Viaggi / Turismo",
+    "decision": "equivalent",
+    "target_id": "b142",
+    "reason": "Stesso servizio, endpoint aggiornato nella 2.0; equivalenza editoriale, redirect non verificato."
+  },
+  {
+    "name": "FlightStats",
+    "url": "https://www.flightstats.com/",
+    "category": "Viaggi / Turismo",
+    "decision": "restored",
+    "target_id": "b203",
+    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+  },
+  {
+    "name": "Google Maps",
+    "url": "https://www.google.com/maps/",
+    "category": "Viaggi / Turismo",
+    "decision": "maintained",
+    "target_id": "b143",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Google Travel",
+    "url": "https://www.google.com/travel/",
+    "category": "Viaggi / Turismo",
+    "decision": "maintained",
+    "target_id": "b144",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "HotelAlerts",
+    "url": "https://www.hotelalerts.app/",
+    "category": "Viaggi / Turismo",
+    "decision": "restored",
+    "target_id": "b204",
+    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+  },
+  {
+    "name": "Hotels.com",
+    "url": "https://it.hotels.com/",
+    "category": "Viaggi / Turismo",
+    "decision": "restored",
+    "target_id": "b205",
+    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+  },
+  {
+    "name": "MondoinTasca",
+    "url": "https://mondointasca.it/",
+    "category": "Viaggi / Turismo",
+    "decision": "restored",
+    "target_id": "b206",
+    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+  },
+  {
+    "name": "OpenRunner",
+    "url": "https://www.openrunner.com/",
+    "category": "Viaggi / Turismo",
+    "decision": "maintained",
+    "target_id": "b057",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/",
+    "category": "Viaggi / Turismo",
+    "decision": "maintained",
+    "target_id": "b148",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Ryanair",
+    "url": "https://www.ryanair.com/",
+    "category": "Viaggi / Turismo",
+    "decision": "maintained",
+    "target_id": "b150",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "SkyScanner",
+    "url": "https://www.skyscanner.it/",
+    "category": "Viaggi / Turismo",
+    "decision": "maintained",
+    "target_id": "b151",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Ticketone",
+    "url": "https://www.ticketone.it/",
+    "category": "Viaggi / Turismo",
+    "decision": "restored",
+    "target_id": "b207",
+    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+  },
+  {
+    "name": "Trenitalia",
+    "url": "https://www.trenitalia.com/",
+    "category": "Viaggi / Turismo",
+    "decision": "maintained",
+    "target_id": "b154",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "TripIt",
+    "url": "https://www.tripit.com/",
+    "category": "Viaggi / Turismo",
+    "decision": "restored",
+    "target_id": "b208",
+    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+  },
+  {
+    "name": "Tuttocitta'",
+    "url": "https://www.tuttocitta.it/",
+    "category": "Viaggi / Turismo",
+    "decision": "maintained",
+    "target_id": "b060",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Viaggiare Sicuri",
+    "url": "https://www.cciss.it/",
+    "category": "Viaggi / Turismo",
+    "decision": "maintained",
+    "target_id": "b156",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "ViAspettiamo",
+    "url": "http://www.viaspettiamo.it/",
+    "category": "Viaggi / Turismo",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "HTTP storico e funzione non verificata; non riproporre automaticamente."
+  },
+  {
+    "name": "HDBlog (Forum)",
+    "url": "https://forum.telefonino.net/",
+    "category": "Tecnologia",
+    "decision": "restored",
+    "target_id": "b209",
+    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+  },
+  {
+    "name": "Wired",
+    "url": "https://www.wired.it/",
+    "category": "Tecnologia",
+    "decision": "restored",
+    "target_id": "b210",
+    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+  },
+  {
+    "name": "XDA Forum",
+    "url": "https://forum.xda-developers.com/",
+    "category": "Tecnologia",
+    "decision": "maintained",
+    "target_id": "b159",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "XDA News",
+    "url": "https://www.xda-developers.com/",
+    "category": "Tecnologia",
+    "decision": "maintained",
+    "target_id": "b160",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Apple TV",
+    "url": "https://tv.apple.com/",
+    "category": "Intrattenimento",
+    "decision": "maintained",
+    "target_id": "b161",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Beatbump",
+    "url": "https://beatbump.io/",
+    "category": "Intrattenimento",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Istanza o frontend storico non verificato; preferire le alternative/indici della 2.0. Non dichiarato morto."
+  },
+  {
+    "name": "Disney+",
+    "url": "https://www.disneyplus.com/",
+    "category": "Intrattenimento",
+    "decision": "maintained",
+    "target_id": "b163",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "IMDb",
+    "url": "https://www.imdb.com/",
+    "category": "Intrattenimento",
+    "decision": "maintained",
+    "target_id": "b165",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "LibremDB (IMDb Lite)",
+    "url": "https://libremdb.iket.me/",
+    "category": "Intrattenimento",
+    "decision": "maintained",
+    "target_id": "b077",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "JustWatch",
+    "url": "https://www.justwatch.com/",
+    "category": "Intrattenimento",
+    "decision": "maintained",
+    "target_id": "b166",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Liberatube",
+    "url": "https://badyt.lol/",
+    "category": "Intrattenimento",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Istanza o frontend storico non verificato; preferire le alternative/indici della 2.0. Non dichiarato morto."
+  },
+  {
+    "name": "Metacritic",
+    "url": "https://www.metacritic.com/browse/tv/release-date/new-series/date",
+    "category": "Intrattenimento",
+    "decision": "maintained",
+    "target_id": "b167",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Musicale",
+    "url": "https://musicale.tk/",
+    "category": "Intrattenimento",
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Istanza o frontend storico non verificato; preferire le alternative/indici della 2.0. Non dichiarato morto."
+  },
+  {
+    "name": "Netflix",
+    "url": "https://www.netflix.com/",
+    "category": "Intrattenimento",
+    "decision": "maintained",
+    "target_id": "b168",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Pluto TV",
+    "url": "https://pluto.tv/",
+    "category": "Intrattenimento",
+    "decision": "maintained",
+    "target_id": "b169",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Prime Video",
+    "url": "https://www.primevideo.com/",
+    "category": "Intrattenimento",
+    "decision": "maintained",
+    "target_id": "b170",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Raiplay",
+    "url": "https://www.raiplay.it/",
+    "category": "Intrattenimento",
+    "decision": "maintained",
+    "target_id": "b171",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "SuperGuidaTV",
+    "url": "https://www.superguidatv.it/ora-in-onda/",
+    "category": "Intrattenimento",
+    "decision": "maintained",
+    "target_id": "b172",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Tivu",
+    "url": "https://www.tivu.tv/",
+    "category": "Intrattenimento",
+    "decision": "maintained",
+    "target_id": "b173",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "TVDream",
+    "url": "https://www.tvdream.net/",
+    "category": "Intrattenimento",
+    "decision": "maintained",
+    "target_id": "b174",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "YouTube",
+    "url": "https://www.youtube.com/",
+    "category": "Intrattenimento",
+    "decision": "maintained",
+    "target_id": "b175",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "17Track",
+    "url": "https://www.17track.net/",
+    "category": "Acquisti",
+    "decision": "maintained",
+    "target_id": "b176",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Aldi",
+    "url": "https://www.aldi.it/",
+    "category": "Acquisti",
+    "decision": "maintained",
+    "target_id": "b177",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Amazon",
+    "url": "https://www.amazon.it/",
+    "category": "Acquisti",
+    "decision": "maintained",
+    "target_id": "b178",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "CamelCamelCamel",
+    "url": "https://camelcamelcamel.com/",
+    "category": "Acquisti",
+    "decision": "maintained",
+    "target_id": "b179",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "eBay",
+    "url": "https://www.ebay.it/",
+    "category": "Acquisti",
+    "decision": "maintained",
+    "target_id": "b180",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Eurospin",
+    "url": "https://www.eurospin.it/",
+    "category": "Acquisti",
+    "decision": "maintained",
+    "target_id": "b182",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Hagglezon",
+    "url": "https://www.hagglezon.com/",
+    "category": "Acquisti",
+    "decision": "maintained",
+    "target_id": "b183",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "InterFlora",
+    "url": "https://www.interflora.it/",
+    "category": "Acquisti",
+    "decision": "maintained",
+    "target_id": "b184",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Lidl",
+    "url": "https://www.lidl.it/",
+    "category": "Acquisti",
+    "decision": "maintained",
+    "target_id": "b185",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "PayPal",
+    "url": "https://www.paypal.com/",
+    "category": "Acquisti",
+    "decision": "maintained",
+    "target_id": "b187",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "ParcelsApp",
+    "url": "https://parcelsapp.com/",
+    "category": "Acquisti",
+    "decision": "maintained",
+    "target_id": "b186",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Postal Ninja",
+    "url": "https://postal.ninja/",
+    "category": "Acquisti",
+    "decision": "restored",
+    "target_id": "b211",
+    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+  },
+  {
+    "name": "Nexi",
+    "url": "https://www.nexi.it/",
+    "category": "HomeBanking",
+    "decision": "maintained",
+    "target_id": "b189",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Crédit Agricole",
+    "url": "https://nowbanking.credit-agricole.it/",
+    "category": "HomeBanking",
+    "decision": "maintained",
+    "target_id": "b188",
+    "reason": "URL mantenuto"
+  },
+  {
+    "name": "Poste Italiane",
+    "url": "https://www.poste.it/",
+    "category": "HomeBanking",
+    "decision": "maintained",
+    "target_id": "b190",
+    "reason": "URL mantenuto"
+  }
+]

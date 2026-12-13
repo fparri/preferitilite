@@ -1,0 +1,51 @@
+# Preferiti Low-Band
+
+Raccolta personale di accesso al web, con attenzione a small web, servizi leggeri, browser datati e autonomia. Candidata 3.0, ciclo 11 dicembre 2026, **non release stabile**. 213 voci, tutte disponibili anche nella versione HTML pura. Le destinazioni richiedono una connessione; le classificazioni storiche Lite/No-JS sono stime, non misure attuali.
+
+## Generare i file ufficiali con GitHub Actions
+
+1. Estrai lo ZIP sorgente. Crea o usa il repository che desideri; il ramo principale previsto dal workflow è `main`.
+2. Carica **il contenuto** della cartella estratta nella radice del repository, comprese `.github/workflows/` e `.gitignore` (file nascosti). Non serve caricare `dist/` o installare Python sul computer. Prima di scegliere la visibilità pubblica, verifica che il catalogo e gli originali siano contenuti che vuoi pubblicare; licenza non assegnata.
+3. Effettua il commit su `main` e apri Actions → Build Preferiti Low-Band. Se necessario, abilita GitHub Actions e avvia Run workflow.
+4. Solo se la run termina con successo, scarica l'artifact `preferiti-lowband-<run_id>-<run_attempt>` in Artifacts. Estrai i file.
+
+| File | Uso |
+|---|---|
+| `preferiti.html` | Completo con filtri, ricerca e stelle |
+| `preferiti-lite.html` | Solo HTML: indice, link, note e metadati |
+| `preferiti-browser.html` | Import dei segnalibri nel browser (formato Netscape) |
+| `BUILD_INFO.txt` | Commit, run e ambiente |
+| `SHA256SUMS.txt` | Integrità dei file |
+| `preferiti-lowband-<commit>-source.zip` | Sorgente esatto del commit |
+
+Nessun hosting, account o connessione iniziale richiesti dopo il download. Gli artifact GitHub richiedono accesso al repository e sono soggetti alla conservazione configurata. Non ci sono release o Pages automatiche. Se la build fallisce, scarica `test-reports-…` e leggi i log; non usare un output come validato.
+
+## Uso della pagina completa
+
+Cerca per più parole in qualsiasi ordine: `wiby motori`, `reddit nojs`, `credit agricole`. Seleziona Vista e Categoria; l'opzione Solo Lite o No-JS restringe ai due gruppi in OR. Reset ripristina i filtri ma non cancella le stelle. Apri primo segue il primo link visibile; le stelle non aprono il sito. Il link all'indice ritorna alla directory. Le note e le stime restano leggibili senza JS; le funzioni avanzate scompaiono.
+
+Le stelle sono locali. In Gestisci le stelle → Esporta, copia il JSON e custodiscilo localmente; nella nuova pagina incollalo e premi Importa/unisci. L'importazione unisce e non cancella le stelle esistenti. Se lo storage è bloccato, puoi comunque usare le stelle temporaneamente e copiarle prima di chiudere. Non condividere il backup se contiene preferenze personali.
+
+### Migrazione 2.0
+
+La vecchia chiave `preferiti-lowband-stars` viene letta automaticamente solo quando la nuova pagina ha accesso allo stesso storage. Non cancelliamo la chiave precedente. Browser e percorsi file diversi possono isolare i dati. Conserva prima una copia della vecchia pagina e del backup; non sovrascrivere l'originale senza copia. Se vuoi trasferire manualmente le stelle 2.0, apri il vecchio HTML nel browser dove le avevi salvate, apri la console di sviluppo e valuta **soltanto** `localStorage.getItem('preferiti-lowband-stars')`. Copia il valore JSON restituito (nei DevTools Chromium puoi usare `copy(localStorage.getItem('preferiti-lowband-stars'))` per copiarlo direttamente); non eseguire comandi di terzi e non condividere il valore. Incollalo nella nuova pagina, Gestisci le stelle → Importa/unisci. Se il valore è null, il browser non espone il vecchio storage in quel contesto. Gli URL non più presenti senza sostituto vengono segnalati come non riconosciuti; conserva il backup originale. Redlib/Invidious via Farside hanno mappatura ai rispettivi indici; la home Farside dismessa non viene rimappata arbitrariamente.
+
+## Audit dei link (separato)
+
+Actions → Manual link audit → Run workflow → `priority` oppure `all`. Lo script interroga soltanto URL pubblici selezionati, non effettua login e salta categorie sensibili. Il report JSON distingue HTTP, redirect, errori, blocchi e incertezza; non dimostra funzionamento, compatibilità No-JS, peso reale o affidabilità. Nessun aggiornamento automatico del catalogo. Non effettuare audit all'insaputa di chi gestisce il repository. Per un ciclo editoriale leggere CATALOG_AUDIT.md e MASTER.md.
+
+## Sviluppo locale (non distribuzione ufficiale)
+
+Dalla radice, con Python 3 e Node opzionale:
+
+```sh
+python -m unittest discover -s tests -v
+python build.py
+node --check assets/app.js
+```
+
+Su Windows eseguire da CMD; se necessario `py` invece di `python`. Il generatore usa la libreria standard. Per collaudare Chromium: `python -m pip install playwright==1.57.0`, `python -m playwright install chromium`, `python tests/browser_check.py dist`. Il test reale file è richiesto dalla CI; fixture `--embedded` solo per ambienti che bloccano la navigazione. Non distribuire gli output locali come artifact ufficiali. Modifica `bookmarks.json` e il sorgente, non i file dist. Il checker è opt-in: `python tools/check_links.py --scope priority`. Il comando richiede rete e invia richieste ai servizi.
+
+## Prima prova sul proprio dispositivo
+
+Dopo CI riuscita: aprire i due HTML dall'artifact, provare ricerca e reset, unire il backup delle stelle, chiudere e riaprire, verificare la versione Lite con JS disattivato e provare almeno un servizio di ricerca e uno di notizie/mobilità usati abitualmente. Non serve ripetere tutti i test automatici. Segnalare browser/versione, percorso e problemi riscontrati.

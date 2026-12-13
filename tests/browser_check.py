@@ -1,0 +1,39 @@
+"""Optional desktop/CI Playwright test (not a runtime dependency)."""
+import argparse, json, os
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+p=argparse.ArgumentParser();p.add_argument('directory',type=Path);p.add_argument('--chromium');p.add_argument('--base-url');p.add_argument('--embedded',action='store_true');a=p.parse_args();url=(a.base_url.rstrip('/')+'/preferiti.html') if a.base_url else (a.directory/'preferiti.html').resolve().as_uri()
+def navigate(page, lite=False, deny=False):
+ if not a.embedded:
+  page.goto(url.rsplit('/',1)[0]+'/preferiti-lite.html' if lite else url);return
+ # Restricted browser fixture: emulate storage on about:blank. No claim of file:// persistence.
+ if deny:
+  page.evaluate("Object.defineProperty(window,'localStorage',{configurable:true,get:function(){throw Error('denied')}})")
+ else:
+  page.evaluate("""if(!window._fixtureStore){window._fixtureStore={};Object.defineProperty(window,'localStorage',{configurable:true,value:{getItem:k=>window._fixtureStore[k]||null,setItem:(k,v)=>window._fixtureStore[k]=v,clear:()=>{window._fixtureStore={}}}})}""")
+ page.set_content((a.directory/('preferiti-lite.html' if lite else 'preferiti.html')).read_text(encoding='utf-8'))
+with sync_playwright() as pw:
+ browser=pw.chromium.launch(executable_path=a.chromium,args=['--no-sandbox'] if a.chromium else [])
+ page=browser.new_page(viewport={'width':320,'height':568}); errors=[]; requests=[];page.on('pageerror',lambda e:errors.append(str(e)));page.on('request',lambda r:requests.append(r.url));navigate(page)
+ assert page.locator('#controls').is_visible();n=page.locator('#catalog li').count();assert n>0
+ assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+ page.locator('#q').fill('wiby motori');assert page.locator('#catalog li:visible').count()==1
+ page.locator('#q').fill('motori wiby');assert page.locator('#catalog li:visible').count()==1
+ page.locator('#q').fill('credit agricole');assert page.locator('#catalog li:visible').count()==1
+ page.locator('#q').fill('zzzznonexistent');assert page.locator('#empty').is_visible() and page.locator('#open').is_disabled()
+ page.locator('#reset').click();assert page.locator('#catalog li:visible').count()==n
+ page.locator('#filter').select_option('nojs');assert page.locator('#catalog li:visible').count()==page.locator('#catalog li[data-f~="none"]').count()
+ page.locator('#reset').click();page.locator('#catalog li .star').first.click();page.locator('#filter').select_option('favorites');assert page.locator('#catalog li:visible').count()==1
+ (navigate(page) if a.embedded else page.reload());page.locator('#filter').select_option('favorites');assert page.locator('#catalog li:visible').count()==1
+ page.locator('summary').click();page.locator('#export').click();data=json.loads(page.locator('#backup').input_value());assert len(data['ids'])==1
+ page.locator('#backup').fill('{oops');page.locator('#import').click();assert 'non valido' in page.locator('#storage').inner_text();assert page.locator('#catalog li:visible').count()==1
+ page.locator('#backup').fill(json.dumps({'version':1,'ids':[page.locator('#catalog li').nth(1).get_attribute('id')]}));page.locator('#import').click();assert page.locator('#catalog li:visible').count()==2
+ page.locator('#backup').fill(json.dumps({'https://farside.link/redlib/':1,'https://farside.link/':1}));page.locator('#import').click();assert page.locator('#catalog li:visible').count()==3;assert 'non riconosciute: 1' in page.locator('#storage').text_content()
+ assert not errors,errors;assert not any(u!=url and u.startswith(('https:','http:')) for u in requests),requests
+ no=browser.new_page(java_script_enabled=False);navigate(no);assert not no.locator('#controls').is_visible();assert no.locator('#catalog li:visible').count()==n;assert no.locator('.star').count()==0
+ navigate(no,lite=True);assert no.locator('section li:visible').count()==n;assert no.locator('script').count()==0
+ denied=browser.new_page();denied.add_init_script("Object.defineProperty(window,'localStorage',{get:function(){throw Error('denied')}})");navigate(denied,deny=True);denied.locator('#catalog .star').first.click();assert denied.locator('#catalog .star').first.get_attribute('aria-pressed')=='true';assert 'temporanee' in denied.locator('#storage').text_content()
+ # Legacy migration on same file origin (cannot read storage of another file).
+ mig=browser.new_page();navigate(mig);mig.evaluate("localStorage.clear();localStorage.setItem('preferiti-lowband-stars',JSON.stringify({'https://4get.ca/instances':1}))");(navigate(mig) if a.embedded else mig.reload());mig.locator('#filter').select_option('favorites');assert mig.locator('#catalog li:visible').count()==1
+ print('PASS: '+('embedded fixture (storage mocked)' if a.embedded else 'real navigation')+'; Chromium',browser.version,'; links',n,'; multiword/accent search, filters, empty/reset, stars/reload, export/import, no-JS, denied storage, legacy migration, 320px, no remote requests')
+ browser.close()

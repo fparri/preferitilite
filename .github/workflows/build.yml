@@ -1,0 +1,60 @@
+name: Build Preferiti Low-Band
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+        with:
+          python-version: '3.13.5'
+      - name: Static tests and deterministic build
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p reports
+          python -m unittest discover -s tests -v 2>&1 | tee reports/unit-tests.txt
+          python build.py | tee reports/build.txt
+          python build.py --out "$RUNNER_TEMP/rebuild"
+          for f in dist/*.html; do cmp "$f" "$RUNNER_TEMP/rebuild/$(basename "$f")"; done
+          node --check assets/app.js
+      - name: Browser tests (development dependency only)
+        shell: bash
+        run: |
+          set -o pipefail
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium
+          python tests/browser_check.py dist | tee reports/browser-file.txt
+          python -m http.server 8765 --bind 127.0.0.1 --directory dist > reports/http-server.txt 2>&1 &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          for i in {1..20}; do curl -fsS http://127.0.0.1:8765/preferiti.html >/dev/null && break; sleep 1; done
+          python tests/browser_check.py dist --base-url http://127.0.0.1:8765 | tee reports/browser-http.txt
+      - name: Package exact source and checksums
+        shell: bash
+        run: |
+          git archive --format=zip --output="dist/preferiti-lowband-$(git rev-parse --short HEAD)-source.zip" HEAD
+          printf 'Commit: %s\nRun: %s\nPython: %s\nAutomatic gates: passed\nStable release: not asserted\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" "$(python --version)" > dist/BUILD_INFO.txt
+          (cd dist && sha256sum *.html *.zip BUILD_INFO.txt > SHA256SUMS.txt && sha256sum -c SHA256SUMS.txt)
+      - name: Validated output
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: preferiti-lowband-${{ github.run_id }}-${{ github.run_attempt }}
+          path: dist/
+          if-no-files-found: error
+      - name: Diagnostic reports
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: test-reports-${{ github.run_id }}-${{ github.run_attempt }}
+          path: reports/
+          if-no-files-found: ignore
