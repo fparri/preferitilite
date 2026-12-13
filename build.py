@@ -6,7 +6,7 @@ ROOT=Path(__file__).resolve().parent
 E=lambda s:html.escape(str(s),quote=True)
 
 def load():
-    data=json.loads((ROOT/'bookmarks.json').read_text(encoding='utf-8')); validate(data); return data
+    data=json.loads((ROOT/'bookmarks.json').read_text(encoding='utf-8')); validate(data); validate_retired(data, json.loads((ROOT/'baseline/retired-v2.json').read_text(encoding='utf-8'))); return data
 
 def valid_url(url,https=True):
     if not isinstance(url,str) or re.search(r'[\s\x00-\x1f\x7f\\]',url): return False
@@ -37,6 +37,15 @@ def validate(data):
         ids.add(r['id']);urls.add(r['url'])
     if aliases & urls: raise ValueError('Collisione alias/URL')
     return data
+
+def validate_retired(data, retired):
+    active={r['id'] for r in data['items']}; seen=set()
+    for entry in retired:
+        r=entry['record']; i=r['id']
+        if i in active or i in seen: raise ValueError('ID archiviato riutilizzato: '+i)
+        if r['status']!='retired' or not r['evidence'] or not entry['reason']: raise ValueError('Archivio senza motivazione: '+i)
+        seen.add(i)
+
 
 WEIGHT={'ultralite':'Ultra-lite','lite':'Lite','standard':'Standard','heavy':'Pesante','unknown':'Peso?'}
 JS={'none':'No-JS','optional':'JS opz.','required':'JS','unknown':'JS?'}

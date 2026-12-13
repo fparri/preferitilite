@@ -229,6 +229,12 @@
           "method": "consultazione web documentale",
           "source": "https://lite.duckduckgo.com/",
           "result": "Pagina di ricerca recuperata, redirect /lite/."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://lite.duckduckgo.com/",
+          "result": "Snapshot modulo ricerca con redirect /lite/ recuperato; query non provata."
         }
       ]
     },
@@ -279,6 +285,12 @@
           "method": "consultazione web documentale",
           "source": "https://search.marginalia.nu/",
           "result": "Redirect osservato a marginalia-search.com; raccomandazione ufficiale old-search per browser testuali."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://marginalia-search.com/",
+          "result": "Home recuperata: gestore raccomanda interfaccia Old Search per browser testuali. Ricerca non provata."
         }
       ]
     },
@@ -321,7 +333,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://old-search.marginalia.nu/",
+          "result": "Pagina recuperata, documenta sintassi ricerca e licenza AGPL; risultati non testati."
+        }
+      ]
     },
     {
       "id": "b008",
@@ -537,6 +556,12 @@
           "method": "consultazione web documentale",
           "source": "https://wiby.me/",
           "result": "Modulo ricerca presente."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://wiby.me/",
+          "result": "Modulo e link About/Privacy recuperati; query non provata."
         }
       ]
     },
@@ -638,6 +663,12 @@
           "method": "consultazione web documentale",
           "source": "https://lite.duckduckgo.com/lite/?q=site%3Aquora.com",
           "result": "Endpoint non accessibile allo strumento web; query non provata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://lite.duckduckgo.com/lite/?q=site%3Aquora.com",
+          "result": "Accesso documentale inconcludente, nessuna prova della query precompilata."
         }
       ]
     },
@@ -646,7 +677,7 @@
       "name": "FrogFind – ricerca per computer vintage",
       "url": "https://frogfind.superglobalmegacorp.com/",
       "category": "Reader, wiki e archivi",
-      "description": "Motore/reader per hardware e browser molto vecchi; utile come ultima spiaggia low-band.",
+      "description": "Motore/reader per browser vintage, basato su DuckDuckGo; non è un indice indipendente. Conversione da verificare.",
       "tags": [
         "browser",
         "com",
@@ -697,6 +728,12 @@
           "method": "consultazione web documentale",
           "source": "https://frogfind.superglobalmegacorp.com/",
           "result": "Modulo di ricerca recuperato."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://frogfind.superglobalmegacorp.com/",
+          "result": "Modulo recuperato; dichiara DuckDuckGo come motore sottostante, non è un indice indipendente."
         }
       ]
     },
@@ -705,7 +742,7 @@
       "name": "LibMedium – Medium frontend",
       "url": "https://libmedium.batsense.net/",
       "category": "Reader, wiki e archivi",
-      "description": "Sostituto principale di Scribe per leggere articoli Medium in modo più leggero; resta un frontend pubblico, quindi tienilo come fallback. Fragile periodica consigliata: proxy/frontend pubblico soggetto a blocchi o manutenzione irregolare.",
+      "description": "Proxy pubblico per articoli Medium; utile come fallback. Non inviare URL privati o credenziali.",
       "tags": [
         "batsense",
         "e",
@@ -744,7 +781,14 @@
         "risk": "fragile",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://libmedium.batsense.net/",
+          "result": "Home del proxy recuperata con link demo; conversione articoli non provata."
+        }
+      ]
     },
     {
       "id": "b017",
@@ -799,16 +843,12 @@
       "name": "Textise – reader solo testo",
       "url": "https://www.textise.net/",
       "category": "Reader, wiki e archivi",
-      "description": "Converte pagine web in versione solo testo: utile come reader quando un sito è troppo pesante. Proxy pubblico: non inviare URL privati o dati sensibili.",
+      "description": "Reader testuale tramite proxy pubblico; alcuni siti bloccano la conversione. Non inviare URL privati o dati sensibili.",
       "tags": [
         "e",
-        "emergenza",
-        "essenziale",
         "immagini",
-        "lite",
         "livello1",
         "lowband",
-        "nojs",
         "pagine",
         "privacy",
         "pubblicita",
@@ -826,13 +866,13 @@
         "leggeri"
       ],
       "weight": "lite",
-      "javascript": "none",
+      "javascript": "unknown",
       "type": "proxy",
       "status": "unchecked",
       "risk": true,
       "role": "fallback",
-      "essential": true,
-      "emergency": true,
+      "essential": false,
+      "emergency": false,
       "last_checked": null,
       "legacy_urls": [],
       "legacy": {
@@ -847,6 +887,12 @@
           "method": "consultazione web documentale",
           "source": "https://www.textise.net/",
           "result": "Pagina e istruzioni recuperate; non verificato il reader. Proxy pubblico, non inviare URL privati."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://www.textise.net/",
+          "result": "Istruzioni recuperate; il gestore segnala blocchi anti-bot e cookie wall che limitano il reader. Conversione non provata."
         }
       ]
     },
@@ -962,7 +1008,7 @@
       "name": "CNN Lite",
       "url": "https://lite.cnn.com/",
       "category": "Notizie e RSS – Lite",
-      "description": "Fallback leggero: tienilo perché funziona sul tuo dispositivo/rete, ma non considerarlo universale.",
+      "description": "Versione testuale ufficiale CNN; accesso e aggiornamento da ricontrollare. Non garantita.",
       "tags": [
         "cnn",
         "fallback",
@@ -982,7 +1028,7 @@
       "javascript": "unknown",
       "type": "official",
       "status": "unchecked",
-      "risk": false,
+      "risk": true,
       "role": "fallback",
       "essential": false,
       "emergency": false,
@@ -994,22 +1040,26 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://lite.cnn.com/",
+          "result": "Accesso documentale inconcludente; nessuna conferma di funzionamento su dispositivo autore."
+        }
+      ]
     },
     {
       "id": "b022",
       "name": "Google News – 68k",
       "url": "https://68k.news/",
       "category": "Notizie e RSS – Lite",
-      "description": "Aggregatore testuale storico; endpoint non verificato in questo ciclo.",
+      "description": "Aggregatore testuale storico non verificato: fallback fragile, non usarlo come unica fonte.",
       "tags": [
         "68k",
-        "emergenza",
-        "essenziale",
         "google",
         "https",
         "lettura",
-        "lite",
         "livello1",
         "lowband",
         "news",
@@ -1020,14 +1070,14 @@
         "e",
         "rss"
       ],
-      "weight": "lite",
-      "javascript": "none",
+      "weight": "unknown",
+      "javascript": "unknown",
       "type": "unknown",
       "status": "unchecked",
       "risk": true,
       "role": "fallback",
-      "essential": true,
-      "emergency": true,
+      "essential": false,
+      "emergency": false,
       "last_checked": null,
       "legacy_urls": [],
       "legacy": {
@@ -1042,6 +1092,12 @@
           "method": "consultazione web documentale",
           "source": "https://68k.news/",
           "result": "Non accessibile allo strumento web: non prova guasto."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://68k.news/",
+          "result": "Nuovo tentativo documentale inconcludente; non prova di guasto. Rimosse etichette essenziale/rete debole, resta fallback fragile."
         }
       ]
     },
@@ -1093,6 +1149,12 @@
           "method": "consultazione web documentale",
           "source": "https://news.ycombinator.com/",
           "result": "Indice notizie recuperato, crawl del giorno."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://news.ycombinator.com/",
+          "result": "Indice pubblico recuperato, crawl due giorni prima della consultazione."
         }
       ]
     },
@@ -1185,6 +1247,12 @@
           "method": "consultazione web documentale",
           "source": "https://text.npr.org/",
           "result": "Indice testuale recuperato, snapshot agosto 2026."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://text.npr.org/",
+          "result": "Indice Text-Only datato 6 agosto 2026; snapshot non dimostra aggiornamento odierno."
         }
       ]
     },
@@ -1274,6 +1342,12 @@
           "method": "consultazione web documentale",
           "source": "https://www.televideo.rai.it/televideo/pub/solotesto.jsp",
           "result": "Pagina 100 testuale recuperata; navigazione successiva non provata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://www.televideo.rai.it/televideo/pub/solotesto.jsp",
+          "result": "Pagina 100 e collegamenti tematici recuperati, inclusi meteo e viabilità; navigazione non provata."
         }
       ]
     },
@@ -1416,6 +1490,12 @@
           "method": "consultazione web documentale",
           "source": "https://www.gutenberg.org/",
           "result": "Catalogo e ricerca recuperati."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://www.gutenberg.org/",
+          "result": "Catalogo recuperato, download non provato; pubblico dominio secondo diritto USA, verificare diritti locali."
         }
       ]
     },
@@ -1952,13 +2032,10 @@
       "name": "Foreca Mobile",
       "url": "https://foreca.mobi/",
       "category": "Meteo",
-      "description": "Buona scelta per banda limitata e dispositivi non recenti.",
+      "description": "Previsioni mobile con icone; località iniziale variabile. Presenza di risorsa di tracking osservata; peso e No-JS non misurati.",
       "tags": [
-        "emergenza",
-        "essenziale",
         "foreca",
         "https",
-        "lite",
         "livello1",
         "lowband",
         "meteo",
@@ -1968,7 +2045,7 @@
         "text"
       ],
       "weight": "lite",
-      "javascript": "none",
+      "javascript": "unknown",
       "type": "official",
       "status": "unchecked",
       "risk": false,
@@ -1989,6 +2066,12 @@
           "method": "consultazione web documentale",
           "source": "https://foreca.mobi/",
           "result": "Pagina meteo mobile recuperata, località di default variabile."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://foreca.mobi/",
+          "result": "Pagina mobile recuperata con icone meteo e iframe Google Tag Manager; No-JS non verificato."
         }
       ]
     },
@@ -2081,7 +2164,7 @@
       "name": "Wttr.in Rimini",
       "url": "https://wttr.in/rimini?lang=it&0",
       "category": "Meteo",
-      "description": "Meteo testuale, funziona bene anche da terminale/browser minimo.",
+      "description": "Previsioni testuali per Rimini; endpoint da verificare su rete reale.",
       "tags": [
         "emergenza",
         "essenziale",
@@ -2119,6 +2202,12 @@
           "method": "consultazione web documentale",
           "source": "https://github.com/chubin/wttr.in",
           "result": "Progetto documenta output testuali, HTML e PNG; endpoint Rimini non accessibile nello strumento web."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://wttr.in/rimini?lang=it&0",
+          "result": "Nuovo accesso documentale inconcludente, endpoint non testato; progetto documenta formati testuali."
         }
       ]
     },
@@ -2348,28 +2437,25 @@
     },
     {
       "id": "b052",
-      "name": "Google Maps – indicazioni testuali",
+      "name": "gdir – indicazioni Google testuali",
       "url": "https://gdir.telae.net/",
       "category": "Mappe e trasporti – strumenti",
-      "description": "Indicazioni testuali minimal per feature phone, browser testuali, connessioni lente e screen reader; non richiede JavaScript.",
+      "description": "Proxy non ufficiale per indicazioni Google, soprattutto trasporto pubblico. No-JS dichiarato dal gestore; non inviare indirizzi privati.",
       "tags": [
         "browser-testuali",
         "connessioni-lente",
         "e",
-        "essenziale",
         "feature-phone",
         "gdir",
         "google",
         "https",
         "indicazioni",
         "leggere",
-        "lite",
         "livello1",
         "lowband",
         "mappe",
         "maps",
         "net",
-        "nojs",
         "telae",
         "testuali",
         "trasporti"
@@ -2380,7 +2466,7 @@
       "status": "unchecked",
       "risk": true,
       "role": "fallback",
-      "essential": true,
+      "essential": false,
       "emergency": false,
       "last_checked": null,
       "legacy_urls": [],
@@ -2396,6 +2482,12 @@
           "method": "consultazione web documentale",
           "source": "https://gdir.telae.net/",
           "result": "Form recuperato, gestore dichiara No-JS; indicazioni di percorso non testate."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://gdir.telae.net/",
+          "result": "Modulo recuperato; gestore dichiara No-JS e suggerisce di specificare il Paese. Percorso non provato."
         }
       ]
     },
@@ -2770,7 +2862,7 @@
       "name": "Viaggiatreno Light – cerca treno",
       "url": "https://www.viaggiatreno.it/vt_pax_internet/mobile/numero?lang=IT",
       "category": "Mappe e trasporti – strumenti",
-      "description": "Versione mobile/light HTTPS per cercare un treno per numero: utile in mobilità, su connessioni lente e browser semplici.",
+      "description": "Endpoint mobile storico per cercare un treno per numero; ricontrollare su rete reale.",
       "tags": [
         "e",
         "emergenza",
@@ -2814,6 +2906,12 @@
           "method": "consultazione web documentale",
           "source": "https://www.viaggiatreno.it/vt_pax_internet/mobile/numero?lang=IT",
           "result": "Non accessibile allo strumento web: non prova guasto."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://www.viaggiatreno.it/vt_pax_internet/mobile/numero?lang=IT",
+          "result": "Accesso documentale ancora inconcludente, nessuna prova del modulo."
         }
       ]
     },
@@ -2909,7 +3007,6 @@
       "description": "Elenco del progetto; scegliere una singola istanza e verificare la riproduzione. Non dipende da Farside.",
       "tags": [
         "e",
-        "emergenza",
         "fragile",
         "https",
         "indici",
@@ -2917,7 +3014,6 @@
         "invidious",
         "istanze",
         "lista",
-        "lite",
         "livello4",
         "lowband",
         "progetti",
@@ -2933,7 +3029,7 @@
       "risk": true,
       "role": "fallback",
       "essential": false,
-      "emergency": true,
+      "emergency": false,
       "last_checked": null,
       "legacy_urls": [
         "https://farside.link/invidious/",
@@ -2951,6 +3047,12 @@
           "method": "consultazione web documentale",
           "source": "https://docs.invidious.io/instances/",
           "result": "Redirect documentale e lista del progetto recuperati; playback non testato."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://docs.invidious.io/instances/",
+          "result": "Indice di istanze, non servizio di riproduzione; non riclassificare come opzione per rete debole."
         }
       ]
     },
@@ -3003,7 +3105,7 @@
       "name": "Bird.makeup – segui X dal Fediverse",
       "url": "https://bird.makeup/",
       "category": "Social – frontend e fallback",
-      "description": "Per seguire account pubblici X/Twitter dal Fediverse/Mastodon; non è un viewer web classico.",
+      "description": "Ponte ActivityPub per account pubblici X; non è un viewer web classico e dipende dall’accesso upstream. Funzione non verificata.",
       "tags": [
         "activitypub",
         "bird",
@@ -3040,7 +3142,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://bird.makeup/",
+          "result": "Form per profilo pubblico e ponte ActivityPub recuperati; fetch profili non provato, dipendenza da X."
+        }
+      ]
     },
     {
       "id": "b068",
@@ -3228,6 +3337,12 @@
           "method": "consultazione web documentale",
           "source": "https://old.reddit.com/",
           "result": "Indice recuperato; peso e interazione No-JS non misurati."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://old.reddit.com/",
+          "result": "Indice e menu recuperati; lettura thread e requisiti JS non testati."
         }
       ]
     },
@@ -3277,56 +3392,6 @@
       "evidence": []
     },
     {
-      "id": "b074",
-      "name": "XCancel – X/Twitter leggero",
-      "url": "https://xcancel.com/",
-      "category": "Social – frontend e fallback",
-      "description": "Viewer pubblico di X; sospensioni legali riportate nel 2026 e stato attuale non verificato. Solo fallback fragile.",
-      "tags": [
-        "com",
-        "fork",
-        "fragile",
-        "https",
-        "leggero",
-        "lite",
-        "livello4",
-        "lowband",
-        "nojs",
-        "privacy",
-        "social",
-        "twitter",
-        "x",
-        "xcancel",
-        "frontend",
-        "e",
-        "fallback"
-      ],
-      "weight": "lite",
-      "javascript": "none",
-      "type": "alternative",
-      "status": "unchecked",
-      "risk": true,
-      "role": "fallback",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "level": "4",
-        "status": "fragile",
-        "risk": "fragile",
-        "source": "2.0"
-      },
-      "evidence": [
-        {
-          "date": "2026-12-11",
-          "method": "consultazione web documentale",
-          "source": "https://www.theregister.com/personal-tech/2026/09/15/twitter-workaround-worked-around-again-xs-lawyers-cancel-xcancel-again/5296581",
-          "result": "Sospensione riportata il 15 settembre; segnali successivi discordanti, non trattare come disponibile; ricontrollare."
-        }
-      ]
-    },
-    {
       "id": "b075",
       "name": "CloudTube (anche senza JS)",
       "url": "https://tube.cadence.moe/",
@@ -3373,7 +3438,14 @@
         "risk": "fragile",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://tube.cadence.moe/",
+          "result": "Accesso documentale inconcludente, non prova guasto."
+        }
+      ]
     },
     {
       "id": "b077",
@@ -5440,7 +5512,7 @@
       "name": "Miniflux – RSS minimal self-host",
       "url": "https://miniflux.app/",
       "category": "Notizie e RSS – standard",
-      "description": "Reader RSS self-hosted minimalista, utile per leggere molte fonti senza visitare siti pesanti.",
+      "description": "Reader RSS/Atom/JSON Feed libero e minimalista; richiede installazione e PostgreSQL oppure hosting con account. Non è un reader pubblico pronto.",
       "tags": [
         "e",
         "fallback",
@@ -5460,7 +5532,7 @@
         "standard",
         "unknown"
       ],
-      "weight": "lite",
+      "weight": "unknown",
       "javascript": "unknown",
       "type": "project",
       "status": "unchecked",
@@ -5476,7 +5548,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://miniflux.app/",
+          "result": "Progetto documenta installazione con PostgreSQL, alternativa hosting a pagamento. Non è un reader già disponibile senza account."
+        }
+      ]
     },
     {
       "id": "b132",
@@ -6480,7 +6559,7 @@
       "name": "Viaggiare Informati",
       "url": "https://www.cciss.it/",
       "category": "Viaggi, turismo e trasporti",
-      "description": "",
+      "description": "CCISS: informazioni sulla circolazione stradale. Non è Viaggiare Sicuri della Farnesina; endpoint da verificare.",
       "tags": [
         "cciss",
         "e",
@@ -6496,7 +6575,7 @@
       ],
       "weight": "standard",
       "javascript": "unknown",
-      "type": "unknown",
+      "type": "official",
       "status": "unchecked",
       "risk": false,
       "role": "primary",
@@ -6510,14 +6589,21 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://www.mit.gov.it/",
+          "result": "MIT identifica il CCISS come portale informazioni sulla circolazione stradale, distinto dalla Farnesina. Endpoint non accessibile allo strumento."
+        }
+      ]
     },
     {
       "id": "b157",
       "name": "Lobsters – community tech",
       "url": "https://lobste.rs/",
       "category": "Tecnologia",
-      "description": "Community tecnica molto testuale: buona alternativa leggera ad aggregatori più pesanti.",
+      "description": "Notizie e discussioni tecniche, programmazione e software libero. Complementare a Hacker News per specializzazione; lettura pubblica.",
       "tags": [
         "community",
         "https",
@@ -6550,7 +6636,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://lobste.rs/",
+          "result": "Indice con titoli, tag e commenti recuperato; Dillo lo cita tra i siti semplici (https://dillo-browser.org/fosdem-2025/). Nessuna misura JS/traffico."
+        }
+      ]
     },
     {
       "id": "b158",
@@ -7786,11 +7879,11 @@
       "name": "FileTransfer",
       "url": "https://filetransfer.io/",
       "category": "Cloud e produttività",
-      "description": "Recuperato dalla raccolta originale; funzionalità da verificare.",
+      "description": "Trasferimento file con limiti e piani del gestore; non usare per dati sensibili senza verificare le condizioni.",
       "tags": [],
       "weight": "standard",
       "javascript": "unknown",
-      "type": "unknown",
+      "type": "official",
       "status": "unchecked",
       "risk": false,
       "role": "primary",
@@ -7801,7 +7894,14 @@
       "legacy": {
         "source": "1.0 recuperato"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://filetransfer.io/",
+          "result": "Pagina del servizio recuperata; upload non effettuato."
+        }
+      ]
     },
     {
       "id": "b195",
@@ -7940,11 +8040,11 @@
       "name": "EdenRed4You",
       "url": "https://edenred4you.it/",
       "category": "Acquisti, tracking e pagamenti",
-      "description": "Recuperato dalla raccolta originale; funzionalità da verificare.",
+      "description": "Portale di promozioni Edenred, richiede account; non è un servizio low-band.",
       "tags": [],
       "weight": "standard",
       "javascript": "unknown",
-      "type": "unknown",
+      "type": "official",
       "status": "unchecked",
       "risk": false,
       "role": "primary",
@@ -7955,7 +8055,14 @@
       "legacy": {
         "source": "1.0 recuperato"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://edenred4you.it/",
+          "result": "Redirect a registrazione, area login e privacy policy; nessuna autenticazione."
+        }
+      ]
     },
     {
       "id": "b202",
@@ -7984,11 +8091,11 @@
       "name": "FlightStats",
       "url": "https://www.flightstats.com/",
       "category": "Viaggi, turismo e trasporti",
-      "description": "Recuperato dalla raccolta originale; funzionalità da verificare.",
+      "description": "Stato voli e condizioni aeroportuali; alcuni strumenti sono a pagamento. Ricerca non provata.",
       "tags": [],
       "weight": "standard",
       "javascript": "unknown",
-      "type": "unknown",
+      "type": "official",
       "status": "unchecked",
       "risk": false,
       "role": "primary",
@@ -7999,18 +8106,25 @@
       "legacy": {
         "source": "1.0 recuperato"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://www.flightstats.com/",
+          "result": "Redirect /v2; modulo ricerca volo e distinzione funzioni gratuite/premium recuperati."
+        }
+      ]
     },
     {
       "id": "b204",
       "name": "HotelAlerts",
       "url": "https://www.hotelalerts.app/",
       "category": "Viaggi, turismo e trasporti",
-      "description": "Recuperato dalla raccolta originale; funzionalità da verificare.",
+      "description": "Avvisi disponibilità alberghi esauriti, anche con piani a pagamento. Non è un sito di prenotazione.",
       "tags": [],
       "weight": "standard",
       "javascript": "unknown",
-      "type": "unknown",
+      "type": "official",
       "status": "unchecked",
       "risk": false,
       "role": "primary",
@@ -8021,7 +8135,14 @@
       "legacy": {
         "source": "1.0 recuperato"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://www.hotelalerts.app/",
+          "result": "Pagina servizio recuperata, avvisi email/SMS e piano gratuito con upgrade dichiarati; nessun ordine o registrazione."
+        }
+      ]
     },
     {
       "id": "b205",
@@ -8131,7 +8252,14 @@
       "legacy": {
         "source": "1.0 recuperato"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://forum.telefonino.net/",
+          "result": "Accesso documentale inconcludente; mantenuto per continuità, da ricontrollare."
+        }
+      ]
     },
     {
       "id": "b210",
@@ -8160,14 +8288,14 @@
       "name": "Postal Ninja",
       "url": "https://postal.ninja/",
       "category": "Acquisti, tracking e pagamenti",
-      "description": "Recuperato dalla raccolta originale; funzionalità da verificare.",
+      "description": "Aggregatore terzo per tracking spedizioni; molte funzioni richiedono JS. Preferire il sito del corriere per dati privati.",
       "tags": [],
       "weight": "standard",
-      "javascript": "unknown",
-      "type": "unknown",
+      "javascript": "required",
+      "type": "proxy",
       "status": "unchecked",
-      "risk": false,
-      "role": "primary",
+      "risk": true,
+      "role": "fallback",
       "essential": false,
       "emergency": false,
       "last_checked": null,
@@ -8175,7 +8303,14 @@
       "legacy": {
         "source": "1.0 recuperato"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://postal.ninja/",
+          "result": "Home dichiara che molte funzioni non vanno senza JS; tracking non provato."
+        }
+      ]
     },
     {
       "id": "b212",
@@ -8326,6 +8461,398 @@
           "method": "documentazione progetto",
           "source": "https://get.kiwix.org/en/solutions/applications/kiwix-reader/",
           "result": "Lettore ZIM documentato; nessun download o test del lettore."
+        }
+      ]
+    },
+    {
+      "id": "b217",
+      "name": "Mwmbl – ricerca indipendente",
+      "url": "https://mwmbl.org/",
+      "category": "Ricerca – motori e privacy",
+      "description": "Motore non profit con indice indipendente e codice aperto dichiarato AGPL. Complementare a Marginalia: qualità dei risultati e requisiti JS da provare.",
+      "tags": [
+        "search",
+        "foss",
+        "small",
+        "web",
+        "privacy",
+        "indice"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "independent",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "curatela-20261213"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://mwmbl.org/",
+          "result": "Home con campo di ricerca e dichiarazione del progetto recuperata; query non provata."
+        }
+      ]
+    },
+    {
+      "id": "b218",
+      "name": "Kagi Small Web – scoperta dei blog",
+      "url": "https://kagi.com/smallweb/",
+      "category": "Ricerca – motori e privacy",
+      "description": "Scoperta di contenuti indipendenti e blog; progetto aperto con feed RSS. Non è un motore generalista né una garanzia di pagine leggere.",
+      "tags": [
+        "indieweb",
+        "blog",
+        "rss",
+        "scoperta"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "index",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "curatela-20261213"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://blog.kagi.com/small-web",
+          "result": "Il progetto documenta sito e feed RSS; interfaccia recuperata da kagi.com/smallweb/, peso e JS non misurati."
+        }
+      ]
+    },
+    {
+      "id": "b219",
+      "name": "DICT.org – dizionari testuali",
+      "url": "https://www.dict.org/bin/Dict",
+      "category": "Traduzione e lingue",
+      "description": "Interfaccia a dizionari tramite protocollo DICT (RFC 2229), soprattutto inglese. Modulo semplice; ricerca e compatibilità No-JS da provare.",
+      "tags": [
+        "dizionario",
+        "definizioni",
+        "inglese",
+        "protocollo",
+        "rfc"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "independent",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "curatela-20261213"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://www.dict.org/",
+          "result": "Redirect al modulo /bin/Dict, campo ricerca e selettori recuperati; nessuna interrogazione effettuata."
+        }
+      ]
+    },
+    {
+      "id": "b220",
+      "name": "Liber Liber – biblioteca italiana",
+      "url": "https://liberliber.it/",
+      "category": "Libri / Lettura offline",
+      "description": "Libri e audiolibri in italiano con licenze indicate per opera; utile per scaricare EPUB e leggere offline. Non è un sito solo testo.",
+      "tags": [
+        "ebook",
+        "epub",
+        "audiolibri",
+        "italiano",
+        "manuzio",
+        "lettura",
+        "offline"
+      ],
+      "weight": "standard",
+      "javascript": "unknown",
+      "type": "independent",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "curatela-20261213"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://liberliber.it/",
+          "result": "Catalogo, sezioni opere, EPUB e licenze recuperati; download non provati."
+        }
+      ]
+    },
+    {
+      "id": "b222",
+      "name": "ANSA – elenco feed RSS",
+      "url": "https://www.ansa.it/sito/static/ansa_rss.html",
+      "category": "Notizie e RSS – standard",
+      "description": "Elenco ufficiale dei feed per reader RSS; uso soggetto alle condizioni ANSA, non equivale ad accesso integrale agli articoli. La pagina può presentare richieste di consenso.",
+      "tags": [
+        "rss",
+        "atom",
+        "notizie",
+        "italiane",
+        "feed",
+        "aggregatore"
+      ],
+      "weight": "standard",
+      "javascript": "unknown",
+      "type": "index",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "curatela-20261213"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://www.ansa.it/sito/static/ansa_rss.html",
+          "result": "Elenco indicizzato e condizioni di uso documentate; pagina con consent wall nello snapshot. Nessun feed testato."
+        }
+      ]
+    },
+    {
+      "id": "b223",
+      "name": "INGV – elenco terremoti",
+      "url": "https://terremoti.ingv.it/",
+      "category": "Notizie e RSS – Lite",
+      "description": "Elenco istituzionale dei terremoti registrati, con esportazione testuale e Atom. Non è un sistema di allerta anticipata né di soccorso.",
+      "tags": [
+        "terremoti",
+        "sismologia",
+        "dati",
+        "atom",
+        "italia"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "curatela-20261213"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://terremoti.ingv.it/",
+          "result": "Tabella eventi e link di esportazione Text/Atom recuperati; aggiornamento attuale e export non provati."
+        }
+      ]
+    },
+    {
+      "id": "b224",
+      "name": "RFI – infomobilità",
+      "url": "https://www.rfi.it/it/news-e-media/infomobilita.html",
+      "category": "Mappe e trasporti – strumenti",
+      "description": "Avvisi della rete ferroviaria: complemento a Viaggiatreno e Trenitalia per interruzioni e lavori. Pagina standard, con risorse di tracciamento osservate.",
+      "tags": [
+        "treni",
+        "ferrovia",
+        "ritardi",
+        "lavori",
+        "viabilità",
+        "italia"
+      ],
+      "weight": "standard",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "curatela-20261213"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://www.rfi.it/it/news-e-media/infomobilita.html",
+          "result": "Pagina istituzionale recuperata; markup di tracking osservato, non misurata banda."
+        }
+      ]
+    },
+    {
+      "id": "b225",
+      "name": "Organic Maps – mappe offline",
+      "url": "https://organicmaps.app/",
+      "category": "Mappe e trasporti – strumenti",
+      "description": "Progetto di navigazione libera basata su OSM. Richiede installazione e download anticipato delle mappe; non è navigazione web offline.",
+      "tags": [
+        "osm",
+        "foss",
+        "gps",
+        "mappe",
+        "escursioni",
+        "bici",
+        "offline"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "project",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "curatela-20261213"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://organicmaps.app/",
+          "result": "Il progetto documenta ricerca e navigazione offline, import/export GPX e mappe scaricabili; app non testata."
+        }
+      ]
+    },
+    {
+      "id": "b226",
+      "name": "Dillo – browser per hardware limitato",
+      "url": "https://dillo-browser.org/",
+      "category": "Indici, redirector e progetti",
+      "description": "Progetto di browser grafico libero e compatto per dispositivi modesti. Supporto a file locali e HTTPS dichiarato; richiede installazione, non è un frontend web.",
+      "tags": [
+        "retrocomputing",
+        "foss",
+        "browser",
+        "vintage",
+        "small",
+        "web"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "project",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "curatela-20261213"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://dillo-browser.org/",
+          "result": "Pagina ufficiale documenta obiettivi e piattaforme, repository migrato a server proprio; non installato."
+        }
+      ]
+    },
+    {
+      "id": "b227",
+      "name": "Wikivoyage – guida libera in italiano",
+      "url": "https://it.wikivoyage.org/wiki/Pagina_principale",
+      "category": "Viaggi, turismo e trasporti",
+      "description": "Guide di viaggio collaborative in italiano, complementari ai portali commerciali. Non sostituiscono le informazioni ufficiali di sicurezza.",
+      "tags": [
+        "viaggio",
+        "guida",
+        "turismo",
+        "wikimedia",
+        "italiano"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "curatela-20261213"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://it.wikivoyage.org/wiki/Pagina_principale",
+          "result": "Home, indice guida e ricerca recuperati; non misurato peso."
+        }
+      ]
+    },
+    {
+      "id": "b228",
+      "name": "Viaggiare Sicuri – Farnesina",
+      "url": "https://www.viaggiaresicuri.it/",
+      "category": "Viaggi, turismo e trasporti",
+      "description": "Portale ufficiale dell’Unità di Crisi per informazioni e avvisi sui Paesi. Distinto da CCISS; non classificato come No-JS.",
+      "tags": [
+        "viaggio",
+        "sicurezza",
+        "estero",
+        "farnesina",
+        "avvisi"
+      ],
+      "weight": "standard",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "curatela-20261213"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://www.esteri.it/it/unita_crisi/",
+          "result": "Ministero conferma il portale; pagina diretta recuperata senza testo estraibile. Funzione e accessibilità da provare."
         }
       ]
     }

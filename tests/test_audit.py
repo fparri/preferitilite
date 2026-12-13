@@ -15,3 +15,11 @@ class AuditTest(unittest.TestCase):
  def test_downgrade(self):self.assertEqual(c.Auditor().check('http://example.org/')['result'],'inconclusive')
  def test_throttle(self):
   a=c.Auditor();a.request=lambda u:{'http':429,'location':None};self.assertEqual(a.check('https://example.org/')['result'],'blocked_or_limited')
+
+ def test_review_selection(self):
+  rows=[dict(essential=False,emergency=False,risk=False,evidence=[]),dict(essential=True,emergency=False,risk=False,evidence=[]),dict(essential=False,emergency=False,risk=True,evidence=[]),dict(essential=False,emergency=False,risk=False,evidence=[{}])]
+  self.assertEqual(c.select_rows(rows,'priority'),rows[1:2]);self.assertEqual(c.select_rows(rows,'review'),rows[1:]);self.assertEqual(c.select_rows(rows,'all'),rows)
+ def test_checkpoint(self):
+  import tempfile,json
+  with tempfile.TemporaryDirectory() as t:
+   p=Path(t)/'audit.json';c.write_report(p,{'complete':False,'items':[]});self.assertFalse(json.loads(p.read_text())['complete']);c.write_report(p,{'complete':True,'items':[{'result':'inconclusive'}]});self.assertTrue(json.loads(p.read_text())['complete']);self.assertFalse(p.with_name(p.name+'.tmp').exists())

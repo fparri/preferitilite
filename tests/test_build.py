@@ -26,6 +26,12 @@ class BuildTest(unittest.TestCase):
   p=Parser((build.ROOT/'baseline/preferiti2.0.html').read_text());retired=json.loads((build.ROOT/'baseline/retired-v2.json').read_text());covered={r['url'] for r in self.data['items']}|{u for r in self.data['items'] for u in r['legacy_urls']}|{r['record']['url'] for r in retired};self.assertTrue(set(p.urls)<=covered)
   self.assertTrue(all(r['record']['status']=='retired' and r['record']['evidence'] for r in retired))
   old=Parser((build.ROOT/'baseline/preferiti.html').read_text());ledger=json.loads((build.ROOT/'baseline/reconciliation.json').read_text());self.assertEqual(set(old.urls),{r['url'] for r in ledger});ids={r['id'] for r in self.data['items']};self.assertTrue(all(r['target_id'] in ids or r['decision']=='archived' for r in ledger))
+ def test_retired_id_reserved(self):
+  import json
+  retired=json.loads((build.ROOT/'baseline/retired-v2.json').read_text());d=copy.deepcopy(self.data);d['items'][0]['id']=retired[-1]['record']['id'];self.assertRaises(ValueError,build.validate_retired,d,retired)
+ def test_xcancel_retired(self):
+  import json
+  retired=json.loads((build.ROOT/'baseline/retired-v2.json').read_text());self.assertTrue(any(r['record']['id']=='b074' and r['reason'] for r in retired));self.assertFalse(any(r['id']=='b074' for r in self.data['items']))
  def test_invalid_urls(self):
   for u in ['javascript:alert(1)','http://example.org','https://foo:pass@example.org','https://x\\evil','https://x:bad','https://','https://x\n']:
    self.assertFalse(build.valid_url(u))

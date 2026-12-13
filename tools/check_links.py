@@ -56,13 +56,24 @@ class Auditor:
         except (OSError,ValueError,http.client.HTTPException) as e:
             return {'result':'inconclusive','error':type(e).__name__+': '+str(e),'hops':hops,'final_url':current}
 
+def select_rows(rows,scope):
+    return [r for r in rows if scope=='all' or r['essential'] or r['emergency'] or (scope=='review' and (r['risk'] or r['evidence']))]
+
+def write_report(path,report):
+    path.parent.mkdir(parents=True,exist_ok=True)
+    temp=path.with_name(path.name+'.tmp')
+    temp.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    temp.replace(path)
+
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--scope',choices=['priority','all'],default='priority');p.add_argument('--limit',type=int);p.add_argument('--output',type=Path,default=Path('reports/link-audit.json'));a=p.parse_args();rows=load()['items']; rows=[r for r in rows if a.scope=='all' or r['essential'] or r['emergency']];rows=rows[:max(0,a.limit)] if a.limit is not None else rows
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--scope',choices=['priority','review','all'],default='priority');p.add_argument('--limit',type=int);p.add_argument('--output',type=Path,default=Path('reports/link-audit.json'));a=p.parse_args();rows=select_rows(load()['items'],a.scope);rows=rows[:max(0,a.limit)] if a.limit is not None else rows
     result=[];audit=Auditor()
+    report={'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'scope':a.scope,'method':'bounded HTTPS GET; HTTP evidence only, not functional or full transfer size','planned':len(rows),'complete':False,'items':result}
+    write_report(a.output,report)
     for r in rows:
         if r['category'] in ('Email','HomeBanking','AI','Cloud e produttività') or 'pagamenti' in r['category']:
             entry={'result':'skipped_sensitive','hops':[]}
         else:entry=audit.check(r['url'])
-        result.append({'id':r['id'],'url':r['url'],**entry});print(r['id'],entry['result'],flush=True)
-    a.output.parent.mkdir(parents=True,exist_ok=True);a.output.write_text(json.dumps({'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'scope':a.scope,'method':'bounded HTTPS GET; HTTP evidence only, not functional or full transfer size','items':result},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+        result.append({'id':r['id'],'url':r['url'],**entry});write_report(a.output,report);print(r['id'],entry['result'],flush=True)
+    report['complete']=True;write_report(a.output,report)
 if __name__=='__main__':main()

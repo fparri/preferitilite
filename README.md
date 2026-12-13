@@ -1,6 +1,6 @@
 # Preferiti Low-Band
 
-Raccolta personale di accesso al web, con attenzione a small web, servizi leggeri, browser datati e autonomia. Candidata 3.0, ciclo 11 dicembre 2026, **non release stabile**. 213 voci, tutte disponibili anche nella versione HTML pura. Le destinazioni richiedono una connessione; le classificazioni storiche Lite/No-JS sono stime, non misure attuali.
+Raccolta personale di accesso al web, con attenzione a small web, servizi leggeri, browser datati e autonomia. Candidata 3.0, ciclo 13 dicembre 2026, **non release stabile**. 223 voci, tutte disponibili anche nella versione HTML pura. Le destinazioni richiedono una connessione; le classificazioni storiche/editoriali Lite/No-JS sono stime, non misure attuali.
 
 ## Generare i file ufficiali con GitHub Actions
 
@@ -24,7 +24,7 @@ Nessun hosting, account o connessione iniziale richiesti dopo il download. Gli a
 
 Cerca per più parole in qualsiasi ordine: `wiby motori`, `reddit nojs`, `credit agricole`. Seleziona Vista e Categoria; l'opzione Solo Lite o No-JS restringe ai due gruppi in OR. Reset ripristina i filtri ma non cancella le stelle. Apri primo segue il primo link visibile; le stelle non aprono il sito. Il link all'indice ritorna alla directory. Le note e le stime restano leggibili senza JS; le funzioni avanzate scompaiono.
 
-Le stelle sono locali. In Gestisci le stelle → Esporta, copia il JSON e custodiscilo localmente; nella nuova pagina incollalo e premi Importa/unisci. L'importazione unisce e non cancella le stelle esistenti. Se lo storage è bloccato, puoi comunque usare le stelle temporaneamente e copiarle prima di chiudere. Non condividere il backup se contiene preferenze personali.
+Le stelle sono locali. In Gestisci le stelle → Esporta, copia il JSON e custodiscilo localmente; nella nuova pagina incollalo e premi Importa/unisci. L'importazione unisce e non cancella le stelle esistenti. Gli ID v3 inattivi (per esempio XCancel archiviato) restano nel backup ma non appaiono tra i risultati; il limite è 2000 ID. Se lo storage è bloccato, puoi comunque usare le stelle temporaneamente e copiarle prima di chiudere. Non condividere il backup se contiene preferenze personali.
 
 ### Migrazione 2.0
 
@@ -32,7 +32,7 @@ La vecchia chiave `preferiti-lowband-stars` viene letta automaticamente solo qua
 
 ## Audit dei link (separato)
 
-Actions → Manual link audit → Run workflow → `priority` oppure `all`. Lo script interroga soltanto URL pubblici selezionati, non effettua login e salta categorie sensibili. Il report JSON distingue HTTP, redirect, errori, blocchi e incertezza; non dimostra funzionamento, compatibilità No-JS, peso reale o affidabilità. Nessun aggiornamento automatico del catalogo. Non effettuare audit all'insaputa di chi gestisce il repository. Per un ciclo editoriale leggere CATALOG_AUDIT.md e MASTER.md.
+Actions → Manual link audit → Run workflow → `priority` (13), `review` (56, prioritari, fragili o con evidenze) oppure `all` (223 prima delle esclusioni sensibili). Lo script interroga soltanto URL pubblici selezionati, non effettua login e salta categorie sensibili. Il report JSON è aggiornato progressivamente e distingue `planned`, `complete`, HTTP, redirect, errori, blocchi e incertezza; non dimostra funzionamento, compatibilità No-JS, peso reale o affidabilità. Nessun aggiornamento automatico del catalogo. Non effettuare audit all'insaputa di chi gestisce il repository. Per un ciclo editoriale leggere CATALOG_AUDIT.md e MASTER.md.
 
 ## Sviluppo locale (non distribuzione ufficiale)
 

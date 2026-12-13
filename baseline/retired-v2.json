@@ -169,5 +169,72 @@
     "decision": "replaced",
     "target_id": "b065",
     "reason": "Dismissione Farside attestata dal gestore. Sostituzione con indice del progetto, non equivalente tecnico."
+  },
+  {
+    "record": {
+      "id": "b074",
+      "name": "XCancel – X/Twitter leggero",
+      "url": "https://xcancel.com/",
+      "category": "Social – frontend e fallback",
+      "description": "Viewer pubblico di X; sospensioni legali riportate nel 2026 e stato attuale non verificato. Solo fallback fragile.",
+      "tags": [
+        "com",
+        "fork",
+        "fragile",
+        "https",
+        "leggero",
+        "lite",
+        "livello4",
+        "lowband",
+        "nojs",
+        "privacy",
+        "social",
+        "twitter",
+        "x",
+        "xcancel",
+        "frontend",
+        "e",
+        "fallback"
+      ],
+      "weight": "lite",
+      "javascript": "none",
+      "type": "alternative",
+      "status": "retired",
+      "risk": true,
+      "role": "fallback",
+      "essential": false,
+      "emergency": false,
+      "last_checked": "2026-12-13",
+      "legacy_urls": [],
+      "legacy": {
+        "level": "4",
+        "status": "fragile",
+        "risk": "fragile",
+        "source": "2.0"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-11",
+          "method": "consultazione web documentale",
+          "source": "https://www.theregister.com/personal-tech/2026/09/15/twitter-workaround-worked-around-again-xs-lawyers-cancel-xcancel-again/5296581",
+          "result": "Sospensione riportata il 15 settembre; segnali successivi discordanti, non trattare come disponibile; ricontrollare."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "avviso del gestore recuperato",
+          "source": "https://xcancel.com/",
+          "result": "Avviso del gestore recuperato: servizio sospeso fino a nuovo avviso; snapshot non live. Archiviazione prudenziale, non prova di cessazione definitiva."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://github.com/zedeus/nitter",
+          "result": "Repository originale archiviato il 9 ottobre 2026; README documenta contestazione del 24 agosto."
+        }
+      ]
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Sospensione dichiarata dal gestore nello snapshot; nessun sostituto equivalente verificato. Rivalutare se riapre."
   }
 ]

@@ -29,6 +29,8 @@ with sync_playwright() as pw:
  page.locator('#backup').fill('{oops');page.locator('#import').click();assert 'non valido' in page.locator('#storage').inner_text();assert page.locator('#catalog li:visible').count()==1
  page.locator('#backup').fill(json.dumps({'version':1,'ids':[page.locator('#catalog li').nth(1).get_attribute('id')]}));page.locator('#import').click();assert page.locator('#catalog li:visible').count()==2
  page.locator('#backup').fill(json.dumps({'https://farside.link/redlib/':1,'https://farside.link/':1}));page.locator('#import').click();assert page.locator('#catalog li:visible').count()==3;assert 'non riconosciute: 1' in page.locator('#storage').text_content()
+ page.locator('#backup').fill(json.dumps({'version':1,'ids':['b074']}));page.locator('#import').click();assert page.locator('#catalog li:visible').count()==3;assert 'ID inattivi conservati: 1' in page.locator('#storage').text_content();page.locator('#export').click();assert 'b074' in json.loads(page.locator('#backup').input_value())['ids']
+ (navigate(page) if a.embedded else page.reload());page.locator('summary').click();page.locator('#export').click();assert 'b074' in json.loads(page.locator('#backup').input_value())['ids']
  assert not errors,errors;assert not any(u!=url and u.startswith(('https:','http:')) for u in requests),requests
  no=browser.new_page(java_script_enabled=False);navigate(no);assert not no.locator('#controls').is_visible();assert no.locator('#catalog li:visible').count()==n;assert no.locator('.star').count()==0
  navigate(no,lite=True);assert no.locator('section li:visible').count()==n;assert no.locator('script').count()==0

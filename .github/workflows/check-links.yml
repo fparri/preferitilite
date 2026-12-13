@@ -3,9 +3,9 @@ on:
   workflow_dispatch:
     inputs:
       scope:
-        description: Audit priority or all public catalog links
+        description: Audit priority, review (documented/fragile) or all public links
         type: choice
-        options: [priority, all]
+        options: [priority, review, all]
         default: priority
 permissions:
   contents: read

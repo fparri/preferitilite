@@ -1,10 +1,40 @@
-# Audit e curatela del catalogo — 11 dicembre 2026
+# Audit e curatela del catalogo — 13 dicembre 2026
 
 ## Esito e perimetro
 
-I due originali hanno 161 e 190 URL distinti (92 in comune, 259 nell'unione esatta). Nessun URL storico è stato cancellato senza riconciliazione. Nella 2.0: 187 record mantenuti (due aggiornamenti di URL canonico), tre Farside archiviati perché dismessi. Dalla 1.0: 92 URL esatti mantenuti, 21 ripristinati come servizi distinti, 9 ricondotti a equivalenti/endpoint già presenti, 39 archiviati per incertezza/obsolescenza/ridondanza. Cinque nuove voci. Totale 213 link attivi in 21 categorie. `baseline/reconciliation.json` e `baseline/retired-v2.json` riportano le decisioni per URL; `bookmarks.json` conserva le evidenze per record. Le voci originali sono leggibili nei due file baseline.
+I due originali contengono 161 e 190 URL distinti (92 in comune, 259 nell’unione esatta). Il ciclo 11 dicembre ha prodotto 213 voci; questo ciclo ne mantiene 212, aggiunge 11 e archivia XCancel: **223 voci in 21 categorie**. Provenienza: 186 voci 2.0, 21 recuperate dalla 1.0, 5 nuove del ciclo precedente, 11 nuove del presente ciclo. La 1.0 mantiene la riconciliazione 92 esatti, 21 recuperati, 9 equivalenti, 39 archiviati; nella 2.0 quattro record archiviati, tre Farside e XCancel. Nessuna perdita di URL originari senza traccia. `baseline/reconciliation.json`, `baseline/retired-v2.json` e `bookmarks.json` sono i registri verificabili.
 
-**Metodo:** confronto e validazione statica integrale, consultazione di fonti web pubbliche e repository, tentativi diretti limitati del checker (DNS bloccato). La consultazione web può restituire snapshot datati (spesso agosto 2026); non è un test funzionale, non misura JS, banda o TLS reale. Tutti i 213 attivi hanno status `unchecked`; 23 hanno evidenze documentali, tre ritirati per annuncio ufficiale. Non sono state effettuate prove di tutti i servizi, login, test No-JS o misure del loro peso. Classificazioni storiche: 53 Lite, 152 Standard, 8 peso ignoto; non benchmark. 17 link attivi sono marcati essenziali o rete debole. Il valore della ricerca non si misura dal numero di nuove aggiunte.
+**Metodo:** confronto integrale di dati/URL/ID e classificazioni, ricerca pubblica mirata su motori indipendenti, small web, fonti RSS italiane, lettura offline, browser vintage, trasporti, frontend e candidati già proposti. Fonti ufficiali e documentali, comunità e directory soltanto per scoperta. 42 voci attive hanno ricevuto osservazioni nuove (11 nuove e 31 preesistenti), 47 voci attive hanno almeno un'evidenza cumulativa; altre 176 non hanno ancora osservazioni documentali registrate. Quattro richieste dirette in questo ciclo bloccate da DNS. Gli snapshot possono essere datati, quindi nessuna certificazione di operatività, JS o traffico. Tutti i 223 status attivi sono unchecked. 50 Lite, 156 Standard, 17 peso ignoto; 23 No-JS, 93 JS richiesto, 107 JS ignoto, stime editoriali/storiche. 13 prioritari, 19 rischio/fragile. La ricerca non si misura dal numero di aggiunte.
+
+## Nuove voci del 13 dicembre (11)
+
+| Voce / fonte | Valore aggiunto rispetto al catalogo | Limite / classificazione prudente |
+|---|---|---|
+| Mwmbl — https://mwmbl.org/ | Indice indipendente non profit e FOSS dichiarato AGPL, complementare a Wiby/Marginalia | Modulo recuperato; qualità ricerca e JS non provati |
+| Kagi Small Web — https://kagi.com/smallweb/ e https://blog.kagi.com/small-web | Scoperta blog e feed, diversa dalla ricerca per parola chiave | Interfaccia moderna, nessuna garanzia di peso o privacy delle destinazioni |
+| DICT.org — https://www.dict.org/bin/Dict | Dizionari via standard RFC 2229, modulo minimale distinto da traduttori moderni | Query non provata; prevalentemente inglese, JS/peso ignoti |
+| Liber Liber — https://liberliber.it/ | Libri/EPUB/audiolibri italiani, complementare a Gutenberg e Standard Ebooks | Pagina standard; licenza da verificare per opera, download non provati |
+| ANSA feed — https://www.ansa.it/sito/static/ansa_rss.html | Endpoint ufficiale RSS italiano, lettura in aggregatori invece della home | Condizioni d'uso non commerciale, consent wall osservato; feed non testati e non danno accesso integrale |
+| INGV — https://terremoti.ingv.it/ | Elenco istituzionale e export Text/Atom, funzione mancante | Snapshot con tabella; non misura di aggiornamento odierno, non allerta anticipata |
+| RFI — https://www.rfi.it/it/news-e-media/infomobilita.html | Avvisi rete e lavori, diverso dal singolo treno di Viaggiatreno | Pagina standard, risorsa tracking osservata; non misurata |
+| Organic Maps — https://organicmaps.app/ | Preparazione reale di navigazione offline, complemento ai planner web | Progetto/app da installare e mappe da scaricare; non frontend web né prova indipendente delle dichiarazioni privacy |
+| Dillo — https://dillo-browser.org/ | Browser libero per hardware modesto, utile per collaudo e accesso locale | Progetto da installare, non verificato su dispositivo; dominio dillo.org non più del progetto secondo il sito |
+| Wikivoyage — https://it.wikivoyage.org/wiki/Pagina_principale | Guida collaborativa in italiano, alternativa editoriale ai portali commerciali | Pagina con indice recuperata, non misurata; non fonte ufficiale di sicurezza |
+| Viaggiare Sicuri — https://www.viaggiaresicuri.it/ e https://www.esteri.it/it/unita_crisi/ | Fonte istituzionale per viaggi esteri che mancava, distinta da CCISS | Ministero conferma endpoint, pagina diretta senza testo estraibile; JS e funzionalità non verificati |
+
+Lobsters (https://lobste.rs/) era già presente: aggiornato b157, non aggiunto due volte. Il validatore ha intercettato il tentativo di duplicazione. Fonti della ricerca Dillo FOSDEM 2025 https://dillo-browser.org/fosdem-2025/ e documentazione del progetto Mwmbl; nessuna collezione o codice copiati. Miniflux già presente: confermato progetto self-host con PostgreSQL o hosting a pagamento, non reader pubblico immediato (https://miniflux.app/).
+
+## Correzioni e monitoraggio del 13 dicembre
+
+- **XCancel**: https://xcancel.com/ restituisce nello snapshot un avviso del gestore di sospensione fino a nuovo avviso. Il repository originale Nitter https://github.com/zedeus/nitter risulta archiviato il 9 ottobre 2026; README documenta contestazione del 24 agosto. Archiviato b074, non promossa alcuna istanza alternativa senza nuova prova. Non si può escludere una futura riapertura. ID riservato e stelle v3 inattive conservate.
+- **68k.news**, CNN Lite, CloudTube: accesso documentale inconcludente, non prova di cessazione. 68k declassato da essenziale/rete debole, peso e JS ignoti; CNN segnalato fragile. Non sostituire automaticamente con mirror. CBC Lite citato da Perkins e directory, ma endpoint bloccato allo strumento; resta candidato.
+- **Textise**: https://www.textise.net/ documenta limiti anti-bot e cookie wall. Tolto dai prioritari, JS ignoto, resta proxy pubblico. **gdir** https://gdir.telae.net/ dichiara No-JS, percorso non testato; chiarito che non è ufficiale Google, tolta etichetta essenziale. **Invidious** indice non è playback, tolta etichetta rete debole. **Foreca** https://foreca.mobi/ include icone e iframe di tracking nello snapshot, JS ignoto. Queste correzioni non derivano da misure di peso.
+- **FrogFind** dichiara DuckDuckGo come motore sottostante, non indice indipendente; Marginalia consiglia Old Search ai browser testuali. Wiby, DDG Lite, NPR, Televideo, Gutenberg, Hacker News e Old Reddit: pagine/indici recuperati, non prove funzionali. Wttr e Viaggiatreno ancora inconcludenti, restano da verificare su rete reale. Link a Quora non testato.
+- **Bird.makeup e LibMedium**: home/form recuperati (https://bird.makeup/ e https://libmedium.batsense.net/), non provati accesso upstream o conversione; fallback, niente dati privati. CCISS https://www.cciss.it/ non accessibile, ma MIT https://www.mit.gov.it/ ne documenta lo scopo stradale. Corretto nome nella candidata precedente; ora aggiunta fonte distinta della Farnesina.
+- **Recuperi 1.0**: HotelAlerts (avvisi email/SMS, eventuale piano a pagamento), FileTransfer (invio file, non testato), FlightStats (funzioni gratuite/premium), Edenred4You (account), Postal Ninja (aggregatore con JS richiesto per molte funzioni, preferire sito corriere per dati privati), forum Telefonino.net (inconcludente). Sei riesaminati documentalmente; restanti 15 da verificare. Non rimossi servizi personali standard senza motivazione.
+- **Candidati non promossi**: RaiNews RSS https://www.rainews.it/rss (archivio indicizzato, elenco effettivo non visibile nello snapshot), libreria online Kiwix (blocco Anubis, non prova guasto), Gutenberg italiano (indice di oltre 3000 righe, già raggiungibile da Gutenberg), Ventusky (funzione cartografica sovrapposta a Meteoblue), Wikidata (complementare per dati strutturati ma non priorità per uso quotidiano), OpenBenches (utilità molto specialistica), altri frontend pubblici (istanze non verificate), utility generiche di testo (nessun vantaggio specifico sufficientemente provato). Nessun nuovo proxy login o mirror Nitter. Non dichiarare alternative No-JS senza prova.
+
+## Decisioni consolidate del ciclo 11 dicembre (storia e riferimenti)
 
 ## P0: correzioni concrete
 
@@ -16,11 +46,11 @@ I due originali hanno 161 e 190 URL distinti (92 in comune, 259 nell'unione esat
 | Marginalia | Aggiornare URL a https://marginalia-search.com/; tenere anche Old Search | La pagina https://search.marginalia.nu/ reindirizza alla nuova, raccomanda old-search per browser testuali. Funzione ricerca non provata |
 | Whoogle storico | Non ripristinare | Chiusura dichiarata 24 luglio 2026, repo archiviato 14 agosto: https://github.com/benbusby/whoogle-search/blob/main/README.md |
 | Gmail Basic HTML | Non ripristinare; mantenere ufficiale | Ritiro annunciato per gennaio 2024: https://support.google.com/mail/thread/234876719/basic-html-mode-is-no-longer-an-option?hl=en ; gli altri vecchi endpoint non attestati |
-| XCancel / Nitter | XCancel solo fallback fragile, Nitter storico in archivio | Sospensioni riportate 15 settembre 2026, https://www.theregister.com/personal-tech/2026/09/15/twitter-workaround-worked-around-again-xs-lawyers-cancel-xcancel-again/5296581 ; fonti successive discordanti sulla riapertura (https://monero.observer/x-corp-demands-permanent-takedown-of-nitter/). Non certificare stato attuale; verificare direttamente |
+| XCancel / Nitter (decisione storica, superata il 13 dicembre) | XCancel allora fallback fragile, Nitter storico in archivio | Sospensioni riportate 15 settembre 2026, https://www.theregister.com/personal-tech/2026/09/15/twitter-workaround-worked-around-again-xs-lawyers-cancel-xcancel-again/5296581 ; fonti successive discordanti sulla riapertura (https://monero.observer/x-corp-demands-permanent-takedown-of-nitter/). Non certificare stato attuale; verificare direttamente |
 | Mojeek/Brave/Startpage/TikTok | Rimuovere flag rischio storico incoerente dove non motivato; non assegnare ok | Distinguere rischio da ruolo, provenienza e operatività. Brave/Startpage rimangono motori principali standard; classificazioni non misurate |
 | Textise/gdir | Marcare proxy pubblico e rischio | Il reader rimuove risorse da pagine recuperate; gdir dichiara interfaccia senza JS; funzione non provata. Non inviare dati privati. https://www.textise.net/ ; https://gdir.telae.net/ |
 
-## Nuove voci (5): valore aggiunto e limiti
+## Nuove voci dell’11 dicembre (5): valore aggiunto e limiti
 
 | Servizio | Decisione / confronto | Fonte e limiti |
 |---|---|---|
@@ -30,7 +60,7 @@ I due originali hanno 161 e 190 URL distinti (92 in comune, 259 nell'unione esat
 | Redlib elenco | Aggiungere sostituto indipendente da Farside | https://github.com/redlib-org/redlib-instances ; indice, non viewer, istanze da verificare |
 | Kiwix progetto | Aggiungere strumento per preparare letture davvero offline, diverso da semplice proxy | https://kiwix.org/en/about/ ; https://get.kiwix.org/en/solutions/applications/kiwix-reader/ ; lettore ZIM e download anticipato, potenzialmente grande. Non chiamarlo servizio web leggero già operativo |
 
-## Nucleo prioritario: osservazioni documentali, non collaudo
+## Nucleo prioritario, osservazioni del ciclo precedente: osservazioni documentali, non collaudo
 
 | Endpoint | Evidenza / limite |
 |---|---|
@@ -56,7 +86,7 @@ I due tentativi HTTP diretti su DuckDuckGo e Marginalia sono falliti nella risol
 
 ## Recuperi storici e candidati non promossi
 
-Sono ripristinati 21 servizi distinti presenti solo nella 1.0 (tra cui Wired, MondoInTasca, BlaBlaCar, Europcar, Ticketone, Hotels.com, TripIt, servizi meteo, tracking, Wttr immagine/guida, FileTransfer). Si tratta di recuperi editoriali prudenti per evitare perdite di utilità, **non verificati operativamente**. Il forum con indirizzo telefonino.net viene chiamato Telefonino.net, non HDBlog. Nove URL ricondotti a endpoint equivalenti già nel catalogo (mappa completa in JSON). Gli altri 39 restano in archivio; non riaggiungere vecchi proxy/servizi account senza prova concreta. Recuperi da riesaminare, soprattutto HotelAlerts e servizi storici non documentati in questa ricerca.
+Nel ciclo precedente sono stati ripristinati 21 servizi distinti presenti solo nella 1.0 (tra cui Wired, MondoInTasca, BlaBlaCar, Europcar, Ticketone, Hotels.com, TripIt, servizi meteo, tracking, Wttr immagine/guida, FileTransfer). Si tratta di recuperi editoriali prudenti per evitare perdite di utilità, **non verificati operativamente**. Il forum con indirizzo telefonino.net viene chiamato Telefonino.net, non HDBlog. Nove URL ricondotti a endpoint equivalenti già nel catalogo (mappa completa in JSON). Gli altri 39 restano in archivio; non riaggiungere vecchi proxy/servizi account senza prova concreta. Recuperi da riesaminare, soprattutto HotelAlerts e servizi storici non documentati in questa ricerca.
 
 CBC Lite: fonte di scoperta https://www.perkins.org/resource/5-free-accessible-news-apps-low-vision/ e https://github.com/localjo/awesome-text-only-news ; https://www.cbc.ca/lite/ non accessibile allo strumento. Candidato, non aggiunto. La libreria web Kiwix https://browse.library.kiwix.org/ ha restituito un blocco Anubis allo strumento: non classificare come guasto, non promuovere come No-JS; aggiunto invece il progetto/documentazione. Wikipedia mobile: link presente sul sito principale ma accesso allo strumento inconcludente; nessuna duplicazione del sito ufficiale per principio. Nitter/XCancel: non aggiungere una serie di mirror solo sulla base di liste non verificate.
 
