@@ -32,23 +32,14 @@
       "description": "Indice delle istanze pubbliche di 4get; scegliere un gestore fidato. Non è il motore diretto.",
       "tags": [
         "4get",
-        "fallback",
-        "fragile",
-        "https",
         "instances",
         "istanze",
         "lista",
-        "lite",
-        "livello4",
-        "lowband",
         "meta",
         "motore",
-        "nojs",
         "privacy",
         "ricerca",
-        "ufficiale",
-        "motori",
-        "e"
+        "motori"
       ],
       "weight": "unknown",
       "javascript": "unknown",
@@ -64,7 +55,27 @@
         "level": "4",
         "status": "fallback",
         "risk": "fragile",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "4get",
+          "fallback",
+          "fragile",
+          "https",
+          "instances",
+          "istanze",
+          "lista",
+          "lite",
+          "livello4",
+          "lowband",
+          "meta",
+          "motore",
+          "nojs",
+          "privacy",
+          "ricerca",
+          "ufficiale",
+          "motori",
+          "e"
+        ]
       },
       "evidence": [
         {
@@ -89,14 +100,8 @@
       "tags": [
         "automazione",
         "bing",
-        "com",
-        "e",
-        "https",
-        "livello3",
         "operatori",
         "portali",
-        "standard",
-        "www",
         "ricerca",
         "motori",
         "privacy"
@@ -115,7 +120,22 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "automazione",
+          "bing",
+          "com",
+          "e",
+          "https",
+          "livello3",
+          "operatori",
+          "portali",
+          "standard",
+          "www",
+          "ricerca",
+          "motori",
+          "privacy"
+        ]
       },
       "evidence": [
         {
@@ -139,20 +159,13 @@
       "description": "Fallback moderno con indice indipendente; più pesante dei motori Lite, ma stabile e utile quando i proxy non vanno.",
       "tags": [
         "brave",
-        "com",
-        "fallback",
-        "https",
         "indipendente",
-        "lite",
-        "livello4",
         "motore",
         "privacy",
         "privata",
         "ricerca",
         "search",
-        "standard",
-        "motori",
-        "e"
+        "motori"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -168,7 +181,24 @@
         "level": "4",
         "status": "fallback",
         "risk": "fragile",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "brave",
+          "com",
+          "fallback",
+          "https",
+          "indipendente",
+          "lite",
+          "livello4",
+          "motore",
+          "privacy",
+          "privata",
+          "ricerca",
+          "search",
+          "standard",
+          "motori",
+          "e"
+        ]
       },
       "evidence": [
         {
@@ -191,18 +221,11 @@
       "category": "Ricerca – motori e privacy",
       "description": "Versione HTML ufficiale di DuckDuckGo: più completa della Lite, ma ancora senza JavaScript.",
       "tags": [
-        "com",
         "duckduckgo",
         "html",
-        "https",
-        "lite",
-        "livello1",
-        "lowband",
         "motori",
-        "nojs",
         "privacy",
-        "ricerca",
-        "e"
+        "ricerca"
       ],
       "weight": "lite",
       "javascript": "none",
@@ -218,7 +241,21 @@
         "level": "1",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "duckduckgo",
+          "html",
+          "https",
+          "lite",
+          "livello1",
+          "lowband",
+          "motori",
+          "nojs",
+          "privacy",
+          "ricerca",
+          "e"
+        ]
       },
       "evidence": [
         {
@@ -253,19 +290,10 @@
       "category": "Ricerca – motori e privacy",
       "description": "Ricerca essenziale, ottima con banda limitata.",
       "tags": [
-        "com",
         "duckduckgo",
-        "emergenza",
-        "essenziale",
-        "https",
-        "lite",
-        "livello1",
-        "lowband",
         "motori",
-        "nojs",
         "privacy",
-        "ricerca",
-        "e"
+        "ricerca"
       ],
       "weight": "lite",
       "javascript": "none",
@@ -281,7 +309,22 @@
         "level": "1",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "duckduckgo",
+          "emergenza",
+          "essenziale",
+          "https",
+          "lite",
+          "livello1",
+          "lowband",
+          "motori",
+          "nojs",
+          "privacy",
+          "ricerca",
+          "e"
+        ]
       },
       "evidence": [
         {
@@ -328,21 +371,13 @@
       "category": "Ricerca – motori e privacy",
       "description": "Motore utile per pagine leggere, web testuale e contenuti non commerciali.",
       "tags": [
-        "emergenza",
-        "essenziale",
-        "https",
-        "lite",
-        "livello1",
-        "lowband",
         "marginalia",
         "motori",
-        "nojs",
         "privacy",
         "ricerca",
         "search",
         "testuale",
-        "web",
-        "e"
+        "web"
       ],
       "weight": "lite",
       "javascript": "none",
@@ -360,7 +395,24 @@
         "level": "1",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "emergenza",
+          "essenziale",
+          "https",
+          "lite",
+          "livello1",
+          "lowband",
+          "marginalia",
+          "motori",
+          "nojs",
+          "privacy",
+          "ricerca",
+          "search",
+          "testuale",
+          "web",
+          "e"
+        ]
       },
       "evidence": [
         {
@@ -396,20 +448,14 @@
       "description": "Interfaccia Marginalia consigliata per browser testuali o molto vecchi: meno CSS moderno, stesso indice.",
       "tags": [
         "browser",
-        "https",
-        "lite",
-        "livello1",
-        "lowband",
         "marginalia",
         "motori",
-        "nojs",
         "old",
         "privacy",
         "ricerca",
         "search",
         "testuale",
-        "vecchi",
-        "e"
+        "vecchi"
       ],
       "weight": "lite",
       "javascript": "none",
@@ -425,7 +471,24 @@
         "level": "1",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "browser",
+          "https",
+          "lite",
+          "livello1",
+          "lowband",
+          "marginalia",
+          "motori",
+          "nojs",
+          "old",
+          "privacy",
+          "ricerca",
+          "search",
+          "testuale",
+          "vecchi",
+          "e"
+        ]
       },
       "evidence": [
         {
@@ -448,23 +511,14 @@
       "category": "Ricerca – motori e privacy",
       "description": "Motore con indice indipendente; il gestore dichiara assenza di tracking. Ricerca e prestazioni da provare.",
       "tags": [
-        "affidabile",
-        "com",
-        "fallback",
-        "https",
         "indipendente",
-        "lite",
-        "livello1",
-        "lowband",
         "mojeek",
         "motore",
         "no",
         "privacy",
         "ricerca",
         "tracking",
-        "www",
-        "motori",
-        "e"
+        "motori"
       ],
       "weight": "lite",
       "javascript": "none",
@@ -480,7 +534,26 @@
         "level": "1",
         "status": "ok",
         "risk": "fragile",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "affidabile",
+          "com",
+          "fallback",
+          "https",
+          "indipendente",
+          "lite",
+          "livello1",
+          "lowband",
+          "mojeek",
+          "motore",
+          "no",
+          "privacy",
+          "ricerca",
+          "tracking",
+          "www",
+          "motori",
+          "e"
+        ]
       },
       "evidence": [
         {
@@ -505,11 +578,7 @@
       "tags": [
         "digital",
         "gardens",
-        "https",
         "indieweb",
-        "lite",
-        "livello2",
-        "lowband",
         "motori",
         "personal",
         "privacy",
@@ -517,8 +586,7 @@
         "search",
         "searchmysite",
         "small",
-        "web",
-        "e"
+        "web"
       ],
       "weight": "lite",
       "javascript": "unknown",
@@ -534,7 +602,25 @@
         "level": "2",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "digital",
+          "gardens",
+          "https",
+          "indieweb",
+          "lite",
+          "livello2",
+          "lowband",
+          "motori",
+          "personal",
+          "privacy",
+          "ricerca",
+          "search",
+          "searchmysite",
+          "small",
+          "web",
+          "e"
+        ]
       },
       "evidence": [
         {
@@ -557,19 +643,14 @@
       "category": "Ricerca – motori e privacy",
       "description": "Indice SearXNG con metriche di istanze pubbliche; non è un motore di ricerca diretto. Preferire istanze fidate.",
       "tags": [
-        "https",
         "indice",
         "istanze",
-        "lite",
-        "livello4",
-        "lowband",
         "motori",
         "privacy",
         "ricerca",
         "searx",
         "searxng",
-        "space",
-        "e"
+        "space"
       ],
       "weight": "unknown",
       "javascript": "unknown",
@@ -585,7 +666,22 @@
         "level": "4",
         "status": "fallback",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "https",
+          "indice",
+          "istanze",
+          "lite",
+          "livello4",
+          "lowband",
+          "motori",
+          "privacy",
+          "ricerca",
+          "searx",
+          "searxng",
+          "space",
+          "e"
+        ]
       },
       "evidence": [
         {
@@ -615,24 +711,16 @@
       "description": "Fallback stabile per risultati simili a Google e funzione Anonymous View; più pesante di DuckDuckGo Lite.",
       "tags": [
         "anonymous",
-        "com",
-        "fallback",
         "google",
         "google-like",
-        "https",
         "like",
-        "lite",
-        "livello4",
         "motore",
         "privacy",
         "ricerca",
         "risultati",
-        "standard",
         "startpage",
         "view",
-        "www",
-        "motori",
-        "e"
+        "motori"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -648,7 +736,28 @@
         "level": "4",
         "status": "fallback",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "anonymous",
+          "com",
+          "fallback",
+          "google",
+          "google-like",
+          "https",
+          "like",
+          "lite",
+          "livello4",
+          "motore",
+          "privacy",
+          "ricerca",
+          "risultati",
+          "standard",
+          "startpage",
+          "view",
+          "www",
+          "motori",
+          "e"
+        ]
       },
       "evidence": [
         {
@@ -671,21 +780,13 @@
       "category": "Ricerca – motori e privacy",
       "description": "Motore utile per scoprire pagine semplici, leggere e dal sapore old web.",
       "tags": [
-        "emergenza",
-        "essenziale",
-        "https",
-        "lite",
-        "livello1",
-        "lowband",
         "motori",
-        "nojs",
         "old",
         "privacy",
         "ricerca",
         "search",
         "web",
-        "wiby",
-        "e"
+        "wiby"
       ],
       "weight": "lite",
       "javascript": "none",
@@ -701,7 +802,24 @@
         "level": "1",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "emergenza",
+          "essenziale",
+          "https",
+          "lite",
+          "livello1",
+          "lowband",
+          "motori",
+          "nojs",
+          "old",
+          "privacy",
+          "ricerca",
+          "search",
+          "web",
+          "wiby",
+          "e"
+        ]
       },
       "evidence": [
         {
@@ -738,22 +856,13 @@
       "tags": [
         "breezewiki",
         "breezewiki.com",
-        "e",
-        "fallback",
         "fandom",
-        "https",
         "leggero",
-        "lite",
-        "livello4",
-        "nojs",
         "phantom",
         "reader",
         "strumenti",
-        "ultra-leggeri",
         "wiki",
-        "archivi",
-        "ultra",
-        "leggeri"
+        "archivi"
       ],
       "weight": "lite",
       "javascript": "none",
@@ -769,7 +878,27 @@
         "level": "4",
         "status": "fallback",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "breezewiki",
+          "breezewiki.com",
+          "e",
+          "fallback",
+          "fandom",
+          "https",
+          "leggero",
+          "lite",
+          "livello4",
+          "nojs",
+          "phantom",
+          "reader",
+          "strumenti",
+          "ultra-leggeri",
+          "wiki",
+          "archivi",
+          "ultra",
+          "leggeri"
+        ]
       },
       "evidence": [
         {
@@ -786,74 +915,13 @@
       }
     },
     {
-      "id": "b016",
-      "name": "LibMedium – Medium frontend",
-      "url": "https://libmedium.batsense.net/",
-      "category": "Reader, wiki e archivi",
-      "description": "Proxy pubblico per articoli Medium; utile come fallback. Non inviare URL privati o credenziali.",
-      "tags": [
-        "batsense",
-        "e",
-        "fallback",
-        "frontend",
-        "https",
-        "leggeri",
-        "libmedium",
-        "lite",
-        "livello4",
-        "lowband",
-        "medium",
-        "net",
-        "privacy",
-        "reader",
-        "scribe",
-        "strumenti",
-        "ultra",
-        "ultra-leggeri",
-        "wiki",
-        "archivi"
-      ],
-      "weight": "lite",
-      "javascript": "unknown",
-      "type": "proxy",
-      "status": "unchecked",
-      "risk": true,
-      "role": "fallback",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "level": "4",
-        "status": "fallback",
-        "risk": "fragile",
-        "source": "2.0"
-      },
-      "evidence": [
-        {
-          "date": "2026-12-13",
-          "method": "consultazione web documentale",
-          "source": "https://libmedium.batsense.net/",
-          "result": "Home del proxy recuperata con link demo; conversione articoli non provata."
-        }
-      ],
-      "admission": {
-        "mode": "direct",
-        "date": "2026-12-13",
-        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
-      }
-    },
-    {
       "id": "b018",
       "name": "Textise – reader solo testo",
       "url": "https://www.textise.net/",
       "category": "Reader, wiki e archivi",
-      "description": "Proxy di lettura testuale; il gestore segnala limiti per siti con cookie wall o protezione anti-bot. Non inviare dati privati.",
+      "description": "Proxy testuale, mantenuto espressamente dall’autore; può fallire su cookie wall/anti-bot. Non inviare dati privati.",
       "tags": [
-        "e",
         "immagini",
-        "livello1",
-        "lowband",
         "pagine",
         "privacy",
         "pubblicita",
@@ -863,12 +931,9 @@
         "strumenti",
         "testo",
         "textise",
-        "ultra-leggeri",
         "web",
         "wiki",
-        "archivi",
-        "ultra",
-        "leggeri"
+        "archivi"
       ],
       "weight": "lite",
       "javascript": "unknown",
@@ -884,7 +949,28 @@
         "level": "1",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "e",
+          "immagini",
+          "livello1",
+          "lowband",
+          "pagine",
+          "privacy",
+          "pubblicita",
+          "reader",
+          "script",
+          "solo",
+          "strumenti",
+          "testo",
+          "textise",
+          "ultra-leggeri",
+          "web",
+          "wiki",
+          "archivi",
+          "ultra",
+          "leggeri"
+        ]
       },
       "evidence": [
         {
@@ -904,6 +990,12 @@
           "method": "consultazione web documentale, snapshot (non test funzionale)",
           "source": "https://www.textise.net/",
           "result": "Il gestore documenta limiti causati da consenso cookie e firewall anti-bot; conversione non provata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://www.textise.net/",
+          "result": "Proxy testuale, mantenuto espressamente dall’autore; può fallire su cookie wall/anti-bot. Non inviare dati privati."
         }
       ],
       "admission": {
@@ -922,21 +1014,17 @@
         "reader",
         "wiki",
         "strumenti",
-        "ultra",
-        "leggeri",
         "wayback",
         "machine",
         "pagine",
         "archiviate",
         "web",
         "archive",
-        "org",
         "recupera",
         "versioni",
         "morte",
         "utile",
         "quando",
-        "un",
         "link",
         "non",
         "funziona",
@@ -949,12 +1037,7 @@
         "now",
         "snapshot",
         "recupero",
-        "lite",
-        "js",
-        "affidabile",
-        "livello2",
-        "archivi",
-        "e"
+        "archivi"
       ],
       "weight": "lite",
       "javascript": "unknown",
@@ -970,7 +1053,45 @@
         "level": "2",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "reader",
+          "wiki",
+          "strumenti",
+          "ultra",
+          "leggeri",
+          "wayback",
+          "machine",
+          "pagine",
+          "archiviate",
+          "web",
+          "archive",
+          "org",
+          "recupera",
+          "versioni",
+          "morte",
+          "utile",
+          "quando",
+          "un",
+          "link",
+          "non",
+          "funziona",
+          "piu",
+          "sito",
+          "cambiato",
+          "internet",
+          "save",
+          "page",
+          "now",
+          "snapshot",
+          "recupero",
+          "lite",
+          "js",
+          "affidabile",
+          "livello2",
+          "archivi",
+          "e"
+        ]
       },
       "evidence": [
         {
@@ -994,17 +1115,12 @@
       "description": "Versione testuale ufficiale CNN; accesso e aggiornamento da ricontrollare. Non garantita.",
       "tags": [
         "cnn",
-        "fallback",
         "internazionale",
         "lettura",
-        "lite",
-        "livello4",
-        "lowband",
         "news",
         "notizie",
         "text-only",
         "usa",
-        "e",
         "rss"
       ],
       "weight": "lite",
@@ -1021,7 +1137,22 @@
         "level": "4",
         "status": "fallback",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "cnn",
+          "fallback",
+          "internazionale",
+          "lettura",
+          "lite",
+          "livello4",
+          "lowband",
+          "news",
+          "notizie",
+          "text-only",
+          "usa",
+          "e",
+          "rss"
+        ]
       },
       "evidence": [
         {
@@ -1050,98 +1181,22 @@
       }
     },
     {
-      "id": "b022",
-      "name": "Google News – 68k",
-      "url": "https://68k.news/",
-      "category": "Notizie e RSS – Lite",
-      "description": "Aggregatore testuale storico non verificato: fallback fragile, non usarlo come unica fonte.",
-      "tags": [
-        "68k",
-        "google",
-        "https",
-        "lettura",
-        "livello1",
-        "lowband",
-        "news",
-        "notizie",
-        "only",
-        "text",
-        "text-only",
-        "e",
-        "rss"
-      ],
-      "weight": "unknown",
-      "javascript": "unknown",
-      "type": "unknown",
-      "status": "unchecked",
-      "risk": true,
-      "role": "fallback",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "level": "1",
-        "status": "ok",
-        "risk": "",
-        "source": "2.0"
-      },
-      "evidence": [
-        {
-          "date": "2026-12-11",
-          "method": "consultazione web documentale",
-          "source": "https://68k.news/",
-          "result": "Non accessibile allo strumento web: non prova guasto."
-        },
-        {
-          "date": "2026-12-13",
-          "method": "consultazione web documentale",
-          "source": "https://68k.news/",
-          "result": "Nuovo tentativo documentale inconcludente; non prova di guasto. Rimosse etichette essenziale/rete debole, resta fallback fragile."
-        },
-        {
-          "date": "2026-12-13",
-          "method": "consultazione web documentale, snapshot (non test funzionale)",
-          "source": "https://68k.news/",
-          "result": "Seconda consultazione non estraibile; resta fallback fragile."
-        },
-        {
-          "date": "2026-12-13",
-          "method": "riesame r7: consultazione web documentale (non test funzionale)",
-          "source": "https://68k.news/",
-          "result": "Nuovo accesso documentale inconcludente, mantenere fallback fragile."
-        }
-      ],
-      "admission": {
-        "mode": "direct",
-        "date": "2026-12-13",
-        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
-      }
-    },
-    {
       "id": "b023",
       "name": "Hacker News ufficiale",
       "url": "https://news.ycombinator.com/",
       "category": "Notizie e RSS – Lite",
       "description": "Il sito ufficiale è già molto leggero: HTML essenziale, ottimo su browser vecchi e connessioni lente.",
       "tags": [
-        "essenziale",
         "hacker",
         "hackernews",
         "hn",
         "lettura",
-        "lite",
-        "livello1",
-        "lowband",
         "news",
-        "nojs",
         "notizie",
         "startup",
         "tecnologia",
         "text-only",
-        "ufficiale",
         "ycombinator",
-        "e",
         "rss"
       ],
       "weight": "lite",
@@ -1158,7 +1213,27 @@
         "level": "1",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "essenziale",
+          "hacker",
+          "hackernews",
+          "hn",
+          "lettura",
+          "lite",
+          "livello1",
+          "lowband",
+          "news",
+          "nojs",
+          "notizie",
+          "startup",
+          "tecnologia",
+          "text-only",
+          "ufficiale",
+          "ycombinator",
+          "e",
+          "rss"
+        ]
       },
       "evidence": [
         {
@@ -1193,12 +1268,9 @@
       "category": "Notizie e RSS – Lite",
       "description": "Notizie sintetiche con rimandi alle fonti. Snapshot testuale recuperato, aggiornamento corrente e peso da verificare.",
       "tags": [
-        "https",
         "legible",
         "legiblenews.com",
         "lettura",
-        "lite",
-        "livello2",
         "news",
         "notizie",
         "ok",
@@ -1207,8 +1279,6 @@
         "testuali",
         "text",
         "text-only",
-        "unknown",
-        "e",
         "rss"
       ],
       "weight": "lite",
@@ -1225,7 +1295,26 @@
         "level": "2",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "https",
+          "legible",
+          "legiblenews.com",
+          "lettura",
+          "lite",
+          "livello2",
+          "news",
+          "notizie",
+          "ok",
+          "only",
+          "privacy",
+          "testuali",
+          "text",
+          "text-only",
+          "unknown",
+          "e",
+          "rss"
+        ]
       },
       "evidence": [
         {
@@ -1248,21 +1337,12 @@
       "category": "Notizie e RSS – Lite",
       "description": "Buona scelta per banda limitata e dispositivi non recenti.",
       "tags": [
-        "emergenza",
-        "essenziale",
-        "https",
         "lettura",
-        "lite",
-        "livello1",
-        "lowband",
-        "nojs",
         "notizie",
         "npr",
         "only",
-        "org",
         "text",
         "text-only",
-        "e",
         "rss"
       ],
       "weight": "lite",
@@ -1279,7 +1359,25 @@
         "level": "1",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "emergenza",
+          "essenziale",
+          "https",
+          "lettura",
+          "lite",
+          "livello1",
+          "lowband",
+          "nojs",
+          "notizie",
+          "npr",
+          "only",
+          "org",
+          "text",
+          "text-only",
+          "e",
+          "rss"
+        ]
       },
       "evidence": [
         {
@@ -1316,17 +1414,11 @@
       "tags": [
         "alterslash",
         "digest",
-        "js",
         "lettura",
-        "lite",
-        "livello2",
-        "lowband",
         "notizie",
         "slashdot",
         "tecnologia",
         "text-only",
-        "unknown",
-        "e",
         "rss"
       ],
       "weight": "lite",
@@ -1343,7 +1435,23 @@
         "level": "2",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "alterslash",
+          "digest",
+          "js",
+          "lettura",
+          "lite",
+          "livello2",
+          "lowband",
+          "notizie",
+          "slashdot",
+          "tecnologia",
+          "text-only",
+          "unknown",
+          "e",
+          "rss"
+        ]
       },
       "evidence": [
         {
@@ -1366,21 +1474,14 @@
       "category": "Notizie e RSS – Lite",
       "description": "Fallback testuale per notizie italiane: leggero e utile quando i siti moderni non caricano.",
       "tags": [
-        "emergenza",
-        "fallback",
         "italia",
         "lettura",
-        "lite",
-        "livello2",
-        "lowband",
-        "nojs",
         "notizie",
         "rai",
         "solo",
         "televideo",
         "testo",
         "text-only",
-        "e",
         "rss"
       ],
       "weight": "lite",
@@ -1397,7 +1498,25 @@
         "level": "2",
         "status": "fallback",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "emergenza",
+          "fallback",
+          "italia",
+          "lettura",
+          "lite",
+          "livello2",
+          "lowband",
+          "nojs",
+          "notizie",
+          "rai",
+          "solo",
+          "televideo",
+          "testo",
+          "text-only",
+          "e",
+          "rss"
+        ]
       },
       "evidence": [
         {
@@ -1442,18 +1561,14 @@
         "brutalist",
         "feed",
         "frontpage",
-        "https",
         "internazionale",
         "lettura",
-        "lite",
-        "lowband",
         "news",
         "notizie",
         "report",
         "tech",
         "testuale",
         "text-only",
-        "e",
         "rss"
       ],
       "weight": "unknown",
@@ -1470,7 +1585,26 @@
         "level": "2",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "aggregatore",
+          "brutalist",
+          "feed",
+          "frontpage",
+          "https",
+          "internazionale",
+          "lettura",
+          "lite",
+          "lowband",
+          "news",
+          "notizie",
+          "report",
+          "tech",
+          "testuale",
+          "text-only",
+          "e",
+          "rss"
+        ]
       },
       "evidence": [
         {
@@ -1500,23 +1634,15 @@
         "library",
         "catalogo",
         "openlibrary",
-        "org",
         "aperto",
-        "per",
         "scoprire",
-        "leggere",
         "prendere",
         "in",
         "prestito",
         "completa",
         "gutenberg",
-        "standard",
         "ebooks",
-        "biblioteca",
-        "lite",
-        "js",
-        "affidabile",
-        "livello2"
+        "biblioteca"
       ],
       "weight": "lite",
       "javascript": "unknown",
@@ -1532,7 +1658,33 @@
         "level": "2",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "libri",
+          "lettura",
+          "offline",
+          "open",
+          "library",
+          "catalogo",
+          "openlibrary",
+          "org",
+          "aperto",
+          "per",
+          "scoprire",
+          "leggere",
+          "prendere",
+          "in",
+          "prestito",
+          "completa",
+          "gutenberg",
+          "standard",
+          "ebooks",
+          "biblioteca",
+          "lite",
+          "js",
+          "affidabile",
+          "livello2"
+        ]
       },
       "evidence": [
         {
@@ -1557,16 +1709,10 @@
       "tags": [
         "dominio",
         "ebook",
-        "essenziale",
         "gutenberg",
-        "https",
         "lettura",
         "libri",
-        "lite",
-        "livello1",
-        "lowband",
         "mobile",
-        "nojs",
         "offline",
         "pubblico"
       ],
@@ -1586,7 +1732,23 @@
         "level": "1",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "dominio",
+          "ebook",
+          "essenziale",
+          "gutenberg",
+          "https",
+          "lettura",
+          "libri",
+          "lite",
+          "livello1",
+          "lowband",
+          "mobile",
+          "nojs",
+          "offline",
+          "pubblico"
+        ]
       },
       "evidence": [
         {
@@ -1621,21 +1783,15 @@
       "category": "Libri / Lettura offline",
       "description": "Edizioni gratuite e curate di opere in pubblico dominio: meno vasto di Gutenberg, ma spesso più piacevole da leggere.",
       "tags": [
-        "affidabile",
         "curate",
         "dominio",
         "ebook",
         "ebooks",
         "edizioni",
-        "js",
         "lettura",
         "libri",
-        "lite",
-        "livello2",
         "offline",
-        "org",
         "pubblico",
-        "standard",
         "standardebooks"
       ],
       "weight": "lite",
@@ -1652,7 +1808,25 @@
         "level": "2",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "affidabile",
+          "curate",
+          "dominio",
+          "ebook",
+          "ebooks",
+          "edizioni",
+          "js",
+          "lettura",
+          "libri",
+          "lite",
+          "livello2",
+          "offline",
+          "org",
+          "pubblico",
+          "standard",
+          "standardebooks"
+        ]
       },
       "evidence": [
         {
@@ -1675,21 +1849,16 @@
       "category": "Libri / Lettura offline",
       "description": "Biblioteca libera in italiano, con lettura online ed esportazione di opere; altre lingue dal progetto Wikimedia.",
       "tags": [
-        "affidabile",
         "biblioteca",
         "classici",
         "documenti",
         "fonti",
-        "js",
         "lettura",
         "libera",
         "libri",
-        "lite",
-        "livello1",
         "main",
         "no",
         "offline",
-        "org",
         "page",
         "testi",
         "wiki",
@@ -1712,7 +1881,29 @@
         "level": "1",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "affidabile",
+          "biblioteca",
+          "classici",
+          "documenti",
+          "fonti",
+          "js",
+          "lettura",
+          "libera",
+          "libri",
+          "lite",
+          "livello1",
+          "main",
+          "no",
+          "offline",
+          "org",
+          "page",
+          "testi",
+          "wiki",
+          "wikimedia",
+          "wikisource"
+        ]
       },
       "evidence": [
         {
@@ -1744,20 +1935,13 @@
         "alternative",
         "apertium",
         "based",
-        "fallback",
-        "js",
-        "livello3",
         "machine",
         "open",
-        "org",
         "rule",
         "source",
-        "standard",
         "traduttore",
         "traduzione",
         "translation",
-        "www",
-        "e",
         "lingue"
       ],
       "weight": "standard",
@@ -1774,7 +1958,27 @@
         "level": "3",
         "status": "fallback",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "alternative",
+          "apertium",
+          "based",
+          "fallback",
+          "js",
+          "livello3",
+          "machine",
+          "open",
+          "org",
+          "rule",
+          "source",
+          "standard",
+          "traduttore",
+          "traduzione",
+          "translation",
+          "www",
+          "e",
+          "lingue"
+        ]
       },
       "evidence": [
         {
@@ -1797,15 +2001,8 @@
       "category": "Traduzione e lingue",
       "description": "Traduttore web in italiano.",
       "tags": [
-        "com",
         "deepl",
-        "https",
-        "javascript",
-        "livello3",
-        "standard",
         "traduzione",
-        "www",
-        "e",
         "lingue"
       ],
       "weight": "standard",
@@ -1824,7 +2021,19 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "deepl",
+          "https",
+          "javascript",
+          "livello3",
+          "standard",
+          "traduzione",
+          "www",
+          "e",
+          "lingue"
+        ]
       },
       "evidence": [
         {
@@ -1853,14 +2062,9 @@
       "category": "Traduzione e lingue",
       "description": "",
       "tags": [
-        "com",
         "google",
-        "https",
-        "livello3",
-        "standard",
         "traduzione",
         "translate",
-        "e",
         "lingue"
       ],
       "weight": "standard",
@@ -1877,7 +2081,18 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "google",
+          "https",
+          "livello3",
+          "standard",
+          "traduzione",
+          "translate",
+          "e",
+          "lingue"
+        ]
       },
       "evidence": [
         {
@@ -1898,28 +2113,22 @@
       "name": "LibreTranslate – traduzione open-source",
       "url": "https://libretranslate.com/",
       "category": "Traduzione e lingue",
-      "description": "Traduttore open-source/self-hostable: più sensato di un proxy Google, ma non è No-JS puro e l’istanza ufficiale può richiedere limiti o API key.",
+      "description": "Interfaccia traduzione testuale/file recuperata; uso senza API key non verificato, possibili limiti. Richiede JS.",
       "tags": [
         "alternative",
         "api",
         "argos",
-        "com",
-        "fallback",
-        "js",
         "libretranslate",
-        "livello3",
         "open",
         "selfhost",
         "source",
-        "standard",
         "traduttore",
         "traduzione",
         "translate",
-        "e",
         "lingue"
       ],
       "weight": "standard",
-      "javascript": "unknown",
+      "javascript": "required",
       "type": "unknown",
       "status": "unchecked",
       "risk": true,
@@ -1932,7 +2141,26 @@
         "level": "3",
         "status": "fallback",
         "risk": "fragile",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "alternative",
+          "api",
+          "argos",
+          "com",
+          "fallback",
+          "js",
+          "libretranslate",
+          "livello3",
+          "open",
+          "selfhost",
+          "source",
+          "standard",
+          "traduttore",
+          "traduzione",
+          "translate",
+          "e",
+          "lingue"
+        ]
       },
       "evidence": [
         {
@@ -1940,6 +2168,12 @@
           "method": "riesame r7: consultazione web documentale (non test funzionale)",
           "source": "https://libretranslate.com/",
           "result": "Interfaccia traduzione testo/file recuperata con template non risolti; traduzione non provata, nessuna verifica di accesso gratuito."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://libretranslate.com/",
+          "result": "Interfaccia traduzione testuale/file recuperata; uso senza API key non verificato, possibili limiti. Richiede JS."
         }
       ],
       "admission": {
@@ -1957,12 +2191,8 @@
       "tags": [
         "alternative",
         "deepl",
-        "fallback",
         "google",
-        "https",
         "libretranslate",
-        "lite",
-        "livello4",
         "mozhi",
         "mozhi.aryak.me",
         "multi-engine",
@@ -1972,9 +2202,7 @@
         "traduzione",
         "translate",
         "translation",
-        "unknown",
         "yandex",
-        "e",
         "lingue"
       ],
       "weight": "lite",
@@ -1991,7 +2219,30 @@
         "level": "4",
         "status": "fallback",
         "risk": "fragile",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "alternative",
+          "deepl",
+          "fallback",
+          "google",
+          "https",
+          "libretranslate",
+          "lite",
+          "livello4",
+          "mozhi",
+          "mozhi.aryak.me",
+          "multi-engine",
+          "mymemory",
+          "privacy",
+          "reverso",
+          "traduzione",
+          "translate",
+          "translation",
+          "unknown",
+          "yandex",
+          "e",
+          "lingue"
+        ]
       },
       "evidence": [
         {
@@ -2022,15 +2273,10 @@
         "frasi",
         "idiomi",
         "in",
-        "js",
         "lingue",
-        "livello3",
-        "net",
         "ok",
         "reverso",
-        "standard",
-        "traduzione",
-        "e"
+        "traduzione"
       ],
       "weight": "standard",
       "javascript": "unknown",
@@ -2046,7 +2292,26 @@
         "level": "3",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "contesto",
+          "context",
+          "dizionari",
+          "dizionario",
+          "esempi",
+          "frasi",
+          "idiomi",
+          "in",
+          "js",
+          "lingue",
+          "livello3",
+          "net",
+          "ok",
+          "reverso",
+          "standard",
+          "traduzione",
+          "e"
+        ]
       },
       "evidence": [
         {
@@ -2073,28 +2338,18 @@
         "lingue",
         "treccani",
         "vocabolario",
-        "it",
         "riferimento",
         "solido",
-        "per",
         "definizioni",
         "italiane",
         "sinonimi",
         "lessico",
         "piu",
-        "pesante",
-        "di",
         "wiktionary",
-        "ma",
         "molto",
         "utile",
         "italiano",
-        "standard",
-        "js",
-        "affidabile",
-        "livello3",
-        "traduzione",
-        "e"
+        "traduzione"
       ],
       "weight": "standard",
       "javascript": "unknown",
@@ -2110,7 +2365,35 @@
         "level": "3",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "dizionari",
+          "lingue",
+          "treccani",
+          "vocabolario",
+          "it",
+          "riferimento",
+          "solido",
+          "per",
+          "definizioni",
+          "italiane",
+          "sinonimi",
+          "lessico",
+          "piu",
+          "pesante",
+          "di",
+          "wiktionary",
+          "ma",
+          "molto",
+          "utile",
+          "italiano",
+          "standard",
+          "js",
+          "affidabile",
+          "livello3",
+          "traduzione",
+          "e"
+        ]
       },
       "evidence": [
         {
@@ -2138,7 +2421,6 @@
         "wiktionary",
         "dizionario",
         "libero",
-        "org",
         "multilingua",
         "wikimedia",
         "definizioni",
@@ -2148,16 +2430,9 @@
         "con",
         "pagine",
         "generalmente",
-        "leggere",
         "lessico",
-        "nojs",
-        "lite",
         "no",
-        "js",
-        "affidabile",
-        "livello1",
-        "traduzione",
-        "e"
+        "traduzione"
       ],
       "weight": "lite",
       "javascript": "none",
@@ -2173,7 +2448,34 @@
         "level": "1",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "dizionari",
+          "lingue",
+          "wiktionary",
+          "dizionario",
+          "libero",
+          "org",
+          "multilingua",
+          "wikimedia",
+          "definizioni",
+          "etimologie",
+          "forme",
+          "lessicali",
+          "con",
+          "pagine",
+          "generalmente",
+          "leggere",
+          "lessico",
+          "nojs",
+          "lite",
+          "no",
+          "js",
+          "affidabile",
+          "livello1",
+          "traduzione",
+          "e"
+        ]
       },
       "evidence": [
         {
@@ -2197,22 +2499,16 @@
       "description": "Dizionari bilingui, coniugazioni, pronunce e forum: più utile di un traduttore automatico per parole, dubbi e frasi brevi.",
       "tags": [
         "brevi",
-        "com",
         "coniugazioni",
         "dizionari",
         "dizionario",
-        "e",
         "forum",
         "frasi",
-        "js",
         "lingue",
-        "livello2",
         "ok",
         "parole",
-        "standard",
         "traduzione",
-        "wordreference",
-        "www"
+        "wordreference"
       ],
       "weight": "standard",
       "javascript": "unknown",
@@ -2228,7 +2524,26 @@
         "level": "2",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "brevi",
+          "com",
+          "coniugazioni",
+          "dizionari",
+          "dizionario",
+          "e",
+          "forum",
+          "frasi",
+          "js",
+          "lingue",
+          "livello2",
+          "ok",
+          "parole",
+          "standard",
+          "traduzione",
+          "wordreference",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -2252,9 +2567,6 @@
       "description": "Previsioni mobile con icone; località iniziale variabile. Presenza di risorsa di tracking osservata; peso e No-JS non misurati.",
       "tags": [
         "foreca",
-        "https",
-        "livello1",
-        "lowband",
         "meteo",
         "minimal",
         "mobi",
@@ -2275,7 +2587,18 @@
         "level": "1",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "foreca",
+          "https",
+          "livello1",
+          "lowband",
+          "meteo",
+          "minimal",
+          "mobi",
+          "mobile",
+          "text"
+        ]
       },
       "evidence": [
         {
@@ -2311,23 +2634,17 @@
       "description": "Pagina città diretta del servizio meteorologico dell’Aeronautica Militare: più pratica della home quando cerchi Rimini.",
       "tags": [
         "aeronautica",
-        "affidabile",
         "citta",
         "città",
         "diretto",
-        "it",
         "italia",
-        "js",
-        "lite",
-        "livello2",
         "meteo",
         "meteoam",
         "militare",
         "minimal",
         "previsioni",
         "rimini",
-        "text",
-        "www"
+        "text"
       ],
       "weight": "lite",
       "javascript": "required",
@@ -2345,7 +2662,27 @@
         "level": "2",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "aeronautica",
+          "affidabile",
+          "citta",
+          "città",
+          "diretto",
+          "it",
+          "italia",
+          "js",
+          "lite",
+          "livello2",
+          "meteo",
+          "meteoam",
+          "militare",
+          "minimal",
+          "previsioni",
+          "rimini",
+          "text",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -2374,9 +2711,6 @@
         "radar",
         "satellite",
         "meteo",
-        "standard",
-        "js",
-        "livello3",
         "professionale",
         "weather",
         "maps"
@@ -2395,7 +2729,21 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "meteoblue",
+          "mappe",
+          "previsioni",
+          "radar",
+          "satellite",
+          "meteo",
+          "standard",
+          "js",
+          "livello3",
+          "professionale",
+          "weather",
+          "maps"
+        ]
       },
       "evidence": [
         {
@@ -2418,16 +2766,9 @@
       "category": "Meteo",
       "description": "Previsioni testuali per Rimini; endpoint da verificare su rete reale.",
       "tags": [
-        "emergenza",
-        "essenziale",
-        "https",
         "lang",
-        "lite",
-        "livello1",
-        "lowband",
         "meteo",
         "minimal",
-        "nojs",
         "rimini",
         "text",
         "wttr"
@@ -2446,7 +2787,22 @@
         "level": "1",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "emergenza",
+          "essenziale",
+          "https",
+          "lang",
+          "lite",
+          "livello1",
+          "lowband",
+          "meteo",
+          "minimal",
+          "nojs",
+          "rimini",
+          "text",
+          "wttr"
+        ]
       },
       "evidence": [
         {
@@ -2491,11 +2847,7 @@
         "meteorological",
         "institute",
         "nrk",
-        "pulito",
-        "affidabile",
-        "standard",
-        "js",
-        "livello3"
+        "pulito"
       ],
       "weight": "standard",
       "javascript": "unknown",
@@ -2511,7 +2863,24 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "yr",
+          "no",
+          "meteo",
+          "weather",
+          "previsioni",
+          "internazionali",
+          "norvegia",
+          "meteorological",
+          "institute",
+          "nrk",
+          "pulito",
+          "affidabile",
+          "standard",
+          "js",
+          "livello3"
+        ]
       },
       "evidence": [
         {
@@ -2538,7 +2907,6 @@
         "code",
         "incidenti",
         "italia",
-        "js",
         "mappe",
         "mobilita",
         "strade",
@@ -2563,7 +2931,23 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "anas",
+          "code",
+          "incidenti",
+          "italia",
+          "js",
+          "mappe",
+          "mobilita",
+          "strade",
+          "traffico",
+          "tempo",
+          "reale",
+          "trasporti",
+          "vai",
+          "viabilita"
+        ]
       },
       "evidence": [
         {
@@ -2588,18 +2972,12 @@
       "tags": [
         "bici",
         "brouter",
-        "e",
-        "fallback",
-        "javascript",
-        "leggere",
-        "livello3",
         "mappe",
         "openstreetmap",
         "osm",
         "percorsi",
         "planner",
         "routing",
-        "standard",
         "tecnico",
         "trasporti",
         "trekking",
@@ -2619,7 +2997,27 @@
         "level": "3",
         "status": "fallback",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "bici",
+          "brouter",
+          "e",
+          "fallback",
+          "javascript",
+          "leggere",
+          "livello3",
+          "mappe",
+          "openstreetmap",
+          "osm",
+          "percorsi",
+          "planner",
+          "routing",
+          "standard",
+          "tecnico",
+          "trasporti",
+          "trekking",
+          "web"
+        ]
       },
       "evidence": [
         {
@@ -2643,9 +3041,7 @@
       "description": "Planner ciclistico diretto: mappa, percorsi e GPX; salvataggio/account separato. Calcolo non collaudato.",
       "tags": [
         "mappe",
-        "e",
         "trasporti",
-        "leggere",
         "cycle",
         "travel",
         "planner",
@@ -2658,16 +3054,12 @@
         "percorsi",
         "piacevoli",
         "utile",
-        "per",
         "cicloturismo",
         "gpx",
         "pianificazione",
         "non",
         "automobilistica",
-        "standard",
         "ok",
-        "unknown",
-        "livello3",
         "cycling",
         "route"
       ],
@@ -2687,7 +3079,37 @@
         "level": "3",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "mappe",
+          "e",
+          "trasporti",
+          "leggere",
+          "cycle",
+          "travel",
+          "planner",
+          "bici",
+          "orientato",
+          "a",
+          "strade",
+          "tranquille",
+          "ciclabili",
+          "percorsi",
+          "piacevoli",
+          "utile",
+          "per",
+          "cicloturismo",
+          "gpx",
+          "pianificazione",
+          "non",
+          "automobilistica",
+          "standard",
+          "ok",
+          "unknown",
+          "livello3",
+          "cycling",
+          "route"
+        ]
       },
       "evidence": [
         {
@@ -2723,13 +3145,8 @@
       "description": "Frontend web open source e privacy-friendly basato su OpenStreetMap: utile per luoghi, percorsi, marker e mappe condivisibili. Non è low-band puro, ma è un buon fallback cartografico.",
       "tags": [
         "condivisibili",
-        "e",
         "facilmap",
-        "fallback",
         "friendly",
-        "javascript",
-        "leggere",
-        "livello3",
         "mappe",
         "marker",
         "open",
@@ -2739,7 +3156,6 @@
         "privacy",
         "routing",
         "source",
-        "standard",
         "trasporti"
       ],
       "weight": "standard",
@@ -2756,7 +3172,28 @@
         "level": "3",
         "status": "fallback",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "condivisibili",
+          "e",
+          "facilmap",
+          "fallback",
+          "friendly",
+          "javascript",
+          "leggere",
+          "livello3",
+          "mappe",
+          "marker",
+          "open",
+          "openstreetmap",
+          "osm",
+          "percorsi",
+          "privacy",
+          "routing",
+          "source",
+          "standard",
+          "trasporti"
+        ]
       },
       "evidence": [
         {
@@ -2781,18 +3218,12 @@
       "tags": [
         "browser-testuali",
         "connessioni-lente",
-        "e",
         "feature-phone",
         "gdir",
         "google",
-        "https",
         "indicazioni",
-        "leggere",
-        "livello1",
-        "lowband",
         "mappe",
         "maps",
-        "net",
         "telae",
         "testuali",
         "trasporti"
@@ -2811,7 +3242,26 @@
         "level": "1",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "browser-testuali",
+          "connessioni-lente",
+          "e",
+          "feature-phone",
+          "gdir",
+          "google",
+          "https",
+          "indicazioni",
+          "leggere",
+          "livello1",
+          "lowband",
+          "mappe",
+          "maps",
+          "net",
+          "telae",
+          "testuali",
+          "trasporti"
+        ]
       },
       "evidence": [
         {
@@ -2889,17 +3339,12 @@
       "description": "Atlante web basato su OpenStreetMap, Wikipedia, Wikidata e altri progetti aperti: utile per esplorare luoghi e POI quando OSM classico è troppo tecnico.",
       "tags": [
         "atlante",
-        "e",
-        "fallback",
-        "leggere",
-        "livello3",
         "luoghi",
         "mapcarta",
         "mappe",
         "openstreetmap",
         "osm",
         "poi",
-        "standard",
         "trasporti",
         "wikidata",
         "wikipedia"
@@ -2918,7 +3363,24 @@
         "level": "3",
         "status": "fallback",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "atlante",
+          "e",
+          "fallback",
+          "leggere",
+          "livello3",
+          "luoghi",
+          "mapcarta",
+          "mappe",
+          "openstreetmap",
+          "osm",
+          "poi",
+          "standard",
+          "trasporti",
+          "wikidata",
+          "wikipedia"
+        ]
       },
       "evidence": [
         {
@@ -2943,13 +3405,11 @@
       "tags": [
         "mappe",
         "trasporti",
-        "leggere",
         "nominatim",
         "osm",
         "cerca",
         "luoghi",
         "openstreetmap",
-        "org",
         "ui",
         "search",
         "html",
@@ -2959,19 +3419,11 @@
         "utile",
         "quando",
         "vuoi",
-        "una",
         "piu",
         "tecnica",
         "meno",
-        "pesante",
-        "delle",
         "complete",
-        "geocoding",
-        "lite",
-        "js",
-        "affidabile",
-        "livello2",
-        "e"
+        "geocoding"
       ],
       "weight": "unknown",
       "javascript": "unknown",
@@ -2987,7 +3439,40 @@
         "level": "2",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "mappe",
+          "trasporti",
+          "leggere",
+          "nominatim",
+          "osm",
+          "cerca",
+          "luoghi",
+          "openstreetmap",
+          "org",
+          "ui",
+          "search",
+          "html",
+          "ricerca",
+          "indirizzi",
+          "su",
+          "utile",
+          "quando",
+          "vuoi",
+          "una",
+          "piu",
+          "tecnica",
+          "meno",
+          "pesante",
+          "delle",
+          "complete",
+          "geocoding",
+          "lite",
+          "js",
+          "affidabile",
+          "livello2",
+          "e"
+        ]
       },
       "evidence": [
         {
@@ -3011,19 +3496,15 @@
       "description": "Nuovo planner ufficiale HeiGIT: vecchi client dismessi a novembre 2026. Calcolo percorso da verificare; BRouter e OpenStreetMap già in raccolta.",
       "tags": [
         "mappe",
-        "e",
         "trasporti",
-        "leggere",
         "openrouteservice",
         "routing",
         "osm",
         "maps",
-        "org",
         "open",
         "source",
         "basati",
         "su",
-        "per",
         "auto",
         "bici",
         "trekking",
@@ -3031,14 +3512,9 @@
         "profili",
         "avanzati",
         "potente",
-        "ma",
         "richiede",
         "browser",
         "moderno",
-        "standard",
-        "fallback",
-        "js",
-        "livello3",
         "ors",
         "hiking",
         "cycling",
@@ -3060,7 +3536,42 @@
         "level": "3",
         "status": "fallback",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "mappe",
+          "e",
+          "trasporti",
+          "leggere",
+          "openrouteservice",
+          "routing",
+          "osm",
+          "maps",
+          "org",
+          "open",
+          "source",
+          "basati",
+          "su",
+          "per",
+          "auto",
+          "bici",
+          "trekking",
+          "isocrone",
+          "profili",
+          "avanzati",
+          "potente",
+          "ma",
+          "richiede",
+          "browser",
+          "moderno",
+          "standard",
+          "fallback",
+          "js",
+          "livello3",
+          "ors",
+          "hiking",
+          "cycling",
+          "api"
+        ]
       },
       "evidence": [
         {
@@ -3097,7 +3608,6 @@
       "tags": [
         "mappe",
         "trasporti",
-        "leggere",
         "openrunner",
         "percorsi",
         "outdoor",
@@ -3107,10 +3617,7 @@
         "gpx",
         "itinerari",
         "route",
-        "planner",
-        "standard",
-        "js",
-        "livello3"
+        "planner"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -3126,7 +3633,25 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "mappe",
+          "trasporti",
+          "leggere",
+          "openrunner",
+          "percorsi",
+          "outdoor",
+          "running",
+          "ciclismo",
+          "trekking",
+          "gpx",
+          "itinerari",
+          "route",
+          "planner",
+          "standard",
+          "js",
+          "livello3"
+        ]
       },
       "evidence": [
         {
@@ -3163,12 +3688,7 @@
         "fermate",
         "linee",
         "mappe",
-        "trasporti",
-        "leggere",
-        "lite",
-        "livello2",
-        "js",
-        "affidabile"
+        "trasporti"
       ],
       "weight": "unknown",
       "javascript": "unknown",
@@ -3184,7 +3704,29 @@
         "level": "2",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "bus",
+          "infobus",
+          "live",
+          "startromagna",
+          "orari",
+          "tempo",
+          "reale",
+          "romagna",
+          "rimini",
+          "trasporto",
+          "pubblico",
+          "fermate",
+          "linee",
+          "mappe",
+          "trasporti",
+          "leggere",
+          "lite",
+          "livello2",
+          "js",
+          "affidabile"
+        ]
       },
       "evidence": [
         {
@@ -3205,29 +3747,22 @@
       "name": "Transitous – trasporto pubblico open",
       "url": "https://transitous.org/",
       "category": "Mappe e trasporti – strumenti",
-      "description": "Routing comunitario con API aperta; il progetto documenta anche widget web. Il percorso di pianificazione diretto non è stato collaudato.",
+      "description": "Routing aperto; il progetto documenta la ricerca dei percorsi sul sito e il widget incorporabile. Vahrplan è un client separato; percorso non collaudato.",
       "tags": [
         "data",
-        "e",
-        "fallback",
         "gtfs",
-        "https",
-        "leggere",
-        "livello3",
         "mappe",
         "open",
         "osm",
         "pubblico",
         "public",
         "routing",
-        "standard",
         "transit",
         "transitous",
         "transitous.org",
         "transport",
         "trasporti",
-        "trasporto",
-        "unknown"
+        "trasporto"
       ],
       "weight": "standard",
       "javascript": "unknown",
@@ -3243,7 +3778,30 @@
         "level": "3",
         "status": "fallback",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "data",
+          "e",
+          "fallback",
+          "gtfs",
+          "https",
+          "leggere",
+          "livello3",
+          "mappe",
+          "open",
+          "osm",
+          "pubblico",
+          "public",
+          "routing",
+          "standard",
+          "transit",
+          "transitous",
+          "transitous.org",
+          "transport",
+          "trasporti",
+          "trasporto",
+          "unknown"
+        ]
       },
       "evidence": [
         {
@@ -3263,6 +3821,12 @@
           "method": "documentazione del gestore",
           "source": "https://github.com/public-transport/transitous/wiki/Transitous-Widget",
           "result": "Wiki del progetto documenta la ricerca collegamenti sul sito e widget incorporabile."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://github.com/public-transport/transitous/wiki/Transitous-Widget",
+          "result": "Routing aperto; il progetto documenta la ricerca dei percorsi sul sito e il widget incorporabile. Vahrplan è un client separato; percorso non collaudato."
         }
       ],
       "admission": {
@@ -3285,11 +3849,7 @@
         "italia",
         "ricerca",
         "luoghi",
-        "standard",
-        "livello3",
-        "trasporti",
-        "mappe",
-        "leggere"
+        "trasporti"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -3305,7 +3865,21 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "tuttocitta",
+          "stradario",
+          "indirizzi",
+          "mappe",
+          "italia",
+          "ricerca",
+          "luoghi",
+          "standard",
+          "livello3",
+          "trasporti",
+          "mappe",
+          "leggere"
+        ]
       },
       "evidence": [
         {
@@ -3328,23 +3902,12 @@
       "category": "Mappe e trasporti – strumenti",
       "description": "Endpoint mobile storico per cercare un treno per numero; ricontrollare su rete reale.",
       "tags": [
-        "e",
-        "emergenza",
-        "essenziale",
-        "https",
-        "leggere",
-        "light",
-        "lite",
-        "livello1",
-        "lowband",
         "mappe",
         "mobile",
-        "nojs",
         "numero-treno",
         "testuali",
         "trasporti",
-        "viaggiatreno",
-        "www"
+        "viaggiatreno"
       ],
       "weight": "lite",
       "javascript": "none",
@@ -3362,7 +3925,26 @@
         "level": "1",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "e",
+          "emergenza",
+          "essenziale",
+          "https",
+          "leggere",
+          "light",
+          "lite",
+          "livello1",
+          "lowband",
+          "mappe",
+          "mobile",
+          "nojs",
+          "numero-treno",
+          "testuali",
+          "trasporti",
+          "viaggiatreno",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -3405,7 +3987,6 @@
         "map",
         "mappe",
         "percorsi",
-        "standard",
         "traffico",
         "trasporti",
         "waze"
@@ -3424,7 +4005,21 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "auto",
+          "community",
+          "code",
+          "incidenti",
+          "live",
+          "map",
+          "mappe",
+          "percorsi",
+          "standard",
+          "traffico",
+          "trasporti",
+          "waze"
+        ]
       },
       "evidence": [
         {
@@ -3448,18 +4043,12 @@
       "description": "Indice di frontend alternativi indicato dall’autore; verificare le singole istanze, non garantisce operatività.",
       "tags": [
         "alternative",
-        "com",
-        "e",
         "ends",
         "front",
         "frontends",
         "github",
-        "https",
         "indice",
         "indici",
-        "lite",
-        "livello4",
-        "lowband",
         "mendel5",
         "privacy",
         "progetti",
@@ -3484,7 +4073,29 @@
         "level": "4",
         "status": "fallback",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "alternative",
+          "com",
+          "e",
+          "ends",
+          "front",
+          "frontends",
+          "github",
+          "https",
+          "indice",
+          "indici",
+          "lite",
+          "livello4",
+          "lowband",
+          "mendel5",
+          "privacy",
+          "progetti",
+          "project",
+          "redirector",
+          "redirectors",
+          "tecnico"
+        ]
       },
       "evidence": [
         {
@@ -3507,19 +4118,13 @@
       "category": "Indici, redirector e progetti",
       "description": "Elenco del progetto; scegliere una singola istanza e verificare la riproduzione. Non dipende da Farside.",
       "tags": [
-        "e",
-        "fragile",
-        "https",
         "indici",
         "instances",
         "invidious",
         "istanze",
         "lista",
-        "livello4",
-        "lowband",
         "progetti",
         "redirector",
-        "ufficiale",
         "video",
         "youtube"
       ],
@@ -3540,7 +4145,24 @@
         "level": "4",
         "status": "fallback",
         "risk": "fragile",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "e",
+          "fragile",
+          "https",
+          "indici",
+          "instances",
+          "invidious",
+          "istanze",
+          "lista",
+          "livello4",
+          "lowband",
+          "progetti",
+          "redirector",
+          "ufficiale",
+          "video",
+          "youtube"
+        ]
       },
       "evidence": [
         {
@@ -3573,19 +4195,11 @@
       "name": "Piped – indice delle istanze API",
       "url": "https://github.com/TeamPiped/documentation/blob/main/content/docs/public-instances/index.md",
       "category": "Indici, redirector e progetti",
-      "description": "Elenco ufficiale delle istanze API; per il frontend il progetto raccomanda piped.video. Riproduzione e disponibilità non verificate.",
+      "description": "Indice di istanze API; il frontend piped.video richiede JS. Riproduzione non verificata: non aggiunta una seconda voce.",
       "tags": [
-        "com",
-        "e",
-        "fragile",
         "github",
-        "https",
         "indici",
         "istanze",
-        "javascript",
-        "lite",
-        "livello4",
-        "lowband",
         "piped",
         "progetti",
         "progetto",
@@ -3610,7 +4224,27 @@
         "level": "4",
         "status": "fallback",
         "risk": "fragile",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "e",
+          "fragile",
+          "github",
+          "https",
+          "indici",
+          "istanze",
+          "javascript",
+          "lite",
+          "livello4",
+          "lowband",
+          "piped",
+          "progetti",
+          "progetto",
+          "redirector",
+          "teampiped",
+          "video",
+          "youtube"
+        ]
       },
       "evidence": [
         {
@@ -3618,6 +4252,12 @@
           "method": "consultazione web documentale (snapshot, non test funzionale)",
           "source": "https://github.com/TeamPiped/documentation/blob/main/content/docs/public-instances/index.md",
           "result": "Il wiki rinvia alla lista nella documentazione; il frontend diretto mostra richiesta JS nello snapshot, riproduzione non verificata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://piped.video/",
+          "result": "Indice di istanze API; il frontend piped.video richiede JS. Riproduzione non verificata: non aggiunta una seconda voce."
         }
       ],
       "admission": {
@@ -3636,21 +4276,15 @@
         "activitypub",
         "bird",
         "dal",
-        "fallback",
         "fediverse",
         "follow",
-        "https",
-        "lite",
-        "livello4",
-        "lowband",
         "makeup",
         "mastodon",
         "segui",
         "social",
         "twitter",
         "x",
-        "frontend",
-        "e"
+        "frontend"
       ],
       "weight": "lite",
       "javascript": "unknown",
@@ -3666,7 +4300,27 @@
         "level": "4",
         "status": "fallback",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "activitypub",
+          "bird",
+          "dal",
+          "fallback",
+          "fediverse",
+          "follow",
+          "https",
+          "lite",
+          "livello4",
+          "lowband",
+          "makeup",
+          "mastodon",
+          "segui",
+          "social",
+          "twitter",
+          "x",
+          "frontend",
+          "e"
+        ]
       },
       "evidence": [
         {
@@ -3697,29 +4351,21 @@
       "tags": [
         "social",
         "frontend",
-        "e",
-        "fallback",
         "elk",
         "client",
         "mastodon",
         "moderno",
         "zone",
         "web",
-        "per",
         "fediverse",
         "bello",
         "ricco",
-        "ma",
         "non",
         "low",
         "band",
         "tienilo",
         "come",
         "con",
-        "javascript",
-        "standard",
-        "js",
-        "livello3",
         "pwa"
       ],
       "weight": "standard",
@@ -3736,7 +4382,35 @@
         "level": "3",
         "status": "fallback",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "social",
+          "frontend",
+          "e",
+          "fallback",
+          "elk",
+          "client",
+          "mastodon",
+          "moderno",
+          "zone",
+          "web",
+          "per",
+          "fediverse",
+          "bello",
+          "ricco",
+          "ma",
+          "non",
+          "low",
+          "band",
+          "tienilo",
+          "come",
+          "con",
+          "javascript",
+          "standard",
+          "js",
+          "livello3",
+          "pwa"
+        ]
       },
       "evidence": [
         {
@@ -3762,17 +4436,11 @@
         "alternativi",
         "fediverse",
         "frontend",
-        "https",
-        "javascript",
-        "livello3",
         "mastodon",
         "moderno",
         "phanpy",
         "pulito",
-        "social",
-        "standard",
-        "e",
-        "fallback"
+        "social"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -3788,7 +4456,23 @@
         "level": "3",
         "status": "fallback",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "alternativi",
+          "fediverse",
+          "frontend",
+          "https",
+          "javascript",
+          "livello3",
+          "mastodon",
+          "moderno",
+          "phanpy",
+          "pulito",
+          "social",
+          "standard",
+          "e",
+          "fallback"
+        ]
       },
       "evidence": [
         {
@@ -3812,18 +4496,10 @@
       "description": "Fallback ufficiale più leggero di Reddit moderno.",
       "tags": [
         "alternativi",
-        "com",
-        "emergenza",
         "frontend",
-        "https",
-        "lite",
-        "livello1",
-        "lowband",
         "old",
         "reddit",
-        "social",
-        "e",
-        "fallback"
+        "social"
       ],
       "weight": "lite",
       "javascript": "none",
@@ -3839,7 +4515,22 @@
         "level": "1",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "alternativi",
+          "com",
+          "emergenza",
+          "frontend",
+          "https",
+          "lite",
+          "livello1",
+          "lowband",
+          "old",
+          "reddit",
+          "social",
+          "e",
+          "fallback"
+        ]
       },
       "evidence": [
         {
@@ -3868,67 +4559,6 @@
       }
     },
     {
-      "id": "b075",
-      "name": "CloudTube (anche senza JS)",
-      "url": "https://tube.cadence.moe/",
-      "category": "Video e media – frontend alternativi",
-      "description": "Frontend YouTube no-JS utile su browser leggeri, ma non va trattato come affidabile: YouTube e le istanze pubbliche cambiano spesso.",
-      "tags": [
-        "alternativi",
-        "anche",
-        "cadence",
-        "cloudtube",
-        "fragile",
-        "frontend",
-        "https",
-        "instabile",
-        "istanza",
-        "light",
-        "lite",
-        "livello4",
-        "lowband",
-        "moe",
-        "musica",
-        "nojs",
-        "senza",
-        "tube",
-        "ultra",
-        "video",
-        "youtube",
-        "e",
-        "media"
-      ],
-      "weight": "lite",
-      "javascript": "none",
-      "type": "alternative",
-      "status": "unchecked",
-      "risk": true,
-      "role": "fallback",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "level": "4",
-        "status": "fragile",
-        "risk": "fragile",
-        "source": "2.0"
-      },
-      "evidence": [
-        {
-          "date": "2026-12-13",
-          "method": "consultazione web documentale",
-          "source": "https://tube.cadence.moe/",
-          "result": "Accesso documentale inconcludente, non prova guasto."
-        }
-      ],
-      "admission": {
-        "mode": "direct",
-        "date": "2026-12-13",
-        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
-      }
-    },
-    {
       "id": "b078",
       "name": "SepiaSearch – ricerca PeerTube",
       "url": "https://sepiasearch.org/",
@@ -3937,18 +4567,13 @@
       "tags": [
         "canali",
         "decentralizzato",
-        "fallback",
         "fediverse",
         "framasoft",
-        "livello3",
         "peertube",
         "playlist",
         "ricerca",
         "sepiasearch",
-        "standard",
-        "unknown",
         "video",
-        "e",
         "media",
         "frontend",
         "alternativi"
@@ -3967,7 +4592,26 @@
         "level": "3",
         "status": "fallback",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "canali",
+          "decentralizzato",
+          "fallback",
+          "fediverse",
+          "framasoft",
+          "livello3",
+          "peertube",
+          "playlist",
+          "ricerca",
+          "sepiasearch",
+          "standard",
+          "unknown",
+          "video",
+          "e",
+          "media",
+          "frontend",
+          "alternativi"
+        ]
       },
       "evidence": [
         {
@@ -3990,14 +4634,10 @@
       "category": "Email",
       "description": "",
       "tags": [
-        "com",
         "email",
         "gmail",
         "google",
-        "https",
-        "livello3",
-        "mail",
-        "standard"
+        "mail"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -4013,7 +4653,17 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "email",
+          "gmail",
+          "google",
+          "https",
+          "livello3",
+          "mail",
+          "standard"
+        ]
       },
       "evidence": [
         {
@@ -4037,11 +4687,8 @@
       "description": "",
       "tags": [
         "email",
-        "https",
         "libero",
-        "livello3",
-        "mail",
-        "standard"
+        "mail"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -4057,7 +4704,15 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "email",
+          "https",
+          "libero",
+          "livello3",
+          "mail",
+          "standard"
+        ]
       },
       "evidence": [
         {
@@ -4080,14 +4735,9 @@
       "category": "Email",
       "description": "",
       "tags": [
-        "com",
         "email",
-        "https",
-        "javascript",
         "live",
-        "livello3",
-        "outlook",
-        "standard"
+        "outlook"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -4103,7 +4753,17 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "email",
+          "https",
+          "javascript",
+          "live",
+          "livello3",
+          "outlook",
+          "standard"
+        ]
       },
       "evidence": [
         {
@@ -4127,14 +4787,10 @@
       "description": "",
       "tags": [
         "email",
-        "https",
-        "js",
-        "livello3",
         "mail",
         "mail.proton.me",
         "privacy",
-        "proton",
-        "standard"
+        "proton"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -4152,7 +4808,18 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "email",
+          "https",
+          "js",
+          "livello3",
+          "mail",
+          "mail.proton.me",
+          "privacy",
+          "proton",
+          "standard"
+        ]
       },
       "evidence": [
         {
@@ -4178,12 +4845,8 @@
         "calendar",
         "email",
         "encrypted",
-        "https",
-        "js",
-        "livello3",
         "mail",
         "privacy",
-        "standard",
         "tuta",
         "tuta.com",
         "tutanota"
@@ -4204,7 +4867,21 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "calendar",
+          "email",
+          "encrypted",
+          "https",
+          "js",
+          "livello3",
+          "mail",
+          "privacy",
+          "standard",
+          "tuta",
+          "tuta.com",
+          "tutanota"
+        ]
       },
       "evidence": [
         {
@@ -4233,12 +4910,8 @@
       "category": "Email",
       "description": "",
       "tags": [
-        "com",
         "email",
-        "https",
-        "livello3",
         "mail",
-        "standard",
         "yahoo"
       ],
       "weight": "standard",
@@ -4255,7 +4928,16 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "email",
+          "https",
+          "livello3",
+          "mail",
+          "standard",
+          "yahoo"
+        ]
       },
       "evidence": [
         {
@@ -4284,7 +4966,6 @@
         "social",
         "at",
         "protocol",
-        "ufficiale",
         "completo",
         "moderno",
         "non",
@@ -4307,7 +4988,23 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "bluesky",
+          "bsky",
+          "app",
+          "social",
+          "at",
+          "protocol",
+          "ufficiale",
+          "completo",
+          "moderno",
+          "non",
+          "low",
+          "band",
+          "atproto",
+          "official"
+        ]
       },
       "evidence": [
         {
@@ -4328,21 +5025,17 @@
       "name": "Facebook Mobile",
       "url": "https://m.facebook.com/",
       "category": "Social",
-      "description": "Versione mobile ufficiale; il browser di verifica è risultato non supportato.",
+      "description": "Versione mobile ufficiale; restituisce avviso di browser incompatibile nello snapshot. Nessun vantaggio Lite verificato.",
       "tags": [
-        "com",
         "facebook",
-        "https",
-        "livello3",
         "mobile",
-        "social",
-        "standard"
+        "social"
       ],
       "weight": "standard",
       "javascript": "required",
       "type": "unknown",
       "status": "unchecked",
-      "risk": false,
+      "risk": true,
       "role": "primary",
       "essential": false,
       "emergency": false,
@@ -4352,7 +5045,16 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "facebook",
+          "https",
+          "livello3",
+          "mobile",
+          "social",
+          "standard"
+        ]
       },
       "evidence": [
         {
@@ -4360,6 +5062,12 @@
           "method": "r8: snapshot web (limitazione osservata, non prova di guasto)",
           "source": "https://m.facebook.com/",
           "result": "Pagina segnala browser non supportato; non prova cessazione del servizio."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://m.facebook.com/",
+          "result": "Versione mobile ufficiale; restituisce avviso di browser incompatibile nello snapshot. Nessun vantaggio Lite verificato."
         }
       ],
       "admission": {
@@ -4376,11 +5084,7 @@
       "description": "",
       "tags": [
         "fosstodon",
-        "https",
-        "livello3",
-        "org",
-        "social",
-        "standard"
+        "social"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -4396,7 +5100,15 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "fosstodon",
+          "https",
+          "livello3",
+          "org",
+          "social",
+          "standard"
+        ]
       },
       "evidence": [
         {
@@ -4419,14 +5131,8 @@
       "category": "Social",
       "description": "",
       "tags": [
-        "com",
-        "https",
         "instagram",
-        "javascript",
-        "livello3",
-        "social",
-        "standard",
-        "www"
+        "social"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -4442,7 +5148,17 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "https",
+          "instagram",
+          "javascript",
+          "livello3",
+          "social",
+          "standard",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -4474,13 +5190,10 @@
         "in",
         "parte",
         "senza",
-        "javascript",
-        "ma",
         "azioni",
         "login",
         "interazioni",
         "richiedono",
-        "js",
         "fediverse",
         "reddit",
         "alternative"
@@ -4499,7 +5212,28 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "lemmy",
+          "zip",
+          "social",
+          "istanza",
+          "federata",
+          "leggibile",
+          "in",
+          "parte",
+          "senza",
+          "javascript",
+          "ma",
+          "azioni",
+          "login",
+          "interazioni",
+          "richiedono",
+          "js",
+          "fediverse",
+          "reddit",
+          "alternative"
+        ]
       },
       "evidence": [
         {
@@ -4522,14 +5256,8 @@
       "category": "Social",
       "description": "",
       "tags": [
-        "com",
-        "https",
-        "javascript",
         "linkedin",
-        "livello3",
-        "social",
-        "standard",
-        "www"
+        "social"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -4545,7 +5273,17 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "https",
+          "javascript",
+          "linkedin",
+          "livello3",
+          "social",
+          "standard",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -4569,17 +5307,12 @@
       "description": "Sito ufficiale Pinterest: utile come riferimento, ma visivo e pesante.",
       "tags": [
         "pinterest",
-        "www",
-        "com",
         "social",
         "sito",
-        "ufficiale",
         "utile",
         "come",
         "riferimento",
-        "ma",
         "visivo",
-        "pesante",
         "official",
         "pins",
         "immagini"
@@ -4598,7 +5331,24 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "pinterest",
+          "www",
+          "com",
+          "social",
+          "sito",
+          "ufficiale",
+          "utile",
+          "come",
+          "riferimento",
+          "ma",
+          "visivo",
+          "pesante",
+          "official",
+          "pins",
+          "immagini"
+        ]
       },
       "evidence": [
         {
@@ -4628,12 +5378,9 @@
         "alternativa",
         "federata",
         "instagram",
-        "ma",
-        "il",
         "sito",
         "pubblico",
         "richiede",
-        "javascript",
         "fediverse",
         "alternative"
       ],
@@ -4651,7 +5398,24 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "pixelfed",
+          "social",
+          "istanza",
+          "originale",
+          "alternativa",
+          "federata",
+          "instagram",
+          "ma",
+          "il",
+          "sito",
+          "pubblico",
+          "richiede",
+          "javascript",
+          "fediverse",
+          "alternative"
+        ]
       },
       "evidence": [
         {
@@ -4675,11 +5439,8 @@
       "description": "",
       "tags": [
         "reddit",
-        "www",
-        "com",
         "social",
-        "official",
-        "standard"
+        "official"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -4697,7 +5458,15 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "reddit",
+          "www",
+          "com",
+          "social",
+          "official",
+          "standard"
+        ]
       },
       "evidence": [
         {
@@ -4720,12 +5489,7 @@
       "category": "Social",
       "description": "",
       "tags": [
-        "https",
-        "javascript",
-        "livello3",
-        "org",
         "social",
-        "standard",
         "telegram",
         "web"
       ],
@@ -4743,7 +5507,17 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "https",
+          "javascript",
+          "livello3",
+          "org",
+          "social",
+          "standard",
+          "telegram",
+          "web"
+        ]
       },
       "evidence": [
         {
@@ -4767,13 +5541,9 @@
       "description": "Sito web ufficiale Threads: threads.net reindirizza al dominio threads.com.",
       "tags": [
         "threads",
-        "www",
-        "com",
         "social",
         "sito",
         "web",
-        "ufficiale",
-        "net",
         "reindirizza",
         "al",
         "dominio",
@@ -4794,7 +5564,22 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "threads",
+          "www",
+          "com",
+          "social",
+          "sito",
+          "web",
+          "ufficiale",
+          "net",
+          "reindirizza",
+          "al",
+          "dominio",
+          "meta",
+          "instagram"
+        ]
       },
       "evidence": [
         {
@@ -4818,21 +5603,13 @@
       "description": "Sito ufficiale TikTok: pesante, ma resta il preferito web più affidabile dopo la rimozione dei proxy rotti.",
       "tags": [
         "tiktok",
-        "www",
-        "com",
         "social",
         "sito",
-        "ufficiale",
-        "pesante",
-        "ma",
         "resta",
-        "il",
         "preferito",
         "web",
         "più",
-        "affidabile",
         "dopo",
-        "la",
         "rimozione",
         "dei",
         "proxy",
@@ -4854,7 +5631,31 @@
         "level": "3",
         "status": "standard",
         "risk": "fragile",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "tiktok",
+          "www",
+          "com",
+          "social",
+          "sito",
+          "ufficiale",
+          "pesante",
+          "ma",
+          "resta",
+          "il",
+          "preferito",
+          "web",
+          "più",
+          "affidabile",
+          "dopo",
+          "la",
+          "rimozione",
+          "dei",
+          "proxy",
+          "rotti",
+          "video",
+          "official"
+        ]
       },
       "evidence": [
         {
@@ -4877,13 +5678,8 @@
       "category": "Social",
       "description": "Fallback ufficiale: più pesante e meno adatto a browser vecchi, ma utile quando i frontend alternativi falliscono.",
       "tags": [
-        "com",
-        "fallback",
-        "https",
-        "livello3",
         "official",
         "social",
-        "standard",
         "twitter",
         "x"
       ],
@@ -4901,7 +5697,18 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "fallback",
+          "https",
+          "livello3",
+          "official",
+          "social",
+          "standard",
+          "twitter",
+          "x"
+        ]
       },
       "evidence": [
         {
@@ -4925,16 +5732,9 @@
       "description": "",
       "tags": [
         "cloud",
-        "com",
         "dropbox",
-        "e",
-        "https",
-        "javascript",
-        "livello3",
         "produttività",
-        "standard",
-        "storage",
-        "www"
+        "storage"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -4950,7 +5750,20 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "cloud",
+          "com",
+          "dropbox",
+          "e",
+          "https",
+          "javascript",
+          "livello3",
+          "produttività",
+          "standard",
+          "storage",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -4975,14 +5788,8 @@
       "tags": [
         "calendar",
         "cloud",
-        "com",
-        "e",
         "google",
-        "https",
-        "javascript",
-        "livello3",
         "produttività",
-        "standard",
         "storage"
       ],
       "weight": "standard",
@@ -4999,7 +5806,20 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "calendar",
+          "cloud",
+          "com",
+          "e",
+          "google",
+          "https",
+          "javascript",
+          "livello3",
+          "produttività",
+          "standard",
+          "storage"
+        ]
       },
       "evidence": [
         {
@@ -5023,15 +5843,9 @@
       "description": "",
       "tags": [
         "cloud",
-        "com",
         "drive",
-        "e",
         "google",
-        "https",
-        "javascript",
-        "livello3",
         "produttività",
-        "standard",
         "storage"
       ],
       "weight": "standard",
@@ -5048,7 +5862,20 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "cloud",
+          "com",
+          "drive",
+          "e",
+          "google",
+          "https",
+          "javascript",
+          "livello3",
+          "produttività",
+          "standard",
+          "storage"
+        ]
       },
       "evidence": [
         {
@@ -5072,16 +5899,10 @@
       "description": "",
       "tags": [
         "cloud",
-        "com",
-        "e",
         "foto",
         "google",
-        "https",
-        "javascript",
-        "livello3",
         "photos",
         "produttività",
-        "standard",
         "storage"
       ],
       "weight": "standard",
@@ -5100,7 +5921,21 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "cloud",
+          "com",
+          "e",
+          "foto",
+          "google",
+          "https",
+          "javascript",
+          "livello3",
+          "photos",
+          "produttività",
+          "standard",
+          "storage"
+        ]
       },
       "evidence": [
         {
@@ -5124,15 +5959,9 @@
       "description": "",
       "tags": [
         "cloud",
-        "com",
-        "e",
         "google",
-        "https",
-        "javascript",
         "keep",
-        "livello3",
         "produttività",
-        "standard",
         "storage"
       ],
       "weight": "standard",
@@ -5149,7 +5978,20 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "cloud",
+          "com",
+          "e",
+          "google",
+          "https",
+          "javascript",
+          "keep",
+          "livello3",
+          "produttività",
+          "standard",
+          "storage"
+        ]
       },
       "evidence": [
         {
@@ -5173,15 +6015,9 @@
       "description": "",
       "tags": [
         "automazione",
-        "com",
-        "e",
-        "https",
         "ifttt",
-        "javascript",
-        "livello3",
         "operatori",
         "portali",
-        "standard",
         "cloud",
         "produttività"
       ],
@@ -5199,7 +6035,21 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "automazione",
+          "com",
+          "e",
+          "https",
+          "ifttt",
+          "javascript",
+          "livello3",
+          "operatori",
+          "portali",
+          "standard",
+          "cloud",
+          "produttività"
+        ]
       },
       "evidence": [
         {
@@ -5223,15 +6073,10 @@
       "description": "Trasferimento file gratuito senza registrazione, utile come alternativa a WeTransfer.",
       "tags": [
         "cloud",
-        "e",
         "en",
         "file",
         "files",
-        "https",
-        "js",
-        "livello3",
         "produttività",
-        "standard",
         "swisstransfer",
         "switzerland",
         "transfer",
@@ -5252,7 +6097,24 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "cloud",
+          "e",
+          "en",
+          "file",
+          "files",
+          "https",
+          "js",
+          "livello3",
+          "produttività",
+          "standard",
+          "swisstransfer",
+          "switzerland",
+          "transfer",
+          "wetransfer",
+          "www.swisstransfer.com"
+        ]
       },
       "evidence": [
         {
@@ -5276,13 +6138,7 @@
       "description": "Trasferimento file; richiede JavaScript. Nessun invio collaudato.",
       "tags": [
         "cloud",
-        "com",
-        "e",
-        "https",
-        "javascript",
-        "livello3",
         "produttività",
-        "standard",
         "storage",
         "wetransfer"
       ],
@@ -5300,7 +6156,19 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "cloud",
+          "com",
+          "e",
+          "https",
+          "javascript",
+          "livello3",
+          "produttività",
+          "standard",
+          "storage",
+          "wetransfer"
+        ]
       },
       "evidence": [
         {
@@ -5324,15 +6192,10 @@
       "description": "Invio file con link temporanei e cifratura end-to-end: buono per scambi rapidi quando entrambi usano browser moderni.",
       "tags": [
         "cloud",
-        "e",
         "e2ee",
         "encrypted",
         "file",
-        "https",
-        "js",
-        "livello3",
         "produttività",
-        "standard",
         "temporary",
         "transfer",
         "wormhole",
@@ -5352,7 +6215,23 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "cloud",
+          "e",
+          "e2ee",
+          "encrypted",
+          "file",
+          "https",
+          "js",
+          "livello3",
+          "produttività",
+          "standard",
+          "temporary",
+          "transfer",
+          "wormhole",
+          "wormhole.app"
+        ]
       },
       "evidence": [
         {
@@ -5376,14 +6255,8 @@
       "description": "",
       "tags": [
         "automazione",
-        "com",
-        "e",
-        "https",
-        "javascript",
-        "livello3",
         "operatori",
         "portali",
-        "standard",
         "zapier",
         "cloud",
         "produttività"
@@ -5402,7 +6275,21 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "automazione",
+          "com",
+          "e",
+          "https",
+          "javascript",
+          "livello3",
+          "operatori",
+          "portali",
+          "standard",
+          "zapier",
+          "cloud",
+          "produttività"
+        ]
       },
       "evidence": [
         {
@@ -5430,10 +6317,8 @@
         "confronta",
         "modelli",
         "piattaforma",
-        "per",
         "chattare",
         "confrontare",
-        "e",
         "votare",
         "utile",
         "quando",
@@ -5444,9 +6329,6 @@
         "meglio",
         "in",
         "pratica",
-        "standard",
-        "js",
-        "livello3",
         "lmarena",
         "chatbot",
         "leaderboard",
@@ -5466,7 +6348,35 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "ai",
+          "arena",
+          "confronta",
+          "modelli",
+          "piattaforma",
+          "per",
+          "chattare",
+          "confrontare",
+          "e",
+          "votare",
+          "utile",
+          "quando",
+          "vuoi",
+          "capire",
+          "quali",
+          "performano",
+          "meglio",
+          "in",
+          "pratica",
+          "standard",
+          "js",
+          "livello3",
+          "lmarena",
+          "chatbot",
+          "leaderboard",
+          "benchmark"
+        ]
       },
       "evidence": [
         {
@@ -5495,11 +6405,8 @@
         "openai",
         "gpt",
         "web",
-        "ufficiale",
         "intelligenza",
-        "artificiale",
-        "standard",
-        "js"
+        "artificiale"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -5515,7 +6422,20 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "ai",
+          "llm",
+          "chatgpt",
+          "openai",
+          "gpt",
+          "web",
+          "ufficiale",
+          "intelligenza",
+          "artificiale",
+          "standard",
+          "js"
+        ]
       },
       "evidence": [
         {
@@ -5543,10 +6463,7 @@
         "claude",
         "anthropic",
         "assistant",
-        "web",
-        "ufficiale",
-        "standard",
-        "js"
+        "web"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -5562,7 +6479,18 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "ai",
+          "llm",
+          "claude",
+          "anthropic",
+          "assistant",
+          "web",
+          "ufficiale",
+          "standard",
+          "js"
+        ]
       },
       "evidence": [
         {
@@ -5591,10 +6519,7 @@
         "chat",
         "coding",
         "ragionamento",
-        "web",
-        "ufficiale",
-        "standard",
-        "js"
+        "web"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -5610,7 +6535,19 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "ai",
+          "llm",
+          "deepseek",
+          "chat",
+          "coding",
+          "ragionamento",
+          "web",
+          "ufficiale",
+          "standard",
+          "js"
+        ]
       },
       "evidence": [
         {
@@ -5644,9 +6581,7 @@
         "no",
         "account",
         "multi",
-        "modello",
-        "standard",
-        "js"
+        "modello"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -5662,7 +6597,23 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "ai",
+          "llm",
+          "duck",
+          "duckduckgo",
+          "duckai",
+          "chat",
+          "privato",
+          "privacy",
+          "no",
+          "account",
+          "multi",
+          "modello",
+          "standard",
+          "js"
+        ]
       },
       "evidence": [
         {
@@ -5691,10 +6642,7 @@
         "google",
         "bard",
         "assistant",
-        "web",
-        "ufficiale",
-        "standard",
-        "js"
+        "web"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -5710,7 +6658,19 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "ai",
+          "llm",
+          "gemini",
+          "google",
+          "bard",
+          "assistant",
+          "web",
+          "ufficiale",
+          "standard",
+          "js"
+        ]
       },
       "evidence": [
         {
@@ -5740,10 +6700,7 @@
         "x",
         "twitter",
         "assistant",
-        "web",
-        "ufficiale",
-        "standard",
-        "js"
+        "web"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -5759,7 +6716,20 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "ai",
+          "llm",
+          "grok",
+          "xai",
+          "x",
+          "twitter",
+          "assistant",
+          "web",
+          "ufficiale",
+          "standard",
+          "js"
+        ]
       },
       "evidence": [
         {
@@ -5790,12 +6760,9 @@
         "open",
         "huggingface",
         "co",
-        "ufficiale",
         "hugging",
         "face",
-        "per",
         "provare",
-        "e",
         "alternativi",
         "chatbot",
         "commerciali",
@@ -5804,9 +6771,6 @@
         "richiede",
         "browser",
         "moderno",
-        "standard",
-        "js",
-        "livello3",
         "source",
         "llm"
       ],
@@ -5824,7 +6788,36 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "ai",
+          "huggingchat",
+          "chat",
+          "con",
+          "modelli",
+          "open",
+          "huggingface",
+          "co",
+          "ufficiale",
+          "hugging",
+          "face",
+          "per",
+          "provare",
+          "e",
+          "alternativi",
+          "chatbot",
+          "commerciali",
+          "più",
+          "noti",
+          "richiede",
+          "browser",
+          "moderno",
+          "standard",
+          "js",
+          "livello3",
+          "source",
+          "llm"
+        ]
       },
       "evidence": [
         {
@@ -5858,10 +6851,7 @@
         "long",
         "context",
         "assistant",
-        "web",
-        "ufficiale",
-        "standard",
-        "js"
+        "web"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -5877,7 +6867,24 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "ai",
+          "llm",
+          "kimi",
+          "moonshot",
+          "k2",
+          "multimodale",
+          "reasoning",
+          "coding",
+          "long",
+          "context",
+          "assistant",
+          "web",
+          "ufficiale",
+          "standard",
+          "js"
+        ]
       },
       "evidence": [
         {
@@ -5903,15 +6910,11 @@
         "ai",
         "llm",
         "meta",
-        "ai",
         "llama",
         "facebook",
         "instagram",
         "threads",
-        "assistant",
-        "ufficiale",
-        "standard",
-        "js"
+        "assistant"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -5927,7 +6930,21 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "ai",
+          "llm",
+          "meta",
+          "ai",
+          "llama",
+          "facebook",
+          "instagram",
+          "threads",
+          "assistant",
+          "ufficiale",
+          "standard",
+          "js"
+        ]
       },
       "evidence": [
         {
@@ -5957,10 +6974,7 @@
         "bing",
         "assistant",
         "web",
-        "ricerca",
-        "ufficiale",
-        "standard",
-        "js"
+        "ricerca"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -5976,7 +6990,20 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "ai",
+          "llm",
+          "microsoft",
+          "copilot",
+          "bing",
+          "assistant",
+          "web",
+          "ricerca",
+          "ufficiale",
+          "standard",
+          "js"
+        ]
       },
       "evidence": [
         {
@@ -6002,15 +7029,11 @@
         "ai",
         "llm",
         "mistral",
-        "le",
         "chat",
         "vibe",
         "europa",
         "assistant",
-        "web",
-        "ufficiale",
-        "standard",
-        "js"
+        "web"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -6026,7 +7049,21 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "ai",
+          "llm",
+          "mistral",
+          "le",
+          "chat",
+          "vibe",
+          "europa",
+          "assistant",
+          "web",
+          "ufficiale",
+          "standard",
+          "js"
+        ]
       },
       "evidence": [
         {
@@ -6056,10 +7093,7 @@
         "engine",
         "ricerca",
         "fonti",
-        "web",
-        "ufficiale",
-        "standard",
-        "js"
+        "web"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -6075,7 +7109,20 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "ai",
+          "llm",
+          "perplexity",
+          "answer",
+          "engine",
+          "ricerca",
+          "fonti",
+          "web",
+          "ufficiale",
+          "standard",
+          "js"
+        ]
       },
       "evidence": [
         {
@@ -6110,10 +7157,7 @@
         "ragionamento",
         "open",
         "model",
-        "web",
-        "ufficiale",
-        "standard",
-        "js"
+        "web"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -6129,7 +7173,25 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "ai",
+          "llm",
+          "qwen",
+          "qwen3",
+          "alibaba",
+          "studio",
+          "chat",
+          "assistant",
+          "coding",
+          "ragionamento",
+          "open",
+          "model",
+          "web",
+          "ufficiale",
+          "standard",
+          "js"
+        ]
       },
       "evidence": [
         {
@@ -6153,12 +7215,7 @@
       "description": "Notizie italiane; accesso ai contenuti soggetto a consenso alla profilazione o formule di abbonamento.",
       "tags": [
         "ansa",
-        "https",
-        "livello3",
         "notizie",
-        "standard",
-        "www",
-        "e",
         "rss"
       ],
       "weight": "standard",
@@ -6175,7 +7232,17 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "ansa",
+          "https",
+          "livello3",
+          "notizie",
+          "standard",
+          "www",
+          "e",
+          "rss"
+        ]
       },
       "evidence": [
         {
@@ -6199,12 +7266,7 @@
       "description": "",
       "tags": [
         "askanews",
-        "https",
-        "livello3",
         "notizie",
-        "standard",
-        "www",
-        "e",
         "rss"
       ],
       "weight": "standard",
@@ -6221,7 +7283,17 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "askanews",
+          "https",
+          "livello3",
+          "notizie",
+          "standard",
+          "www",
+          "e",
+          "rss"
+        ]
       },
       "evidence": [
         {
@@ -6244,14 +7316,8 @@
       "category": "Notizie e RSS – standard",
       "description": "",
       "tags": [
-        "com",
         "euronews",
-        "https",
-        "livello3",
         "notizie",
-        "standard",
-        "www",
-        "e",
         "rss"
       ],
       "weight": "standard",
@@ -6268,7 +7334,18 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "euronews",
+          "https",
+          "livello3",
+          "notizie",
+          "standard",
+          "www",
+          "e",
+          "rss"
+        ]
       },
       "evidence": [
         {
@@ -6293,12 +7370,10 @@
       "tags": [
         "notizie",
         "rss",
-        "standard",
         "freshrss",
         "aggregatore",
         "self",
         "host",
-        "org",
         "index",
         "html",
         "alternativa",
@@ -6306,22 +7381,13 @@
         "atom",
         "leggero",
         "personalizzabile",
-        "per",
-        "leggere",
         "molti",
         "siti",
-        "da",
-        "un",
         "unica",
         "pagina",
         "feed",
         "selfhost",
-        "news",
-        "lite",
-        "js",
-        "fallback",
-        "livello2",
-        "e"
+        "news"
       ],
       "weight": "unknown",
       "javascript": "unknown",
@@ -6339,7 +7405,40 @@
         "level": "2",
         "status": "fallback",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "notizie",
+          "rss",
+          "standard",
+          "freshrss",
+          "aggregatore",
+          "self",
+          "host",
+          "org",
+          "index",
+          "html",
+          "alternativa",
+          "miniflux",
+          "atom",
+          "leggero",
+          "personalizzabile",
+          "per",
+          "leggere",
+          "molti",
+          "siti",
+          "da",
+          "un",
+          "unica",
+          "pagina",
+          "feed",
+          "selfhost",
+          "news",
+          "lite",
+          "js",
+          "fallback",
+          "livello2",
+          "e"
+        ]
       },
       "evidence": [
         {
@@ -6362,14 +7461,9 @@
       "category": "Notizie e RSS – standard",
       "description": "",
       "tags": [
-        "com",
         "google",
-        "https",
-        "livello3",
         "news",
         "notizie",
-        "standard",
-        "e",
         "rss"
       ],
       "weight": "standard",
@@ -6386,7 +7480,18 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "google",
+          "https",
+          "livello3",
+          "news",
+          "notizie",
+          "standard",
+          "e",
+          "rss"
+        ]
       },
       "evidence": [
         {
@@ -6410,15 +7515,9 @@
       "description": "",
       "tags": [
         "carlino",
-        "del",
-        "https",
         "ilrestodelcarlino",
-        "livello3",
         "notizie",
         "resto",
-        "standard",
-        "www",
-        "e",
         "rss"
       ],
       "weight": "standard",
@@ -6435,7 +7534,20 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "carlino",
+          "del",
+          "https",
+          "ilrestodelcarlino",
+          "livello3",
+          "notizie",
+          "resto",
+          "standard",
+          "www",
+          "e",
+          "rss"
+        ]
       },
       "evidence": [
         {
@@ -6458,16 +7570,10 @@
       "category": "Notizie e RSS – standard",
       "description": "",
       "tags": [
-        "com",
-        "https",
         "ilsole24ore",
-        "livello3",
         "notizie",
         "ore",
         "sole",
-        "standard",
-        "www",
-        "e",
         "rss"
       ],
       "weight": "standard",
@@ -6484,7 +7590,20 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "https",
+          "ilsole24ore",
+          "livello3",
+          "notizie",
+          "ore",
+          "sole",
+          "standard",
+          "www",
+          "e",
+          "rss"
+        ]
       },
       "evidence": [
         {
@@ -6507,13 +7626,8 @@
       "category": "Notizie e RSS – standard",
       "description": "",
       "tags": [
-        "https",
-        "livello3",
         "notizie",
         "repubblica",
-        "standard",
-        "www",
-        "e",
         "rss"
       ],
       "weight": "standard",
@@ -6530,7 +7644,17 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "https",
+          "livello3",
+          "notizie",
+          "repubblica",
+          "standard",
+          "www",
+          "e",
+          "rss"
+        ]
       },
       "evidence": [
         {
@@ -6553,14 +7677,9 @@
       "category": "Notizie e RSS – standard",
       "description": "",
       "tags": [
-        "https",
         "lastampa",
-        "livello3",
         "notizie",
         "stampa",
-        "standard",
-        "www",
-        "e",
         "rss"
       ],
       "weight": "standard",
@@ -6577,7 +7696,18 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "https",
+          "lastampa",
+          "livello3",
+          "notizie",
+          "stampa",
+          "standard",
+          "www",
+          "e",
+          "rss"
+        ]
       },
       "evidence": [
         {
@@ -6600,12 +7730,7 @@
       "category": "Notizie e RSS – standard",
       "description": "Lettore RSS/Atom/JSON Feed ospitato dal progetto. Richiede account e hosting a pagamento; nessuna installazione locale.",
       "tags": [
-        "e",
-        "fallback",
         "feed",
-        "https",
-        "lite",
-        "livello2",
         "miniflux",
         "miniflux.app",
         "minimal",
@@ -6614,9 +7739,7 @@
         "reader",
         "rss",
         "self-host",
-        "selfhost",
-        "standard",
-        "unknown"
+        "selfhost"
       ],
       "weight": "unknown",
       "javascript": "unknown",
@@ -6634,7 +7757,26 @@
         "level": "2",
         "status": "fallback",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "e",
+          "fallback",
+          "feed",
+          "https",
+          "lite",
+          "livello2",
+          "miniflux",
+          "miniflux.app",
+          "minimal",
+          "news",
+          "notizie",
+          "reader",
+          "rss",
+          "self-host",
+          "selfhost",
+          "standard",
+          "unknown"
+        ]
       },
       "evidence": [
         {
@@ -6663,13 +7805,8 @@
       "category": "Notizie e RSS – standard",
       "description": "",
       "tags": [
-        "https",
-        "livello3",
         "notizie",
         "rainews",
-        "standard",
-        "www",
-        "e",
         "rss"
       ],
       "weight": "standard",
@@ -6686,7 +7823,17 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "https",
+          "livello3",
+          "notizie",
+          "rainews",
+          "standard",
+          "www",
+          "e",
+          "rss"
+        ]
       },
       "evidence": [
         {
@@ -6709,13 +7856,8 @@
       "category": "Notizie e RSS – standard",
       "description": "",
       "tags": [
-        "https",
-        "livello3",
         "notizie",
-        "org",
         "slashdot",
-        "standard",
-        "e",
         "rss"
       ],
       "weight": "standard",
@@ -6732,7 +7874,17 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "https",
+          "livello3",
+          "notizie",
+          "org",
+          "slashdot",
+          "standard",
+          "e",
+          "rss"
+        ]
       },
       "evidence": [
         {
@@ -6756,14 +7908,9 @@
       "description": "",
       "tags": [
         "automazione",
-        "e",
-        "https",
-        "livello3",
         "mobile",
         "operatori",
-        "portali",
-        "standard",
-        "www"
+        "portali"
       ],
       "weight": "standard",
       "javascript": "unknown",
@@ -6779,7 +7926,18 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "automazione",
+          "e",
+          "https",
+          "livello3",
+          "mobile",
+          "operatori",
+          "portali",
+          "standard",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -6803,16 +7961,11 @@
       "description": "",
       "tags": [
         "automazione",
-        "e",
-        "https",
         "kena",
         "kenamobile",
-        "livello3",
         "mobile",
         "operatori",
-        "portali",
-        "standard",
-        "www"
+        "portali"
       ],
       "weight": "standard",
       "javascript": "unknown",
@@ -6828,7 +7981,20 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "automazione",
+          "e",
+          "https",
+          "kena",
+          "kenamobile",
+          "livello3",
+          "mobile",
+          "operatori",
+          "portali",
+          "standard",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -6852,14 +8018,9 @@
       "description": "",
       "tags": [
         "automazione",
-        "e",
-        "https",
-        "livello3",
         "operatori",
         "portali",
-        "standard",
-        "tiscali",
-        "www"
+        "tiscali"
       ],
       "weight": "standard",
       "javascript": "unknown",
@@ -6875,7 +8036,18 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "automazione",
+          "e",
+          "https",
+          "livello3",
+          "operatori",
+          "portali",
+          "standard",
+          "tiscali",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -6899,15 +8071,9 @@
       "description": "Portale generalista/mail: aggiornato a HTTPS.",
       "tags": [
         "automazione",
-        "e",
-        "https",
-        "it",
-        "livello3",
         "operatori",
         "portali",
-        "standard",
-        "virgilio",
-        "www"
+        "virgilio"
       ],
       "weight": "standard",
       "javascript": "unknown",
@@ -6925,7 +8091,19 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "automazione",
+          "e",
+          "https",
+          "it",
+          "livello3",
+          "operatori",
+          "portali",
+          "standard",
+          "virgilio",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -6949,15 +8127,10 @@
       "description": "Portale ufficiale di Autostrade per l’Italia, viabilità e informazioni.",
       "tags": [
         "autostrade",
-        "e",
-        "https",
-        "livello3",
         "news",
-        "standard",
         "trasporti",
         "turismo",
-        "viaggi",
-        "www"
+        "viaggi"
       ],
       "weight": "standard",
       "javascript": "unknown",
@@ -6975,7 +8148,19 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "autostrade",
+          "e",
+          "https",
+          "livello3",
+          "news",
+          "standard",
+          "trasporti",
+          "turismo",
+          "viaggi",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -6999,16 +8184,9 @@
       "description": "",
       "tags": [
         "booking",
-        "com",
-        "e",
-        "https",
-        "javascript",
-        "livello3",
-        "standard",
         "trasporti",
         "turismo",
-        "viaggi",
-        "www"
+        "viaggi"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -7024,7 +8202,20 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "booking",
+          "com",
+          "e",
+          "https",
+          "javascript",
+          "livello3",
+          "standard",
+          "trasporti",
+          "turismo",
+          "viaggi",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -7047,16 +8238,10 @@
       "category": "Viaggi, turismo e trasporti",
       "description": "",
       "tags": [
-        "com",
-        "e",
         "easyjet",
-        "https",
-        "livello3",
-        "standard",
         "trasporti",
         "turismo",
-        "viaggi",
-        "www"
+        "viaggi"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -7072,7 +8257,19 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "e",
+          "easyjet",
+          "https",
+          "livello3",
+          "standard",
+          "trasporti",
+          "turismo",
+          "viaggi",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -7107,8 +8304,6 @@
         "aeroporti",
         "mobile",
         "tracker",
-        "standard",
-        "livello3",
         "viaggi",
         "turismo",
         "trasporti"
@@ -7129,7 +8324,26 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "flightaware",
+          "tracking",
+          "voli",
+          "live",
+          "status",
+          "gate",
+          "terminal",
+          "ritardi",
+          "cancellazioni",
+          "aeroporti",
+          "mobile",
+          "tracker",
+          "standard",
+          "livello3",
+          "viaggi",
+          "turismo",
+          "trasporti"
+        ]
       },
       "evidence": [
         {
@@ -7152,18 +8366,11 @@
       "category": "Viaggi, turismo e trasporti",
       "description": "",
       "tags": [
-        "com",
-        "e",
         "google",
-        "https",
-        "javascript",
-        "livello3",
         "maps",
-        "standard",
         "trasporti",
         "turismo",
-        "viaggi",
-        "www"
+        "viaggi"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -7179,7 +8386,21 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "e",
+          "google",
+          "https",
+          "javascript",
+          "livello3",
+          "maps",
+          "standard",
+          "trasporti",
+          "turismo",
+          "viaggi",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -7187,56 +8408,6 @@
           "method": "r8: snapshot web (limitazione osservata, non prova di guasto)",
           "source": "https://www.google.com/maps/",
           "result": "Pagina dichiara JS necessario; mappa non recuperata."
-        }
-      ],
-      "admission": {
-        "mode": "direct",
-        "date": "2026-12-13",
-        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
-      }
-    },
-    {
-      "id": "b144",
-      "name": "Google Travel",
-      "url": "https://www.google.com/travel/",
-      "category": "Viaggi, turismo e trasporti",
-      "description": "Portale viaggi; rilevato avviso di browser non supportato.",
-      "tags": [
-        "com",
-        "e",
-        "google",
-        "https",
-        "javascript",
-        "livello3",
-        "standard",
-        "trasporti",
-        "travel",
-        "turismo",
-        "viaggi",
-        "www"
-      ],
-      "weight": "standard",
-      "javascript": "required",
-      "type": "unknown",
-      "status": "unchecked",
-      "risk": false,
-      "role": "primary",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "level": "3",
-        "status": "standard",
-        "risk": "",
-        "source": "2.0"
-      },
-      "evidence": [
-        {
-          "date": "2026-12-13",
-          "method": "r8: snapshot web (limitazione osservata, non prova di guasto)",
-          "source": "https://www.google.com/travel/",
-          "result": "Redirect a browser unsupported; nessuna ricerca viaggio effettuata."
         }
       ],
       "admission": {
@@ -7254,32 +8425,22 @@
       "tags": [
         "viaggi",
         "turismo",
-        "e",
         "trasporti",
         "italo",
         "alta",
         "velocità",
         "italia",
-        "www",
         "italotreno",
-        "com",
         "sito",
-        "ufficiale",
-        "per",
         "treni",
         "ad",
         "in",
-        "da",
         "usare",
         "orari",
         "offerte",
         "biglietti",
         "diretti",
-        "del",
         "vettore",
-        "standard",
-        "js",
-        "livello3",
         "treno"
       ],
       "weight": "standard",
@@ -7296,7 +8457,38 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "viaggi",
+          "turismo",
+          "e",
+          "trasporti",
+          "italo",
+          "alta",
+          "velocità",
+          "italia",
+          "www",
+          "italotreno",
+          "com",
+          "sito",
+          "ufficiale",
+          "per",
+          "treni",
+          "ad",
+          "in",
+          "da",
+          "usare",
+          "orari",
+          "offerte",
+          "biglietti",
+          "diretti",
+          "del",
+          "vettore",
+          "standard",
+          "js",
+          "livello3",
+          "treno"
+        ]
       },
       "evidence": [
         {
@@ -7329,15 +8521,12 @@
         "navi",
         "porto",
         "rotte",
-        "standard",
         "tracking",
         "traffico",
         "trasporti",
         "vessels",
         "viaggi",
-        "turismo",
-        "e",
-        "trasporti"
+        "turismo"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -7353,7 +8542,28 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "ais",
+          "barche",
+          "imbarcazioni",
+          "live",
+          "mare",
+          "marinetraffic",
+          "mappa",
+          "navi",
+          "porto",
+          "rotte",
+          "standard",
+          "tracking",
+          "traffico",
+          "trasporti",
+          "vessels",
+          "viaggi",
+          "turismo",
+          "e",
+          "trasporti"
+        ]
       },
       "evidence": [
         {
@@ -7378,31 +8588,21 @@
       "tags": [
         "viaggi",
         "turismo",
-        "e",
         "trasporti",
         "omio",
         "treni",
         "bus",
         "voli",
         "traghetti",
-        "www",
-        "com",
         "comparatore",
         "booking",
-        "per",
         "utile",
         "confrontare",
         "opzioni",
         "europee",
-        "ma",
         "resta",
-        "un",
         "servizio",
         "commerciale",
-        "pesante",
-        "standard",
-        "js",
-        "livello3",
         "europa",
         "biglietti"
       ],
@@ -7420,7 +8620,38 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "viaggi",
+          "turismo",
+          "e",
+          "trasporti",
+          "omio",
+          "treni",
+          "bus",
+          "voli",
+          "traghetti",
+          "www",
+          "com",
+          "comparatore",
+          "booking",
+          "per",
+          "utile",
+          "confrontare",
+          "opzioni",
+          "europee",
+          "ma",
+          "resta",
+          "un",
+          "servizio",
+          "commerciale",
+          "pesante",
+          "standard",
+          "js",
+          "livello3",
+          "europa",
+          "biglietti"
+        ]
       },
       "evidence": [
         {
@@ -7443,16 +8674,10 @@
       "category": "Viaggi, turismo e trasporti",
       "description": "Voce ufficiale standard: utile come fallback completo, ma più pesante della scorciatoia nella sezione Mappe leggere.",
       "tags": [
-        "e",
-        "https",
-        "livello3",
         "openstreetmap",
-        "org",
-        "standard",
         "trasporti",
         "turismo",
-        "viaggi",
-        "www"
+        "viaggi"
       ],
       "weight": "standard",
       "javascript": "unknown",
@@ -7470,7 +8695,19 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "e",
+          "https",
+          "livello3",
+          "openstreetmap",
+          "org",
+          "standard",
+          "trasporti",
+          "turismo",
+          "viaggi",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -7495,19 +8732,14 @@
       "tags": [
         "viaggi",
         "turismo",
-        "e",
         "trasporti",
         "rome2rio",
         "planner",
         "multimodale",
-        "www",
-        "com",
         "globale",
-        "per",
         "capire",
         "come",
         "arrivare",
-        "da",
         "a",
         "b",
         "combinando",
@@ -7520,11 +8752,7 @@
         "nella",
         "fase",
         "esplorativa",
-        "del",
         "viaggio",
-        "standard",
-        "js",
-        "livello3",
         "tratte"
       ],
       "weight": "standard",
@@ -7541,7 +8769,42 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "viaggi",
+          "turismo",
+          "e",
+          "trasporti",
+          "rome2rio",
+          "planner",
+          "multimodale",
+          "www",
+          "com",
+          "globale",
+          "per",
+          "capire",
+          "come",
+          "arrivare",
+          "da",
+          "a",
+          "b",
+          "combinando",
+          "treni",
+          "bus",
+          "traghetti",
+          "voli",
+          "auto",
+          "utile",
+          "nella",
+          "fase",
+          "esplorativa",
+          "del",
+          "viaggio",
+          "standard",
+          "js",
+          "livello3",
+          "tratte"
+        ]
       },
       "evidence": [
         {
@@ -7564,16 +8827,10 @@
       "category": "Viaggi, turismo e trasporti",
       "description": "",
       "tags": [
-        "com",
-        "e",
-        "https",
-        "livello3",
         "ryanair",
-        "standard",
         "trasporti",
         "turismo",
-        "viaggi",
-        "www"
+        "viaggi"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -7589,7 +8846,19 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "e",
+          "https",
+          "livello3",
+          "ryanair",
+          "standard",
+          "trasporti",
+          "turismo",
+          "viaggi",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -7612,16 +8881,10 @@
       "category": "Viaggi, turismo e trasporti",
       "description": "",
       "tags": [
-        "e",
-        "https",
-        "javascript",
-        "livello3",
         "skyscanner",
-        "standard",
         "trasporti",
         "turismo",
-        "viaggi",
-        "www"
+        "viaggi"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -7637,7 +8900,19 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "e",
+          "https",
+          "javascript",
+          "livello3",
+          "skyscanner",
+          "standard",
+          "trasporti",
+          "turismo",
+          "viaggi",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -7662,18 +8937,14 @@
       "tags": [
         "viaggi",
         "turismo",
-        "e",
         "trasporti",
         "trainline",
         "biglietti",
         "treno",
         "europa",
-        "www",
         "thetrainline",
-        "com",
         "aggregatore",
         "commerciale",
-        "per",
         "orari",
         "ferroviari",
         "in",
@@ -7681,16 +8952,12 @@
         "utile",
         "come",
         "confronto",
-        "ma",
         "verifica",
         "sempre",
         "anche",
         "i",
         "siti",
         "ufficiali",
-        "standard",
-        "js",
-        "livello3",
         "treni"
       ],
       "weight": "standard",
@@ -7707,7 +8974,41 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "viaggi",
+          "turismo",
+          "e",
+          "trasporti",
+          "trainline",
+          "biglietti",
+          "treno",
+          "europa",
+          "www",
+          "thetrainline",
+          "com",
+          "aggregatore",
+          "commerciale",
+          "per",
+          "orari",
+          "ferroviari",
+          "in",
+          "uk",
+          "utile",
+          "come",
+          "confronto",
+          "ma",
+          "verifica",
+          "sempre",
+          "anche",
+          "i",
+          "siti",
+          "ufficiali",
+          "standard",
+          "js",
+          "livello3",
+          "treni"
+        ]
       },
       "evidence": [
         {
@@ -7730,16 +9031,10 @@
       "category": "Viaggi, turismo e trasporti",
       "description": "",
       "tags": [
-        "com",
-        "e",
-        "https",
-        "livello3",
-        "standard",
         "trasporti",
         "trenitalia",
         "turismo",
-        "viaggi",
-        "www"
+        "viaggi"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -7755,7 +9050,19 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "e",
+          "https",
+          "livello3",
+          "standard",
+          "trasporti",
+          "trenitalia",
+          "turismo",
+          "viaggi",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -7779,7 +9086,6 @@
       "description": "Fallback a MarineTraffic per posizioni AIS, ricerca nave e traffico marittimo.",
       "tags": [
         "ais",
-        "fallback",
         "imbarcazioni",
         "live",
         "mare",
@@ -7791,7 +9097,6 @@
         "vessels",
         "viaggi",
         "turismo",
-        "e",
         "trasporti"
       ],
       "weight": "standard",
@@ -7808,7 +9113,24 @@
         "level": "3",
         "status": "fallback",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "ais",
+          "fallback",
+          "imbarcazioni",
+          "live",
+          "mare",
+          "mappa",
+          "navi",
+          "tracking",
+          "vessel",
+          "vesselfinder",
+          "vessels",
+          "viaggi",
+          "turismo",
+          "e",
+          "trasporti"
+        ]
       },
       "evidence": [
         {
@@ -7832,16 +9154,11 @@
       "description": "CCISS: informazioni sulla circolazione stradale. Non è Viaggiare Sicuri della Farnesina; endpoint da verificare.",
       "tags": [
         "cciss",
-        "e",
-        "https",
         "informati",
-        "livello3",
-        "standard",
         "trasporti",
         "turismo",
         "viaggi",
-        "viaggiare",
-        "www"
+        "viaggiare"
       ],
       "weight": "standard",
       "javascript": "unknown",
@@ -7857,7 +9174,20 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "cciss",
+          "e",
+          "https",
+          "informati",
+          "livello3",
+          "standard",
+          "trasporti",
+          "turismo",
+          "viaggi",
+          "viaggiare",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -7881,10 +9211,7 @@
       "description": "Notizie e discussioni tecniche, programmazione e software libero. Complementare a Hacker News per specializzazione; lettura pubblica.",
       "tags": [
         "community",
-        "https",
         "lightweight",
-        "lite",
-        "livello2",
         "lobste.rs",
         "lobsters",
         "news",
@@ -7892,8 +9219,7 @@
         "programming",
         "tech",
         "technology",
-        "tecnologia",
-        "unknown"
+        "tecnologia"
       ],
       "weight": "lite",
       "javascript": "unknown",
@@ -7909,7 +9235,23 @@
         "level": "2",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "community",
+          "https",
+          "lightweight",
+          "lite",
+          "livello2",
+          "lobste.rs",
+          "lobsters",
+          "news",
+          "ok",
+          "programming",
+          "tech",
+          "technology",
+          "tecnologia",
+          "unknown"
+        ]
       },
       "evidence": [
         {
@@ -7936,9 +9278,6 @@
         "sourcehut",
         "forge",
         "senza",
-        "js",
-        "org",
-        "per",
         "progetti",
         "software",
         "mailing",
@@ -7950,14 +9289,9 @@
         "tracking",
         "pubblicita",
         "funzioni",
-        "javascript",
         "git",
         "mercurial",
-        "nojs",
-        "lite",
-        "no",
-        "affidabile",
-        "livello1"
+        "no"
       ],
       "weight": "unknown",
       "javascript": "unknown",
@@ -7975,7 +9309,35 @@
         "level": "1",
         "status": "ok",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "tecnologia",
+          "sourcehut",
+          "forge",
+          "senza",
+          "js",
+          "org",
+          "per",
+          "progetti",
+          "software",
+          "mailing",
+          "list",
+          "bug",
+          "tracker",
+          "build",
+          "niente",
+          "tracking",
+          "pubblicita",
+          "funzioni",
+          "javascript",
+          "git",
+          "mercurial",
+          "nojs",
+          "lite",
+          "no",
+          "affidabile",
+          "livello1"
+        ]
       },
       "evidence": [
         {
@@ -7998,12 +9360,8 @@
       "category": "Tecnologia",
       "description": "",
       "tags": [
-        "com",
         "developers",
         "forum",
-        "https",
-        "livello3",
-        "standard",
         "tecnologia",
         "xda"
       ],
@@ -8021,7 +9379,17 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "developers",
+          "forum",
+          "https",
+          "livello3",
+          "standard",
+          "tecnologia",
+          "xda"
+        ]
       },
       "evidence": [
         {
@@ -8044,14 +9412,9 @@
       "category": "Tecnologia",
       "description": "",
       "tags": [
-        "com",
         "developers",
-        "https",
-        "livello3",
         "news",
-        "standard",
         "tecnologia",
-        "www",
         "xda"
       ],
       "weight": "standard",
@@ -8068,7 +9431,18 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "developers",
+          "https",
+          "livello3",
+          "news",
+          "standard",
+          "tecnologia",
+          "www",
+          "xda"
+        ]
       },
       "evidence": [
         {
@@ -8092,12 +9466,7 @@
       "description": "",
       "tags": [
         "apple",
-        "com",
-        "https",
-        "intrattenimento",
-        "javascript",
-        "livello3",
-        "standard"
+        "intrattenimento"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -8113,7 +9482,16 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "apple",
+          "com",
+          "https",
+          "intrattenimento",
+          "javascript",
+          "livello3",
+          "standard"
+        ]
       },
       "evidence": [
         {
@@ -8138,16 +9516,10 @@
       "tags": [
         "canali",
         "canalisat",
-        "https",
         "intrattenimento",
-        "it",
-        "livello3",
-        "org",
         "sat",
         "satellite",
-        "standard",
-        "tv",
-        "www"
+        "tv"
       ],
       "weight": "standard",
       "javascript": "unknown",
@@ -8163,7 +9535,21 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "canali",
+          "canalisat",
+          "https",
+          "intrattenimento",
+          "it",
+          "livello3",
+          "org",
+          "sat",
+          "satellite",
+          "standard",
+          "tv",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -8186,15 +9572,9 @@
       "category": "Intrattenimento",
       "description": "",
       "tags": [
-        "com",
         "disney",
         "disneyplus",
-        "https",
-        "intrattenimento",
-        "javascript",
-        "livello3",
-        "standard",
-        "www"
+        "intrattenimento"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -8210,7 +9590,18 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "disney",
+          "disneyplus",
+          "https",
+          "intrattenimento",
+          "javascript",
+          "livello3",
+          "standard",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -8233,16 +9624,10 @@
       "category": "Intrattenimento",
       "description": "",
       "tags": [
-        "com",
-        "e",
         "exibart",
-        "https",
-        "livello3",
-        "standard",
         "trasporti",
         "turismo",
         "viaggi",
-        "www",
         "intrattenimento"
       ],
       "weight": "standard",
@@ -8259,7 +9644,20 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "e",
+          "exibart",
+          "https",
+          "livello3",
+          "standard",
+          "trasporti",
+          "turismo",
+          "viaggi",
+          "www",
+          "intrattenimento"
+        ]
       },
       "evidence": [
         {
@@ -8282,13 +9680,8 @@
       "category": "Intrattenimento",
       "description": "",
       "tags": [
-        "com",
-        "https",
         "imdb",
-        "intrattenimento",
-        "livello3",
-        "standard",
-        "www"
+        "intrattenimento"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -8304,7 +9697,16 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "https",
+          "imdb",
+          "intrattenimento",
+          "livello3",
+          "standard",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -8327,13 +9729,8 @@
       "category": "Intrattenimento",
       "description": "Guida alla disponibilità di film e serie in streaming in Italia.",
       "tags": [
-        "com",
-        "https",
         "intrattenimento",
-        "justwatch",
-        "livello3",
-        "standard",
-        "www"
+        "justwatch"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -8351,7 +9748,16 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "https",
+          "intrattenimento",
+          "justwatch",
+          "livello3",
+          "standard",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -8381,17 +9787,12 @@
       "description": "Nuove serie e recensioni; aggiornamento dell’indice non attestato dallo snapshot.",
       "tags": [
         "browse",
-        "com",
         "date",
-        "https",
         "intrattenimento",
-        "livello3",
         "metacritic",
         "new",
         "release",
-        "series",
-        "standard",
-        "www"
+        "series"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -8407,7 +9808,21 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "browse",
+          "com",
+          "date",
+          "https",
+          "intrattenimento",
+          "livello3",
+          "metacritic",
+          "new",
+          "release",
+          "series",
+          "standard",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -8430,14 +9845,8 @@
       "category": "Intrattenimento",
       "description": "",
       "tags": [
-        "com",
-        "https",
         "intrattenimento",
-        "javascript",
-        "livello3",
-        "netflix",
-        "standard",
-        "www"
+        "netflix"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -8453,7 +9862,17 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "https",
+          "intrattenimento",
+          "javascript",
+          "livello3",
+          "netflix",
+          "standard",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -8476,12 +9895,8 @@
       "category": "Intrattenimento",
       "description": "",
       "tags": [
-        "https",
         "intrattenimento",
-        "javascript",
-        "livello3",
-        "pluto",
-        "standard"
+        "pluto"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -8497,7 +9912,15 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "https",
+          "intrattenimento",
+          "javascript",
+          "livello3",
+          "pluto",
+          "standard"
+        ]
       },
       "evidence": [
         {
@@ -8520,16 +9943,10 @@
       "category": "Intrattenimento",
       "description": "",
       "tags": [
-        "com",
-        "https",
         "intrattenimento",
-        "javascript",
-        "livello3",
         "prime",
         "primevideo",
-        "standard",
-        "video",
-        "www"
+        "video"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -8545,7 +9962,19 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "https",
+          "intrattenimento",
+          "javascript",
+          "livello3",
+          "prime",
+          "primevideo",
+          "standard",
+          "video",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -8568,13 +9997,8 @@
       "category": "Intrattenimento",
       "description": "",
       "tags": [
-        "https",
         "intrattenimento",
-        "javascript",
-        "livello3",
-        "raiplay",
-        "standard",
-        "www"
+        "raiplay"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -8590,7 +10014,16 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "https",
+          "intrattenimento",
+          "javascript",
+          "livello3",
+          "raiplay",
+          "standard",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -8613,14 +10046,10 @@
       "category": "Intrattenimento",
       "description": "",
       "tags": [
-        "https",
         "intrattenimento",
-        "livello3",
         "onda",
         "ora",
-        "standard",
-        "superguidatv",
-        "www"
+        "superguidatv"
       ],
       "weight": "standard",
       "javascript": "unknown",
@@ -8636,7 +10065,17 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "https",
+          "intrattenimento",
+          "livello3",
+          "onda",
+          "ora",
+          "standard",
+          "superguidatv",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -8659,12 +10098,8 @@
       "category": "Intrattenimento",
       "description": "",
       "tags": [
-        "https",
         "intrattenimento",
-        "livello3",
-        "standard",
-        "tivu",
-        "www"
+        "tivu"
       ],
       "weight": "standard",
       "javascript": "unknown",
@@ -8680,7 +10115,15 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "https",
+          "intrattenimento",
+          "livello3",
+          "standard",
+          "tivu",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -8703,13 +10146,8 @@
       "category": "Intrattenimento",
       "description": "",
       "tags": [
-        "https",
         "intrattenimento",
-        "livello3",
-        "net",
-        "standard",
-        "tvdream",
-        "www"
+        "tvdream"
       ],
       "weight": "standard",
       "javascript": "unknown",
@@ -8725,7 +10163,16 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "https",
+          "intrattenimento",
+          "livello3",
+          "net",
+          "standard",
+          "tvdream",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -8748,13 +10195,7 @@
       "category": "Intrattenimento",
       "description": "",
       "tags": [
-        "com",
-        "https",
         "intrattenimento",
-        "javascript",
-        "livello3",
-        "standard",
-        "www",
         "youtube"
       ],
       "weight": "standard",
@@ -8771,7 +10212,17 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "com",
+          "https",
+          "intrattenimento",
+          "javascript",
+          "livello3",
+          "standard",
+          "www",
+          "youtube"
+        ]
       },
       "evidence": [
         {
@@ -8796,14 +10247,8 @@
       "tags": [
         "17track",
         "acquisti",
-        "e",
-        "https",
-        "livello3",
-        "net",
         "pagamenti",
-        "standard",
-        "tracking",
-        "www"
+        "tracking"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -8819,7 +10264,19 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "17track",
+          "acquisti",
+          "e",
+          "https",
+          "livello3",
+          "net",
+          "pagamenti",
+          "standard",
+          "tracking",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -8844,13 +10301,8 @@
       "tags": [
         "acquisti",
         "aldi",
-        "e",
-        "https",
-        "livello3",
         "pagamenti",
-        "standard",
-        "tracking",
-        "www"
+        "tracking"
       ],
       "weight": "standard",
       "javascript": "unknown",
@@ -8866,7 +10318,18 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "acquisti",
+          "aldi",
+          "e",
+          "https",
+          "livello3",
+          "pagamenti",
+          "standard",
+          "tracking",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -8891,14 +10354,8 @@
       "tags": [
         "acquisti",
         "amazon",
-        "e",
-        "https",
-        "javascript",
-        "livello3",
         "pagamenti",
-        "standard",
-        "tracking",
-        "www"
+        "tracking"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -8914,7 +10371,19 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "acquisti",
+          "amazon",
+          "e",
+          "https",
+          "javascript",
+          "livello3",
+          "pagamenti",
+          "standard",
+          "tracking",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -8939,12 +10408,7 @@
       "tags": [
         "acquisti",
         "camelcamelcamel",
-        "com",
-        "e",
-        "https",
-        "livello3",
         "pagamenti",
-        "standard",
         "tracking"
       ],
       "weight": "standard",
@@ -8961,7 +10425,18 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "acquisti",
+          "camelcamelcamel",
+          "com",
+          "e",
+          "https",
+          "livello3",
+          "pagamenti",
+          "standard",
+          "tracking"
+        ]
       },
       "evidence": [
         {
@@ -8985,14 +10460,9 @@
       "description": "",
       "tags": [
         "acquisti",
-        "e",
         "ebay",
-        "https",
-        "livello3",
         "pagamenti",
-        "standard",
-        "tracking",
-        "www"
+        "tracking"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -9008,7 +10478,18 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "acquisti",
+          "e",
+          "ebay",
+          "https",
+          "livello3",
+          "pagamenti",
+          "standard",
+          "tracking",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -9032,11 +10513,7 @@
       "description": "",
       "tags": [
         "beneficiari",
-        "e",
         "edenred",
-        "https",
-        "livello3",
-        "standard",
         "trasporti",
         "turismo",
         "viaggi",
@@ -9058,7 +10535,21 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "beneficiari",
+          "e",
+          "edenred",
+          "https",
+          "livello3",
+          "standard",
+          "trasporti",
+          "turismo",
+          "viaggi",
+          "acquisti",
+          "tracking",
+          "pagamenti"
+        ]
       },
       "evidence": [
         {
@@ -9082,14 +10573,9 @@
       "description": "",
       "tags": [
         "acquisti",
-        "e",
         "eurospin",
-        "https",
-        "livello3",
         "pagamenti",
-        "standard",
-        "tracking",
-        "www"
+        "tracking"
       ],
       "weight": "standard",
       "javascript": "unknown",
@@ -9107,7 +10593,18 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "acquisti",
+          "e",
+          "eurospin",
+          "https",
+          "livello3",
+          "pagamenti",
+          "standard",
+          "tracking",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -9137,15 +10634,9 @@
       "description": "",
       "tags": [
         "acquisti",
-        "com",
-        "e",
         "hagglezon",
-        "https",
-        "livello3",
         "pagamenti",
-        "standard",
-        "tracking",
-        "www"
+        "tracking"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -9161,7 +10652,19 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "acquisti",
+          "com",
+          "e",
+          "hagglezon",
+          "https",
+          "livello3",
+          "pagamenti",
+          "standard",
+          "tracking",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -9185,14 +10688,9 @@
       "description": "",
       "tags": [
         "acquisti",
-        "e",
-        "https",
         "interflora",
-        "livello3",
         "pagamenti",
-        "standard",
-        "tracking",
-        "www"
+        "tracking"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -9208,7 +10706,18 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "acquisti",
+          "e",
+          "https",
+          "interflora",
+          "livello3",
+          "pagamenti",
+          "standard",
+          "tracking",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -9232,14 +10741,9 @@
       "description": "",
       "tags": [
         "acquisti",
-        "e",
-        "https",
         "lidl",
-        "livello3",
         "pagamenti",
-        "standard",
-        "tracking",
-        "www"
+        "tracking"
       ],
       "weight": "standard",
       "javascript": "unknown",
@@ -9255,7 +10759,18 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "acquisti",
+          "e",
+          "https",
+          "lidl",
+          "livello3",
+          "pagamenti",
+          "standard",
+          "tracking",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -9279,13 +10794,8 @@
       "description": "",
       "tags": [
         "acquisti",
-        "com",
-        "e",
-        "https",
-        "livello3",
         "pagamenti",
         "parcelsapp",
-        "standard",
         "tracking"
       ],
       "weight": "standard",
@@ -9302,7 +10812,18 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "acquisti",
+          "com",
+          "e",
+          "https",
+          "livello3",
+          "pagamenti",
+          "parcelsapp",
+          "standard",
+          "tracking"
+        ]
       },
       "evidence": [
         {
@@ -9326,16 +10847,9 @@
       "description": "",
       "tags": [
         "acquisti",
-        "com",
-        "e",
-        "https",
-        "javascript",
-        "livello3",
         "pagamenti",
         "paypal",
-        "standard",
-        "tracking",
-        "www"
+        "tracking"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -9351,7 +10865,20 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "acquisti",
+          "com",
+          "e",
+          "https",
+          "javascript",
+          "livello3",
+          "pagamenti",
+          "paypal",
+          "standard",
+          "tracking",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -9378,10 +10905,7 @@
         "credit",
         "crédit",
         "homebanking",
-        "https",
-        "livello3",
-        "nowbanking",
-        "standard"
+        "nowbanking"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -9397,7 +10921,17 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "agricole",
+          "credit",
+          "crédit",
+          "homebanking",
+          "https",
+          "livello3",
+          "nowbanking",
+          "standard"
+        ]
       },
       "evidence": [
         {
@@ -9421,11 +10955,7 @@
       "description": "",
       "tags": [
         "homebanking",
-        "https",
-        "livello3",
-        "nexi",
-        "standard",
-        "www"
+        "nexi"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -9441,7 +10971,15 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "homebanking",
+          "https",
+          "livello3",
+          "nexi",
+          "standard",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -9465,12 +11003,8 @@
       "description": "",
       "tags": [
         "homebanking",
-        "https",
         "italiane",
-        "livello3",
-        "poste",
-        "standard",
-        "www"
+        "poste"
       ],
       "weight": "standard",
       "javascript": "required",
@@ -9486,7 +11020,16 @@
         "level": "3",
         "status": "standard",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "homebanking",
+          "https",
+          "italiane",
+          "livello3",
+          "poste",
+          "standard",
+          "www"
+        ]
       },
       "evidence": [
         {
@@ -9541,13 +11084,13 @@
       "name": "OpenWeatherMap",
       "url": "https://openweathermap.org/",
       "category": "Meteo",
-      "description": "Portale API meteo con sezione previsioni e campo ricerca città; risultati non collaudati. Per previsioni immediate preferire wttr o un sito meteo.",
+      "description": "Portale orientato alle API; la mappa esaminata mostra ancora contenuti commerciali. Nessun endpoint previsioni diretto verificato; preferire gli altri siti meteo.",
       "tags": [],
       "weight": "standard",
       "javascript": "unknown",
       "type": "official",
       "status": "unchecked",
-      "risk": false,
+      "risk": true,
       "role": "primary",
       "essential": false,
       "emergency": false,
@@ -9574,6 +11117,12 @@
           "method": "riesame r7: consultazione web documentale (non test funzionale)",
           "source": "https://openweathermap.org/",
           "result": "Home orientata alle API ma contiene sezione Weather forecast e campo Search City; conservare con nota, query non provata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://openweathermap.org/weathermap",
+          "result": "Portale orientato alle API; la mappa esaminata mostra ancora contenuti commerciali. Nessun endpoint previsioni diretto verificato; preferire gli altri siti meteo."
         }
       ],
       "admission": {
@@ -9685,40 +11234,6 @@
       }
     },
     {
-      "id": "b197",
-      "name": "MSN Meteo",
-      "url": "https://www.msn.com/it-it/meteo",
-      "category": "Meteo",
-      "description": "Recuperato dalla raccolta originale; funzionalità da verificare.",
-      "tags": [],
-      "weight": "standard",
-      "javascript": "unknown",
-      "type": "unknown",
-      "status": "unchecked",
-      "risk": false,
-      "role": "primary",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "source": "1.0 recuperato"
-      },
-      "evidence": [
-        {
-          "date": "2026-12-13",
-          "method": "consultazione web documentale, snapshot (non test funzionale)",
-          "source": "https://www.msn.com/it-it/meteo",
-          "result": "Pagina non accessibile allo strumento; nessuna prova di guasto."
-        }
-      ],
-      "admission": {
-        "mode": "direct",
-        "date": "2026-12-13",
-        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
-      }
-    },
-    {
       "id": "b198",
       "name": "Wunderground",
       "url": "https://www.wunderground.com/",
@@ -9744,40 +11259,6 @@
           "method": "consultazione web documentale, snapshot (non test funzionale)",
           "source": "https://www.wunderground.com/",
           "result": "Home estratta con rete stazioni, radar e dati storici."
-        }
-      ],
-      "admission": {
-        "mode": "direct",
-        "date": "2026-12-13",
-        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
-      }
-    },
-    {
-      "id": "b199",
-      "name": "Yahoo Search",
-      "url": "https://it.search.yahoo.com/",
-      "category": "Ricerca – motori e privacy",
-      "description": "Motore standard; nella consultazione web compare prima una schermata di consenso cookie.",
-      "tags": [],
-      "weight": "standard",
-      "javascript": "unknown",
-      "type": "official",
-      "status": "unchecked",
-      "risk": false,
-      "role": "primary",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "source": "1.0 recuperato"
-      },
-      "evidence": [
-        {
-          "date": "2026-12-13",
-          "method": "consultazione web documentale, snapshot (non test funzionale)",
-          "source": "https://it.search.yahoo.com/",
-          "result": "Snapshot di redirect verso consenso Yahoo; ricerca non provata, frizione per rete debole."
         }
       ],
       "admission": {
@@ -9846,74 +11327,6 @@
           "method": "consultazione web documentale, snapshot (non test funzionale)",
           "source": "https://www.europcar.com/",
           "result": "Redirect dello strumento alla localizzazione en-us; offerte noleggio estratte, non testata geolocalizzazione italiana."
-        }
-      ],
-      "admission": {
-        "mode": "direct",
-        "date": "2026-12-13",
-        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
-      }
-    },
-    {
-      "id": "b203",
-      "name": "FlightStats",
-      "url": "https://www.flightstats.com/",
-      "category": "Viaggi, turismo e trasporti",
-      "description": "Stato voli e condizioni aeroportuali; alcuni strumenti sono a pagamento. Ricerca non provata.",
-      "tags": [],
-      "weight": "standard",
-      "javascript": "unknown",
-      "type": "official",
-      "status": "unchecked",
-      "risk": false,
-      "role": "primary",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "source": "1.0 recuperato"
-      },
-      "evidence": [
-        {
-          "date": "2026-12-13",
-          "method": "consultazione web documentale",
-          "source": "https://www.flightstats.com/",
-          "result": "Redirect /v2; modulo ricerca volo e distinzione funzioni gratuite/premium recuperati."
-        }
-      ],
-      "admission": {
-        "mode": "direct",
-        "date": "2026-12-13",
-        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
-      }
-    },
-    {
-      "id": "b204",
-      "name": "HotelAlerts",
-      "url": "https://www.hotelalerts.app/",
-      "category": "Viaggi, turismo e trasporti",
-      "description": "Avvisi disponibilità alberghi esauriti, anche con piani a pagamento. Non è un sito di prenotazione.",
-      "tags": [],
-      "weight": "standard",
-      "javascript": "unknown",
-      "type": "official",
-      "status": "unchecked",
-      "risk": false,
-      "role": "primary",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "source": "1.0 recuperato"
-      },
-      "evidence": [
-        {
-          "date": "2026-12-13",
-          "method": "consultazione web documentale",
-          "source": "https://www.hotelalerts.app/",
-          "result": "Pagina servizio recuperata, avvisi email/SMS e piano gratuito con upgrade dichiarati; nessun ordine o registrazione."
         }
       ],
       "admission": {
@@ -10050,40 +11463,6 @@
           "method": "consultazione web documentale, snapshot (non test funzionale)",
           "source": "https://www.tripit.com/",
           "result": "Snapshot limitato da schermata di consenso cookie; itinerari non provati."
-        }
-      ],
-      "admission": {
-        "mode": "direct",
-        "date": "2026-12-13",
-        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
-      }
-    },
-    {
-      "id": "b211",
-      "name": "Postal Ninja",
-      "url": "https://postal.ninja/",
-      "category": "Acquisti, tracking e pagamenti",
-      "description": "Aggregatore terzo per tracking spedizioni; molte funzioni richiedono JS. Preferire il sito del corriere per dati privati.",
-      "tags": [],
-      "weight": "standard",
-      "javascript": "required",
-      "type": "proxy",
-      "status": "unchecked",
-      "risk": true,
-      "role": "fallback",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "source": "1.0 recuperato"
-      },
-      "evidence": [
-        {
-          "date": "2026-12-13",
-          "method": "consultazione web documentale",
-          "source": "https://postal.ninja/",
-          "result": "Home dichiara che molte funzioni non vanno senza JS; tracking non provato."
         }
       ],
       "admission": {
@@ -10775,7 +12154,6 @@
       "category": "Indici, redirector e progetti",
       "description": "Raccolta di servizi e frontend orientati al web senza JavaScript. Include riferimenti obsoleti: verificare le destinazioni.",
       "tags": [
-        "no-js",
         "directory",
         "frontend",
         "small web"
@@ -10791,7 +12169,13 @@
       "last_checked": null,
       "legacy_urls": [],
       "legacy": {
-        "source": "r5"
+        "source": "r5",
+        "tags_before_r11": [
+          "no-js",
+          "directory",
+          "frontend",
+          "small web"
+        ]
       },
       "evidence": [
         {
@@ -10929,24 +12313,15 @@
       "category": "Reader, wiki e archivi",
       "description": "Frontend alternativo per consultare i progetti Wikimedia. Istanza segnalata funzionante dall’autore; gestore terzo.",
       "tags": [
-        "e",
-        "fallback",
         "frontend",
-        "https",
-        "lite",
-        "livello4",
         "privacy",
         "reader",
         "strumenti",
-        "ultra-leggeri",
-        "unknown",
         "wiki",
         "wikimedia",
         "wikimore",
         "wikipedia",
-        "archivi",
-        "ultra",
-        "leggeri"
+        "archivi"
       ],
       "weight": "unknown",
       "javascript": "unknown",
@@ -10964,7 +12339,27 @@
         "level": "4",
         "status": "fallback",
         "risk": "",
-        "source": "2.0"
+        "source": "2.0",
+        "tags_before_r11": [
+          "e",
+          "fallback",
+          "frontend",
+          "https",
+          "lite",
+          "livello4",
+          "privacy",
+          "reader",
+          "strumenti",
+          "ultra-leggeri",
+          "unknown",
+          "wiki",
+          "wikimedia",
+          "wikimore",
+          "wikipedia",
+          "archivi",
+          "ultra",
+          "leggeri"
+        ]
       },
       "evidence": [
         {
@@ -11270,7 +12665,6 @@
       "description": "Raccolta comunitaria di servizi web orientati all’uso senza JavaScript; verificare separatamente i siti elencati.",
       "tags": [
         "directory",
-        "no-js",
         "accessibilità"
       ],
       "weight": "unknown",
@@ -11284,7 +12678,12 @@
       "last_checked": null,
       "legacy_urls": [],
       "legacy": {
-        "source": "r6"
+        "source": "r6",
+        "tags_before_r11": [
+          "directory",
+          "no-js",
+          "accessibilità"
+        ]
       },
       "evidence": [
         {
@@ -11346,10 +12745,10 @@
     },
     {
       "id": "b249",
-      "name": "Normattiva – Costituzione e Codici",
-      "url": "https://www.normattiva.it/staticPage/codici",
+      "name": "Normattiva – legislazione italiana",
+      "url": "https://www.normattiva.it/",
       "category": "Reader, wiki e archivi",
-      "description": "Indice istituzionale di Costituzione e codici italiani in versione multivigente; consultazione dei singoli atti da collaudare.",
+      "description": "Ricerca generale degli atti statali in multivigenza; indice Costituzione e Codici raggiungibile dal menu.",
       "tags": [
         "leggi",
         "codici",
@@ -11358,14 +12757,16 @@
       ],
       "weight": "unknown",
       "javascript": "unknown",
-      "type": "index",
+      "type": "official",
       "status": "unchecked",
       "risk": false,
       "role": "primary",
       "essential": false,
       "emergency": false,
       "last_checked": null,
-      "legacy_urls": [],
+      "legacy_urls": [
+        "https://www.normattiva.it/staticPage/codici"
+      ],
       "legacy": {
         "source": "r8"
       },
@@ -11375,12 +12776,18 @@
           "method": "r8: snapshot web documentale, non test funzionale",
           "source": "https://www.normattiva.it/staticPage/codici",
           "result": "Indice ufficiale con link ai codici recuperato; apertura Costituzione inconcludente."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://www.normattiva.it/",
+          "result": "Ricerca generale degli atti statali in multivigenza; indice Costituzione e Codici raggiungibile dal menu."
         }
       ],
       "admission": {
-        "mode": "index",
+        "mode": "direct",
         "date": "2026-12-13",
-        "basis": "Contenuti consultabili nello snapshot; utilità complementare e nessun setup richiesto; verifica funzionale aperta."
+        "basis": "Homepage con ricerca generale degli atti, recuperata documentalmente."
       }
     },
     {
@@ -11463,7 +12870,7 @@
       "name": "Plaintext Today",
       "url": "https://plaintext.today/",
       "category": "Notizie e RSS – Lite",
-      "description": "Rassegna testuale di notizie con fonti; ultimo snapshot recuperato del 5 aprile 2026, aggiornamento da verificare.",
+      "description": "Rassegna testuale con fonti; indicizzata edizione del 7 dicembre 2026. Aggiornamento quotidiano non collaudato.",
       "tags": [
         "notizie",
         "rassegna",
@@ -11488,6 +12895,12 @@
           "method": "r9: richiesta esplicita autore e consultazione web documentale (non test funzionale)",
           "source": "https://plaintext.today/",
           "result": "Edizione del 5 aprile 2026 con riferimenti alle fonti recuperata; nessuna prova di aggiornamento attuale."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://plaintext.today/",
+          "result": "Rassegna testuale con fonti; indicizzata edizione del 7 dicembre 2026. Aggiornamento quotidiano non collaudato."
         }
       ],
       "admission": {
@@ -11844,9 +13257,9 @@
     {
       "id": "b262",
       "name": "FamilySearch",
-      "url": "https://www.familysearch.org/en/search/",
+      "url": "https://www.familysearch.org/it/search/",
       "category": "Reader, wiki e archivi",
-      "description": "Ricerca di registri genealogici; account gratuito, alcuni documenti con restrizioni.",
+      "description": "Ricerca genealogica in italiano; account gratuito, alcuni documenti con restrizioni.",
       "tags": [
         "genealogia",
         "archivi",
@@ -11862,7 +13275,8 @@
       "emergency": false,
       "last_checked": null,
       "legacy_urls": [
-        "https://www.familysearch.org/"
+        "https://www.familysearch.org/",
+        "https://www.familysearch.org/en/search/"
       ],
       "legacy": {
         "source": "r10 – selezione esplicita da archivio autore"
@@ -11873,6 +13287,12 @@
           "method": "r10: selezione autore e consultazione documentale pubblica (non test funzionale)",
           "source": "https://www.familysearch.org/en/search/",
           "result": "Pagina di ricerca indicizzata e account gratuito documentato (https://articles.familysearch.org/hc/en-us/articles/41173396377115-Is-FamilySearch-free-to-use); nessuna ricerca personale o login."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://www.familysearch.org/it/search/",
+          "result": "Ricerca genealogica in italiano; account gratuito, alcuni documenti con restrizioni."
         }
       ],
       "admission": {
@@ -12345,7 +13765,7 @@
       "name": "Feedly",
       "url": "https://feedly.com/i/",
       "category": "Notizie e RSS – standard",
-      "description": "Reader RSS commerciale con account; accesso al client web da verificare.",
+      "description": "Reader RSS con account; snapshot restituisce errore di caricamento. Accesso diretto conservato su richiesta autore.",
       "tags": [
         "rss",
         "feed",
@@ -12372,12 +13792,404 @@
           "method": "r10: selezione autore e consultazione documentale pubblica (non test funzionale)",
           "source": "https://feedly.com/i/",
           "result": "Client ha restituito messaggio failed to load; documentazione RSS https://help.feedly.com/article/288-how-to-follow-a-feed-in-your-feedly-account. Non implica cessazione."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://feedly.com/i/",
+          "result": "Reader RSS con account; snapshot restituisce errore di caricamento. Accesso diretto conservato su richiesta autore."
         }
       ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
         "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b276",
+      "name": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Pagina_principale",
+      "category": "Reader, wiki e archivi",
+      "description": "Archivio multimediale libero; verificare licenza e attribuzione di ogni file.",
+      "tags": [
+        "immagini",
+        "audio",
+        "video",
+        "licenze"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r11 – proposta approvata autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://commons.wikimedia.org/wiki/Pagina_principale",
+          "result": "Pagina italiana e ricerca recuperate."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Proposta approvata; interfaccia o documentazione pubblica recuperata, funzionalità non collaudata."
+      }
+    },
+    {
+      "id": "b277",
+      "name": "Internet Archive",
+      "url": "https://archive.org/",
+      "category": "Reader, wiki e archivi",
+      "description": "Biblioteca digitale di testi, audio, video e software; alcune opere soggette a restrizioni.",
+      "tags": [
+        "archivio",
+        "retrocomputing",
+        "biblioteca"
+      ],
+      "weight": "unknown",
+      "javascript": "required",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r11 – proposta approvata autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://archive.org/",
+          "result": "Homepage richiede esplicitamente JavaScript."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Proposta approvata; interfaccia o documentazione pubblica recuperata, funzionalità non collaudata."
+      }
+    },
+    {
+      "id": "b278",
+      "name": "Time.is",
+      "url": "https://time.is/",
+      "category": "Cloud e produttività",
+      "description": "Ora e fusi orari; precisione dinamica da verificare.",
+      "tags": [
+        "orologio",
+        "utc",
+        "fusi"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r11 – proposta approvata autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://time.is/",
+          "result": "Pagina ora e città recuperata; orologio non misurato."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Proposta approvata; interfaccia o documentazione pubblica recuperata, funzionalità non collaudata."
+      }
+    },
+    {
+      "id": "b279",
+      "name": "Time and Date",
+      "url": "https://www.timeanddate.com/",
+      "category": "Cloud e produttività",
+      "description": "Calendari, festività, fusi orari e astronomia.",
+      "tags": [
+        "calendario",
+        "orologio",
+        "astronomia"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r11 – proposta approvata autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://www.timeanddate.com/",
+          "result": "Menu degli strumenti recuperato."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Proposta approvata; interfaccia o documentazione pubblica recuperata, funzionalità non collaudata."
+      }
+    },
+    {
+      "id": "b280",
+      "name": "Gazzetta Ufficiale",
+      "url": "https://www.gazzettaufficiale.it/",
+      "category": "Reader, wiki e archivi",
+      "description": "Fonte ufficiale degli atti pubblicati; ricerca e consultazione testuale o PDF.",
+      "tags": [
+        "leggi",
+        "norme",
+        "italia"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r11 – proposta approvata autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://www.gazzettaufficiale.it/",
+          "result": "Indice con pubblicazione del 12 dicembre 2026 recuperato."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Proposta approvata; interfaccia o documentazione pubblica recuperata, funzionalità non collaudata."
+      }
+    },
+    {
+      "id": "b281",
+      "name": "Portale Offerte",
+      "url": "https://www.ilportaleofferte.it/portaleOfferte/",
+      "category": "Portali e operatori",
+      "description": "Comparatore istituzionale luce e gas; confronto non collaudato.",
+      "tags": [
+        "energia",
+        "gas",
+        "luce",
+        "arera"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r11 – proposta approvata autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://www.ilportaleofferte.it/portaleOfferte/",
+          "result": "Redirect ufficiale e interfaccia di confronto recuperati."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Proposta approvata; interfaccia o documentazione pubblica recuperata, funzionalità non collaudata."
+      }
+    },
+    {
+      "id": "b282",
+      "name": "Portale Consumi",
+      "url": "https://www.consumienergia.it/portaleConsumi/",
+      "category": "Portali e operatori",
+      "description": "Consultazione istituzionale dei propri consumi energetici con autenticazione.",
+      "tags": [
+        "energia",
+        "gas",
+        "luce",
+        "arera"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r11 – proposta approvata autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://www.consumienergia.it/portaleConsumi/",
+          "result": "Redirect ufficiale e menu consumi recuperati, nessun accesso."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Proposta approvata; interfaccia o documentazione pubblica recuperata, funzionalità non collaudata."
+      }
+    },
+    {
+      "id": "b283",
+      "name": "RaiPlay Sound",
+      "url": "https://www.raiplaysound.it/",
+      "category": "Intrattenimento",
+      "description": "Radio, podcast e audiolibri Rai; riproduzione non collaudata.",
+      "tags": [
+        "radio",
+        "podcast",
+        "audio"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r11 – proposta approvata autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://www.raiplaysound.it/",
+          "result": "Catalogo e dirette elencati nello snapshot."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Proposta approvata; interfaccia o documentazione pubblica recuperata, funzionalità non collaudata."
+      }
+    },
+    {
+      "id": "b284",
+      "name": "Radio Garden",
+      "url": "https://radio.garden/",
+      "category": "Intrattenimento",
+      "description": "Radio internazionali su mappa interattiva; richiede JavaScript.",
+      "tags": [
+        "radio",
+        "audio"
+      ],
+      "weight": "unknown",
+      "javascript": "required",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r11 – proposta approvata autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://radio.garden/",
+          "result": "Avviso esplicito JS; audio non collaudato."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Proposta approvata; interfaccia o documentazione pubblica recuperata, funzionalità non collaudata."
+      }
+    },
+    {
+      "id": "b285",
+      "name": "RFC Editor",
+      "url": "https://www.rfc-editor.org/search/",
+      "category": "Tecnologia",
+      "description": "Ricerca e consultazione di RFC; parte delle funzioni richiede JavaScript.",
+      "tags": [
+        "protocolli",
+        "internet"
+      ],
+      "weight": "unknown",
+      "javascript": "optional",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r11 – proposta approvata autore",
+        "tags_before_r11": [
+          "standard",
+          "protocolli",
+          "internet"
+        ]
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://www.rfc-editor.org/search/",
+          "result": "Il sito dichiara che gran parte funziona senza JS; ricerca non collaudata."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Proposta approvata; interfaccia o documentazione pubblica recuperata, funzionalità non collaudata."
       }
     }
   ]

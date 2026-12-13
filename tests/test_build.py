@@ -102,7 +102,7 @@ class BuildTest(unittest.TestCase):
   for i,url,old in [('b034','https://www.deepl.com/it/translator','https://www.deepl.com/'),('b083','https://app.tuta.com/','https://tuta.com/'),('b166','https://www.justwatch.com/it','https://www.justwatch.com/'),('b182','https://www.eurospin.com/it-it/','https://www.eurospin.it/'),('b032','https://it.wikisource.org/wiki/Pagina_principale','https://wikisource.org/wiki/Main_Page')]:
    self.assertEqual(active[i]['url'],url);self.assertIn(old,active[i]['legacy_urls'])
   self.assertEqual(active['b248']['url'],'https://www.tvmaze.com/')
-  self.assertEqual(active['b249']['admission']['mode'],'index')
+  self.assertEqual(active['b249']['admission']['mode'],'direct');self.assertIn('https://www.normattiva.it/staticPage/codici',active['b249']['legacy_urls'])
   self.assertEqual(active['b044']['javascript'],'required')
  def test_r9_requested_and_excluded_services(self):
   from urllib.parse import urlsplit
@@ -115,11 +115,28 @@ class BuildTest(unittest.TestCase):
    for url in expected.values():self.assertEqual(urls.count(url),1)
    self.assertFalse(any((urlsplit(u).hostname or '').removeprefix('www.') in {'rssrdr.com','lite.poandpo.com'} for u in urls))
  def test_r10_author_selected(self):
-  expected={'b256': 'https://webdave.app/', 'b257': 'https://lumo.proton.me/', 'b258': 'https://www.eurotopics.net/en/', 'b259': 'https://bibliotecheromagna.medialibrary.it/', 'b260': 'https://antenati.cultura.gov.it/', 'b261': 'https://www.virustotal.com/gui/', 'b262': 'https://www.familysearch.org/en/search/', 'b263': 'https://www.pressreader.com/', 'b264': 'https://scoprirete.bibliotecheromagna.it/opac/.do', 'b265': 'https://www.checkmybus.it/', 'b266': 'https://www.flixbus.it/', 'b267': 'https://www.itabus.it/', 'b268': 'https://www.dovesiamonelmondo.it/', 'b269': 'https://emiliaromagnaturismo.it/it', 'b270': 'https://www.visitromagna.it/', 'b271': 'https://www.adriabus.eu/', 'b272': 'https://www.emiliaromagnacultura.it/', 'b273': 'https://www.google.com/alerts', 'b274': 'https://www.sanmarinortv.sm/', 'b275': 'https://feedly.com/i/'}
+  expected={'b256': 'https://webdave.app/', 'b257': 'https://lumo.proton.me/', 'b258': 'https://www.eurotopics.net/en/', 'b259': 'https://bibliotecheromagna.medialibrary.it/', 'b260': 'https://antenati.cultura.gov.it/', 'b261': 'https://www.virustotal.com/gui/', 'b262': 'https://www.familysearch.org/it/search/', 'b263': 'https://www.pressreader.com/', 'b264': 'https://scoprirete.bibliotecheromagna.it/opac/.do', 'b265': 'https://www.checkmybus.it/', 'b266': 'https://www.flixbus.it/', 'b267': 'https://www.itabus.it/', 'b268': 'https://www.dovesiamonelmondo.it/', 'b269': 'https://emiliaromagnaturismo.it/it', 'b270': 'https://www.visitromagna.it/', 'b271': 'https://www.adriabus.eu/', 'b272': 'https://www.emiliaromagnacultura.it/', 'b273': 'https://www.google.com/alerts', 'b274': 'https://www.sanmarinortv.sm/', 'b275': 'https://feedly.com/i/'}
   active={r['id']:r for r in self.data['items']}
   for i,url in expected.items():
    r=active[i];self.assertEqual(r['url'],url);self.assertEqual(r['status'],'unchecked');self.assertIsNone(r['last_checked']);self.assertTrue(r['evidence']);self.assertEqual(r['weight'],'unknown')
   for text in (build.render(self.data),build.render(self.data,True),build.browser_bookmarks(self.data)):
    urls=Parser(text).urls
    for url in expected.values():self.assertEqual(urls.count(url),1)
+ def test_r11_core(self):
+  expected=[r['url'] for c in self.data['categories'] for r in build.category_items(self.data,c) if build.core_candidate(r)]
+  p=Parser(build.render(self.data,core=True));self.assertEqual(p.urls,expected);self.assertGreater(len(expected),0);self.assertLess(len(expected),len(self.data['items']));self.assertFalse(p.remote);self.assertNotIn('script',p.tags);self.assertNotIn('style',p.tags)
+  for r in self.data['items']:
+   if build.core_candidate(r):self.assertFalse(r['risk']);self.assertNotEqual(r['javascript'],'required')
+ def test_r11_groups(self):
+  self.assertEqual(sorted(i for _,idx in build.GROUPS for i in idx),list(range(len(self.data['categories']))))
+  self.assertTrue(all(build.render(self.data).count('<h3>'+build.E(title)+'</h3>')==1 for title,_ in build.GROUPS))
+ def test_r11_decisions(self):
+  from urllib.parse import urlsplit
+  active={r['id']:r for r in self.data['items']};self.assertTrue({'b018','b252',*('b'+str(i) for i in range(276,286))}<=set(active));self.assertFalse(set(active)&{'b199','b197','b203','b204','b144','b016','b075','b022','b211'})
+  self.assertFalse(any(urlsplit(r['url']).hostname in ('ocwtogo.mit.edu','www.inaturalist.org','inaturalist.org') for r in active.values()))
+  self.assertEqual(active['b249']['url'],'https://www.normattiva.it/');self.assertEqual(active['b262']['url'],'https://www.familysearch.org/it/search/');self.assertIn('https://www.familysearch.org/en/search/',active['b262']['legacy_urls'])
+ def test_r11_archived_aliases(self):
+  a=build.archived_aliases(self.data);self.assertEqual(a['https://farside.link/'],'b064');self.assertNotIn('https://farside.link/redlib/',a);self.assertEqual(a['https://it.search.yahoo.com/'],'b199');self.assertNotIn('https://www.wired.it/',Parser(build.render(self.data)).urls)
+ def test_r11_evidence_state(self):
+  r=copy.deepcopy(self.data['items'][0]);self.assertEqual(build.evidence_state(r),'doc');r['evidence']=[];self.assertEqual(build.evidence_state(r),'untested');r['status']='ok';self.assertEqual(build.evidence_state(r),'ok')
 if __name__=='__main__':unittest.main()

@@ -163,7 +163,7 @@
     "name": "CloudTube (senza JS)",
     "url": "https://tube.cadence.moe/",
     "category": "YouTube – Frontend ultra-light",
-    "decision": "maintained",
+    "decision": "archived",
     "target_id": "b075",
     "reason": "URL mantenuto"
   },
@@ -259,7 +259,7 @@
     "name": "Google News – 68k",
     "url": "https://68k.news/",
     "category": "Notizie – Text-only / Lite",
-    "decision": "maintained",
+    "decision": "archived",
     "target_id": "b022",
     "reason": "URL mantenuto"
   },
@@ -715,7 +715,7 @@
     "name": "MSN Meteo",
     "url": "https://www.msn.com/it-it/meteo",
     "category": "Meteo",
-    "decision": "restored",
+    "decision": "archived",
     "target_id": "b197",
     "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
   },
@@ -779,7 +779,7 @@
     "name": "Yahoo Search",
     "url": "https://it.search.yahoo.com/",
     "category": "Portali / Motori",
-    "decision": "restored",
+    "decision": "archived",
     "target_id": "b199",
     "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
   },
@@ -875,7 +875,7 @@
     "name": "FlightStats",
     "url": "https://www.flightstats.com/",
     "category": "Viaggi / Turismo",
-    "decision": "restored",
+    "decision": "archived",
     "target_id": "b203",
     "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
   },
@@ -891,7 +891,7 @@
     "name": "Google Travel",
     "url": "https://www.google.com/travel/",
     "category": "Viaggi / Turismo",
-    "decision": "maintained",
+    "decision": "archived",
     "target_id": "b144",
     "reason": "URL mantenuto"
   },
@@ -899,7 +899,7 @@
     "name": "HotelAlerts",
     "url": "https://www.hotelalerts.app/",
     "category": "Viaggi / Turismo",
-    "decision": "restored",
+    "decision": "archived",
     "target_id": "b204",
     "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
   },
@@ -1259,7 +1259,7 @@
     "name": "Postal Ninja",
     "url": "https://postal.ninja/",
     "category": "Acquisti",
-    "decision": "restored",
+    "decision": "archived",
     "target_id": "b211",
     "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
   },

@@ -9,7 +9,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
@@ -32,13 +32,15 @@ jobs:
         run: |
           set -o pipefail
           python -m pip install playwright==1.57.0
-          python -m playwright install --with-deps chromium
+          python -m playwright install --with-deps chromium firefox webkit
           python tests/browser_check.py dist | tee reports/browser-file.txt
           python -m http.server 8765 --bind 127.0.0.1 --directory dist > reports/http-server.txt 2>&1 &
           server=$!
           trap 'kill "$server" || true' EXIT
           for i in {1..20}; do curl -fsS http://127.0.0.1:8765/preferiti.html >/dev/null && break; sleep 1; done
-          python tests/browser_check.py dist --base-url http://127.0.0.1:8765 | tee reports/browser-http.txt
+          for engine in chromium firefox webkit; do
+            python tests/browser_check.py dist --engine "$engine" --base-url http://127.0.0.1:8765 | tee "reports/browser-http-$engine.txt"
+          done
       - name: Package exact source and checksums
         shell: bash
         run: |

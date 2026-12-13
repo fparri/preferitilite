@@ -58,15 +58,39 @@ def row(r,lite):
     # Tags and historical classification remain in source; only unique supplementary tokens in output.
     tags=' '.join(t for t in dict.fromkeys(r['tags']) if len(t)>2 and t.lower() not in (r['name']+' '+r['url']+' '+r['category']+' '+r['description']).lower() and t not in ('standard','lite','https','livello1','livello2','livello3','livello4','lowband','fallback','fragile','unknown','nojs','affidabile','emergenza','essenziale','javascript'))
     labels=[WEIGHT[r['weight']],JS[r['javascript']]]
+    state=evidence_state(r)
+    if state!='doc': labels.append({'untested':'Senza evidenze','ok':'Collaudato','degraded':'Degradato','unreachable':'Non raggiungibile'}[state])
     if r['essential']: labels.append('Essenziale')
     if r['emergency']: labels.append('Rete debole')
     if r['role']=='fallback': labels.append('Fallback')
     if r['risk']: labels.append('Fragile')
     if TYPE[r['type']]: labels.append(TYPE[r['type']])
-    flags=' '.join([r['weight'],r['javascript'],r['role']]+[k for k in ('essential','emergency','risk') if r[k]])
+    flags=' '.join([r['weight'],r['javascript']]+([state] if state!='doc' else [])+(['fallback'] if r['role']=='fallback' else [])+(['core'] if core_candidate(r) else [])+[k for k in ('essential','emergency','risk') if r[k]])
     attrs='' if lite else f' id="{E(r["id"])}" data-f="{E(flags)}"'+(f' data-t="{E(tags)}"' if tags else '')+(f' data-old="{E(" ".join(r["legacy_urls"]))}"' if r['legacy_urls'] else '')
-    note=f'<br><small class="note">{E(r["description"])}</small>' if r['description'] else ''
-    return f'<li{attrs}><a href="{E(r["url"])}">{E(r["name"])}</a> <small class="meta">{E(" · ".join(labels))}</small>{note}</li>'
+    note=(f'<br><small>{E(r["description"])}</small>' if lite else f'<p class="n">{E(r["description"])}</p>') if r['description'] else ''
+    return f'<li{attrs}><a href="{E(r["url"])}">{E(r["name"])}</a> <small>{E(" · ".join(labels))}</small>{note}</li>'
+
+def evidence_state(r):
+    # Operational status must be set by an editor on the basis of an actual test.
+    return r['status'] if r['status']!='unchecked' else 'doc' if r.get('evidence') else 'untested'
+
+# Core is deliberately provisional: historic/editorial classification, not a measured guarantee.
+def core_candidate(r):
+    return (r['weight'] in ('lite','ultralite') or r['javascript']=='none') and r['javascript']!='required' and not r['risk'] and r['status'] not in ('degraded','unreachable','retired') and r['category'] not in ('Email','HomeBanking','AI','Cloud e produttività','Acquisti, tracking e pagamenti')
+
+# Index grouping only: category IDs, section sequence and export ordering stay stable.
+GROUPS=[('Ricerca, lettura e conoscenza',(0,1,3,4,7)),('Informazione',(2,14,17)),('Mobilità e territorio',(5,6,16)),('Comunicazione',(8,10,11)),('Strumenti e servizi personali',(12,13,15,19,20)),('Media e intrattenimento',(9,18))]
+
+def archived_aliases(data):
+    active={u for r in data['items'] for u in [r['url'],*r['legacy_urls']]}
+    result={}
+    for entry in json.loads((ROOT/'baseline/retired-v2.json').read_text(encoding='utf-8')):
+        r=entry['record']
+        for u in [r['url'],*r['legacy_urls']]:
+            if u not in active:
+                if u in result and result[u]!=r['id']: raise ValueError('Alias archiviato ambiguo')
+                result[u]=r['id']
+    return result
 
 def alphabetical_key(r):
     # Locale-independent ordering: casefold, decompose, strip combining marks.
@@ -76,12 +100,20 @@ def alphabetical_key(r):
 def category_items(data,category):
     return sorted((r for r in data['items'] if r['category']==category),key=alphabetical_key)
 
-def render(data,lite=False):
-    cats=data['categories']; items=data['items']; nav=[]; sections=[]; options=[]
+def render(data,lite=False,core=False):
+    cats=data['categories']; items=[r for r in data['items'] if not core or core_candidate(r)]; view=dict(data,items=items); nav={}; sections=[]; options=[]
     for i,cat in enumerate(cats):
-        key=f'c{i+1}'; entries=category_items(data,cat);nav.append(f'<a href="#{key}">{E(cat)}</a>'); options.append(f'<option value="{key}">{E(cat)}</option>'); sections.append(f'<section id="{key}"><h2>{E(cat)} <small class="count">({len(entries)})</small></h2><ul>\n'+ '\n'.join(row(r,lite) for r in entries) +'\n</ul><p class="back"><a href="#top">Torna all’indice</a></p></section>')
-    name='lite' if lite else 'full'; template=(ROOT/f'templates/{name}.html').read_text(encoding='utf-8')
-    values={'NAV':' · '.join(nav),'SECTIONS':'\n'.join(sections),'COUNT':str(len(items)),'OPTIONS':''.join(options),'CSS':(ROOT/'assets/style.css').read_text(encoding='utf-8'),'JS':(ROOT/'assets/app.js').read_text(encoding='utf-8')}
+        key=f'c{i+1}'; entries=category_items(view,cat)
+        if core and not entries: continue
+        nav[i]=f'<a href="#{key}">{E(cat)}</a>'; options.append(f'<option value="{key}">{E(cat)}</option>'); sections.append(f'<section id="{key}"><h2>{E(cat)} <small class="count">({len(entries)})</small></h2><ul>\n'+ '\n'.join(row(r,lite or core) for r in entries) +'\n</ul><p class="back"><a href="#top">Torna all’indice</a></p></section>')
+    groups=[]
+    for title,indices in GROUPS:
+        links=[nav[i] for i in indices if i in nav]
+        if links:groups.append('<h3>'+E(title)+'</h3><p>'+' · '.join(links)+'</p>')
+    name='lite' if lite or core else 'full'; template=(ROOT/f'templates/{name}.html').read_text(encoding='utf-8')
+    notice=('Selezione prudenziale: Lite o No-JS secondo classificazioni storiche/editoriali, esclusi fragili, JS obbligatorio e categorie sensibili. Nessuna garanzia di peso o compatibilità vintage.' if core else 'Le etichette Lite e No-JS sono stime storiche o editoriali, non verifiche attuali.')
+    archive=json.dumps(archived_aliases(data),ensure_ascii=True,separators=(',',':'),sort_keys=True).replace('<','\\u003c') if name=='full' else ''
+    values={'NAV':''.join(groups),'SECTIONS':'\n'.join(sections),'COUNT':str(len(items)),'OPTIONS':''.join(options),'CSS':(ROOT/'assets/style.css').read_text(encoding='utf-8'),'JS':(ROOT/'assets/app.js').read_text(encoding='utf-8'),'ARCH':archive,'EDITION':'Core' if core else 'Lite','NOTICE':notice}
     return re.sub(r'@@([A-Z]+)@@',lambda m:values[m[1]],template)
 
 def browser_bookmarks(data):
@@ -92,7 +124,7 @@ def browser_bookmarks(data):
 
 def build(out):
     data=load();out.mkdir(parents=True,exist_ok=True)
-    for name,text in [('preferiti.html',render(data)),('preferiti-lite.html',render(data,True)),('preferiti-browser.html',browser_bookmarks(data))]:
+    for name,text in [('preferiti.html',render(data)),('preferiti-lite.html',render(data,True)),('preferiti-core.html',render(data,core=True)),('preferiti-browser.html',browser_bookmarks(data))]:
         b=text.encode();(out/name).write_bytes(b);print(f'{name}: {len(b)} byte, gzip {len(gzip.compress(b,mtime=0))} byte, SHA256 {hashlib.sha256(b).hexdigest()}')
     return data
 if __name__=='__main__':

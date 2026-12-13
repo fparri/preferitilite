@@ -1,6 +1,82 @@
-# Audit e curatela del catalogo — candidata 3.0 r10, 13 dicembre 2026
+# Audit e curatela del catalogo — candidata 3.0 r11, 13 dicembre 2026
 
-## Esito corrente r10
+## Esito corrente r11
+
+Proposta r11 approvata dall’autore con eccezioni: **non inserire MIT OpenCourseWare To Go né iNaturalist; conservare Textise e Plaintext Today**. Da 250 a 251 attivi (+10, −9), 237 diretti e 14 indici. Nessun URL privato importato. Tutti gli attivi hanno almeno un’osservazione, anche inconcludente, e stato unchecked. Due URL aggiornati con alias e ID conservati.
+
+### Inserimenti approvati
+
+| ID | Destinazione | Evidenza documentale, non prova funzionale |
+|---|---|---|
+| b276 | https://commons.wikimedia.org/wiki/Pagina_principale | Pagina italiana e ricerca recuperate; licenze per singolo file. |
+| b277 | https://archive.org/ | Homepage dichiara JS necessario; distinto da Wayback Machine. |
+| b278 | https://time.is/ | Orologio e città recuperati, precisione non misurata. |
+| b279 | https://www.timeanddate.com/ | Menu strumenti calendario/fusi/astronomia recuperato. |
+| b280 | https://www.gazzettaufficiale.it/ | Indice con pubblicazione del 12 dicembre 2026, consultazione testo/PDF documentata. |
+| b281 | https://www.ilportaleofferte.it/portaleOfferte/ | Redirect ufficiale e funzione Confronta recuperati. |
+| b282 | https://www.consumienergia.it/portaleConsumi/ | Redirect ufficiale e menu consumi recuperati, nessun accesso. |
+| b283 | https://www.raiplaysound.it/ | Catalogo e radio elencate, nessuna riproduzione provata. |
+| b284 | https://radio.garden/ | Avviso JS obbligatorio, audio non provato. |
+| b285 | https://www.rfc-editor.org/search/ | Dichiarazione del gestore: gran parte del sito senza JS, alcune funzioni lo richiedono. Ricerca non provata. |
+
+I dieci hanno peso unknown; JS required solo b277/b284, optional b285, gli altri unknown. Gli indirizzi sono anche le fonti pubbliche del riesame. Non attribuire licenze o risultati del test del catalogo ai siti esterni. Non aggiungere ocwtogo.mit.edu e inaturalist.org senza nuova esplicita decisione.
+
+### Archiviazioni editoriali (non dichiarazioni di cessazione)
+
+| ID | Servizio | Ragione |
+|---|---|---|
+| b199 | Yahoo Search | Ridondanza, consenso cookie documentato. |
+| b197 | MSN Meteo | Ridondanza, utilità aggiuntiva non documentata. |
+| b203 | FlightStats | Sovrapposizione FlightAware, ricerca non provata. |
+| b204 | HotelAlerts | Funzione specialistica, utilità marginale per raccolta e prova mancante. |
+| b144 | Google Travel | Sovrapposizione, avviso browser incompatibile. |
+| b016 | LibMedium | Proxy fragile non collaudato. |
+| b075 | CloudTube | Riproduzione e No-JS non confermati; classificazione archiviata JS unknown. |
+| b022 | Google News – 68k | Aggregatore storico fragile, prova mancante. |
+| b211 | Postal Ninja | Ridondanza con 17Track/ParcelsApp, tracking di terzi. |
+
+Record interi in `baseline/retired-v2.json`, ora 33; ledger v1 riconciliato. Nessun trasferimento automatico delle stelle a servizi diversi. Le nove rimozioni sono scelte editoriali attuative della proposta approvata, reversibili dietro revisione motivata, non nuove esclusioni esplicite dell'autore. Textise e Plaintext Today sono protetti da rimozioni editoriali non autorizzate.
+
+### Riesame di tutti i dieci interventi proposti sui servizi
+
+- Normattiva b249: da indice codici alla homepage con ricerca generale, https://www.normattiva.it/ (snapshot del 9 dicembre circa, menu codici ancora presente). Riclassificato direct/official, vecchio URL alias.
+- FamilySearch b262: https://www.familysearch.org/it/search/ modulo italiano recuperato; alias inglese preservato, nessuna ricerca nominativa o autenticazione.
+- Transitous b059: https://transitous.org/ e https://github.com/public-transport/transitous/wiki/Transitous-Widget documentano widget e ricerca sul sito, e Vahrplan è un client; nessun percorso collaudato. Conservato, non aggiunto duplicato. Privacy: https://transitous.org/privacy/ .
+- OpenWeatherMap b193: https://openweathermap.org/weathermap e https://m.openweathermap.org/ mostrano impostazione API/aziendale; quest'ultimo ha campo ricerca città ma dati non disponibili nello snapshot; https://openweathermap.org/city/3169361 non recuperato. Non trovato endpoint previsioni diretto verificato. Mantenuto provvisoriamente come fragile, da confermare o archiviare; alternative esistenti wttr/Foreca.
+- Piped b066: https://piped.video/ dichiara JS; nessuna riproduzione provata. Conservato indice, non aggiunto endpoint non collaudato.
+- Facebook Mobile b086: https://m.facebook.com/ avviso browser non supportato; fragile, nessun vantaggio Lite verificato. Mantenuto per controllo manuale.
+- LibreTranslate b037: https://libretranslate.com/ recupera interfaccia ma con placeholder JS; classificato required; traduzione senza API key non dimostrata. Conservato.
+- Feedly b275: https://feedly.com/i/ messaggio failed to load; mantenuto come chiesto, nessun login.
+- CloudTube b075: archiviato, No-JS non confermato (vedi sopra).
+- Plaintext Today b252: lo snapshot diretto mostra 5 aprile 2026, ma risultato indicizzato più recente della homepage datato **7 dicembre 2026**, oltre alle pagine https://plaintext.today/2026/11/19 e https://plaintext.today/2026/11/22 . Continuità giornaliera ancora non provata; mantenuto. Non interpretare snapshot vecchio come abbandono.
+- Textise b018: https://www.textise.net/ interfaccia e istruzioni recuperate, dichiarati problemi con cookie wall e anti-bot. Mantenerlo; nessuna conversione provata e non inviare URL privati.
+
+### Core e ricerca
+
+Core provvisorio: 23 voci candidate sulla base di Lite/Ultra-lite oppure No-JS storico/editoriale, esclusi fragili, JS required, stato degraded/unreachable e categorie sensibili. Non certifica prestazioni né operatività; selezione da migliorare con prove. Tutte le 251 voci restano in Full, Lite e Netscape. Rimossi 960 tag duplicati o non semantici dai record attivi conservando lista precedente in legacy.tags_before_r11, etichette funzionali generate dai campi correnti. Nessuna rimozione di note di sicurezza per risparmiare byte. Indice macroaree senza riordinare sottosezioni; archivi recuperabili da mappa URL→ID inattivo incorporata, prevalenza degli alias attivi espliciti.
+
+### Gate
+
+DNS ancora bloccato nel tentativo su DuckDuckGo Lite; file Chromium bloccato da policy. Test Firefox/WebKit predisposti in CI, eseguibili non disponibili localmente. Tutti i 47 unittest e fixture Chromium PASS. Nessuna verifica funzionale remota, nessun login, nessun trasferimento di documenti. Le nuove esclusioni per audit (MLOL, VirusTotal, FamilySearch, DoveSiamoNelMondo, Portale Consumi) sono precauzionali; non escludono uso manuale. Vedi TEST_RESULTS e SVILUPPO.
+
+## Decisioni storiche r5–r10 (estratto del master r10, superato ove modificato da r11)
+
+### 7.1 Decisioni vincolanti r5 e residui della coda autore
+
+Esclusioni esplicite permanenti salvo riapertura: Kagi Small Web b218, RSS-Bridge bridge01 b017, Televideo RSS b229 (mantenere Televideo solo testo b027), LibreTranslate mirror b036 (mantenere diretto b037), The Old Reader b134, ANSA RSS b222 (mantenere ANSA b122), Edenred4You b201 (mantenere EdenRed beneficiari b181), Forum Telefonino.net b209, Seat 61 b152, Wired b210 sostituito da SyncMedia b233. Debian Manpages b230 rimane escluso. DuckDuckGo Lite b005 unico URL Lite generico, Quora b014 archiviato perché riproducibile con `site:quora.com`; mantenere variante HTML b004 distinta. Ordinamento alfabetico permanente per nome nelle sottosezioni, casefold/NFD/rimozione segni combinanti/ID, stesso in tutti gli export e filtri, senza JS o cambio ID. Aggiornamenti URL: Cycle Travel b050 → https://cycle.travel/map ; Alternative Front-Ends b063 → https://github.com/ParniDEO/alternative-front-ends-unofficial ; Autostrade b139 → https://www.autostrade.it/ ; OpenRouteService b056 → https://routing.heigit.org/ (dismissione vecchi client 16 novembre 2026 documentata). Nuovo SyncMedia richiesto, prova diretta inconcludente. Nuove fonti permanenti di ricerca: https://eink.link/ e https://alex.envs.net/ ; mantenere selezione motivata, non copiare raccolte. Nuovi MYmovies, Plain Text Sports, eink.link, UnScripted, Curlie, e-ink CLUB, ifconfig.io e SyncMedia documentati in CATALOG_AUDIT, non dichiarare collaudati live.
+
+**Decisioni r6:** l’autore conferma https://wikimore.private.coffee/ funzionante: riattivare b020, vecchio https://wp.dc09.ru/ come alias e storico preservato; non confondere conferma dell’autore con test autonomo. Importare tutti i sette richiesti: Wayback Classic b241, eTools b242, Dotnom b243, CBC Lite b244, HackerWeb b245 (mantenere anche HN ufficiale), Skimfeed b246 e jsfree b247 (indice). Conservare queste scelte anche se parzialmente ridondanti; verifica funzionale aperta, nessuna attribuzione No-JS/peso non misurata. Non riproporli come candidati da inserire. jsfree è anche fonte di ricerca.
+
+**Residui (riesame r8):** RetroGateway ora ammesso per richiesta r9 (vedi decisioni sotto); conversione da verificare. Skyview è principalmente strumento per thread, non equivalente generale; BskyViewer documenta visualizzazione pubblica, ma privacy/risultato non provati. Due istanze LibremDB documentate nuovamente non recuperabili. FrogFind.au e Scribe esaminati: il primo solo modulo indicizzato, il secondo espone avviso offline. Nessun equivalente ammesso senza prova. FrogFind b015, Anartia b068, LibremDB b077 archiviati prudenzialmente; non cessazione dimostrata. FrogFind.de: modulo recuperato, ricerca e conversione non provate; mantenere Wiby/DDG. Anartia: nessun equivalente Bluesky No-JS verificato; mantenere ufficiale b085. LibremDB: nessun proxy equivalente verificato; IMDb e MYmovies restano. Nuovo HeiGIT Routing, SyncMedia e Cycle Travel richiedono prova funzionale. Dettagli precedenti in CATALOG_AUDIT; non ripetere compiti chiusi come da fare.
+
+**Decisioni r8:** mantenere tutte le voci r7; URL aggiornati con ID/alias: DeepL b034 traduttore italiano, Tuta b083 client browser ufficiale, JustWatch b166 Italia, Eurospin b182 redirect ufficiale, Wikisource b032 edizione italiana. Aggiunti TVmaze b248 (scheda serie recuperata) e Normattiva b249 (indice Costituzione e Codici, singolo atto inconcludente); classificazioni peso/JS unknown. Avvisi su Arena AI, ANSA, browser incompatibili e JS aggiornati. Non dichiarare i candidati r7 operativi: elenco e limiti in CATALOG_AUDIT. Le esclusioni e le autorizzazioni dell’autore restano intatte.
+
+**Decisioni r9:** inserire e conservare RetroGateway b250 (https://www.retrogateway.net/), TrexFind b251 (https://www.trexfind.com/), Plaintext Today b252 (https://plaintext.today/), Plainews b253 (https://www.plainews.com/), International Headlines b254 (https://intlheadlines.com/) e Vahrplan b255 (https://vahrplan.de/). Tutti richiesti esplicitamente; peso/JS unknown, stato unchecked, nessuna conferma di funzionamento dell’autore implicita. Esclusioni nominative permanenti salvo riapertura: rssrdr (https://rssrdr.com/) e POST Online Media Lite (https://lite.poandpo.com/), mai attivati; non riproporre. Conservare tutti i 224 record r8; prova funzionale dei sei nuovi aperta, in particolare conversione RetroGateway, freschezza delle notizie e percorsi Vahrplan. Non riproporre i sei come candidati da inserire.
+
+**Decisioni r10:** importare e mantenere WebDave, Lumo, Eurotopics, MLOL (portale Biblioteche di Romagna), Portale Antenati, VirusTotal, FamilySearch, PressReader, ScopriRete, CheckMyBus, FlixBus, Itabus, DoveSiamoNelMondo, Emilia-Romagna Turismo, Visit Romagna, Adriabus, Emilia-Romagna Cultura, Google Alerts, San Marino RTV e Feedly (b256–b275). Tutti richiesti esplicitamente; non importare altri servizi dall’archivio personale senza selezione o curatela motivata. Non includere l’archivio personale nei sorgenti. MLOL: portale locale collegato da ScopriRete; alcuni contenuti richiedono app. FamilySearch: pagina ricerca in inglese. Feedly: client /i/ con caricamento inconcludente. WebDave: elaborazioni locali dichiarate, non assenza di telemetria, vedere privacy policy. Prove funzionali ancora aperte. Conservare le categorie esistenti, esclusioni, ID e ordinamento.
+
+
+## Esito storico r10
 
 230 → 250 attivi; 20 inserimenti espliciti da selezione numerata dell'autore. Nessuna rimozione o modifica dei 230 record r9; 235 diretti, 15 indici. Nessun nuovo preferito non autorizzato. L'archivio personale originale non è incluso nel repository: importati solo i servizi selezionati, nessun URL privato, metadato personale o favicon. Tutti i 20 hanno evidenza documentale, non test funzionale; peso unknown, JS unknown salvo quattro con dipendenza documentata o tecnica evidente. Mantenute le 21 categorie.
 

@@ -16,6 +16,16 @@ class AuditTest(unittest.TestCase):
  def test_throttle(self):
   a=c.Auditor();a.request=lambda u:{'http':429,'location':None};self.assertEqual(a.check('https://example.org/')['result'],'blocked_or_limited')
 
+ def test_r11_error_kinds(self):
+  for exc,kind in [(c.socket.gaierror('dns'),'dns'),(c.ssl.SSLError('TLS'),'tls'),(TimeoutError('timeout'),'timeout'),(c.RedirectError('redirect'),'redirect'),(ValueError('policy'),'policy_or_url')]:
+   a=c.Auditor();a.request=lambda u: (_ for _ in ()).throw(exc)
+   self.assertEqual(a.check('https://example.org/')['error_kind'],kind)
+ def test_r11_challenge_hints(self):
+  self.assertEqual(c.challenge_hint(b'CF-CHL-foo'),'cloudflare_challenge');self.assertEqual(c.challenge_hint(b'Anubis: not a bot'),'anubis_challenge');self.assertIsNone(c.challenge_hint(b'ordinary html mentioning Anubis'))
+  a=c.Auditor();a.request=lambda u:{'http':403,'location':None,'challenge_hint':'anubis_challenge'}
+  self.assertEqual(a.check('https://example.org/')['detail'],'possible_bot_challenge')
+ def test_r11_personal_services_skipped(self):
+  self.assertTrue(c.sensitive({'category':'Portali e operatori','id':'b282'}));self.assertFalse(c.sensitive({'category':'Portali e operatori','id':'b281'}))
  def test_review_selection(self):
   rows=[dict(essential=False,emergency=False,risk=False,evidence=[]),dict(essential=True,emergency=False,risk=False,evidence=[]),dict(essential=False,emergency=False,risk=True,evidence=[]),dict(essential=False,emergency=False,risk=False,evidence=[{}])]
   self.assertEqual(c.select_rows(rows,'priority'),rows[1:2]);self.assertEqual(c.select_rows(rows,'review'),rows[1:]);self.assertEqual(c.select_rows(rows,'all'),rows)

@@ -9,7 +9,7 @@ MAX_REDIRECTS=4
 SENSITIVE_CATEGORIES={'Email','HomeBanking','AI','Cloud e produttività','Acquisti, tracking e pagamenti'}
 
 def sensitive(row):
-    return row['category'] in SENSITIVE_CATEGORIES
+    return row['category'] in SENSITIVE_CATEGORIES or row.get('id') in {'b259','b261','b262','b268','b282'}
 
 def host_key(host):
     host=host.lower().rstrip('.')
@@ -21,6 +21,27 @@ def sensitive_hosts(rows):
 
 class SensitiveRedirect(ValueError):
     pass
+
+class RedirectError(ValueError):
+    pass
+
+
+def error_kind(exc):
+    if isinstance(exc,socket.gaierror):return 'dns'
+    if isinstance(exc,ssl.SSLError):return 'tls'
+    if isinstance(exc,TimeoutError):return 'timeout'
+    if isinstance(exc,RedirectError):return 'redirect'
+    if isinstance(exc,ValueError):return 'policy_or_url'
+    if isinstance(exc,http.client.HTTPException):return 'http_protocol'
+    return 'network'
+
+
+def challenge_hint(sample):
+    # Heuristic only: a signature in a bounded HTML sample is not proof of bot blocking.
+    sample=sample.lower()
+    if b'cf-chl-' in sample or b'challenge-platform' in sample:return 'cloudflare_challenge'
+    if b'anubis' in sample and (b'not a bot' in sample or b'proof-of-work' in sample):return 'anubis_challenge'
+    return None
 
 
 def addresses(host,port):
@@ -56,26 +77,26 @@ class Auditor:
             c.request('GET',path,headers={'User-Agent':'Preferiti-LowBand-LinkAudit/1.0 (manual public-link check)','Accept':'text/html,text/plain;q=0.9,*/*;q=0.1','Accept-Encoding':'identity','Range':'bytes=0-65535','Connection':'close'})
             r=c.getresponse();
             if r.status==429 or r.getheader('Retry-After'):self.blocked.add(host)
-            loc=r.getheader('Location');content=r.getheader('Content-Type','');size=0
+            loc=r.getheader('Location');content=r.getheader('Content-Type','');sample=b''
             # Never fetch full media; bounded sample for textual responses only.
-            if r.status in (200,206) and ('text/' in content or 'json' in content):size=len(r.read(MAX_BODY))
-            return {'url':url,'http':r.status,'location':loc,'content_type':content,'sample_bytes':size,'elapsed_ms':round((time.monotonic()-started)*1000),'retry_after':r.getheader('Retry-After')}
+            if r.status in (200,206,403,429,503) and ('text/' in content or 'json' in content):sample=r.read(MAX_BODY)
+            return {'url':url,'http':r.status,'location':loc,'content_type':content,'sample_bytes':len(sample),'challenge_hint':challenge_hint(sample) if 'html' in content else None,'elapsed_ms':round((time.monotonic()-started)*1000),'retry_after':r.getheader('Retry-After')}
         finally:c.close()
     def check(self,url):
         hops=[];seen=set();current=url
         try:
             for i in range(MAX_REDIRECTS+1):
-                if current in seen:raise ValueError('Loop redirect')
+                if current in seen:raise RedirectError('Loop redirect')
                 seen.add(current);h=self.request(current);hops.append(h)
                 if h['http'] not in (301,302,303,307,308) or not h['location']:
                     status=h['http'];result='http_response' if 200<=status<300 else 'blocked_or_limited' if status in (401,403,429) else 'http_error'
-                    return {'result':result,'hops':hops,'final_url':current}
+                    return {'result':result,'hops':hops,'final_url':current,'detail': 'possible_bot_challenge' if h.get('challenge_hint') else 'http_'+str(status)}
                 current=urljoin(current,h['location'])
-            raise ValueError('Troppi redirect')
+            raise RedirectError('Troppi redirect')
         except SensitiveRedirect as e:
             return {'result':'skipped_sensitive_redirect','error':str(e),'hops':hops,'final_url':current}
         except (OSError,ValueError,http.client.HTTPException) as e:
-            return {'result':'inconclusive','error':type(e).__name__+': '+str(e),'hops':hops,'final_url':current}
+            return {'result':'inconclusive','error_kind':error_kind(e),'error':type(e).__name__+': '+str(e),'hops':hops,'final_url':current}
 
 def select_rows(rows,scope):
     return [r for r in rows if scope=='all' or r['essential'] or r['emergency'] or (scope=='review' and (r['risk'] or r['evidence']))]

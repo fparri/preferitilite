@@ -1375,5 +1375,512 @@
     "decision": "archived",
     "target_id": "b234",
     "reason": "Autore segnala guasto; apertura inconcludente, nessuna istanza equivalente verificata. Esclusione prudenziale; IMDb b165 già presente; aggiunta alternativa editoriale MYmovies senza rimappatura stelle."
+  },
+  {
+    "record": {
+      "id": "b199",
+      "name": "Yahoo Search",
+      "url": "https://it.search.yahoo.com/",
+      "category": "Ricerca – motori e privacy",
+      "description": "Motore standard; nella consultazione web compare prima una schermata di consenso cookie.",
+      "tags": [],
+      "weight": "standard",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "retired",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "1.0 recuperato"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://it.search.yahoo.com/",
+          "result": "Snapshot di redirect verso consenso Yahoo; ricerca non provata, frizione per rete debole."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://it.search.yahoo.com/",
+          "result": "Ridondanza con altri motori, schermata consenso."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Ridondanza con altri motori, schermata consenso."
+  },
+  {
+    "record": {
+      "id": "b197",
+      "name": "MSN Meteo",
+      "url": "https://www.msn.com/it-it/meteo",
+      "category": "Meteo",
+      "description": "Recuperato dalla raccolta originale; funzionalità da verificare.",
+      "tags": [],
+      "weight": "standard",
+      "javascript": "unknown",
+      "type": "unknown",
+      "status": "retired",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "1.0 recuperato"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://www.msn.com/it-it/meteo",
+          "result": "Pagina non accessibile allo strumento; nessuna prova di guasto."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://www.msn.com/it-it/meteo",
+          "result": "Ridondanza meteo; utilità aggiuntiva non documentata."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Ridondanza meteo; utilità aggiuntiva non documentata."
+  },
+  {
+    "record": {
+      "id": "b203",
+      "name": "FlightStats",
+      "url": "https://www.flightstats.com/",
+      "category": "Viaggi, turismo e trasporti",
+      "description": "Stato voli e condizioni aeroportuali; alcuni strumenti sono a pagamento. Ricerca non provata.",
+      "tags": [],
+      "weight": "standard",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "retired",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "1.0 recuperato"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://www.flightstats.com/",
+          "result": "Redirect /v2; modulo ricerca volo e distinzione funzioni gratuite/premium recuperati."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://www.flightstats.com/",
+          "result": "Sovrapposizione FlightAware; ricerca non provata."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Sovrapposizione FlightAware; ricerca non provata."
+  },
+  {
+    "record": {
+      "id": "b204",
+      "name": "HotelAlerts",
+      "url": "https://www.hotelalerts.app/",
+      "category": "Viaggi, turismo e trasporti",
+      "description": "Avvisi disponibilità alberghi esauriti, anche con piani a pagamento. Non è un sito di prenotazione.",
+      "tags": [],
+      "weight": "standard",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "retired",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "1.0 recuperato"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://www.hotelalerts.app/",
+          "result": "Pagina servizio recuperata, avvisi email/SMS e piano gratuito con upgrade dichiarati; nessun ordine o registrazione."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://www.hotelalerts.app/",
+          "result": "Avvisi di disponibilità specialistici; utilità marginale e funzionalità non collaudata."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Avvisi di disponibilità specialistici; utilità marginale e funzionalità non collaudata."
+  },
+  {
+    "record": {
+      "id": "b144",
+      "name": "Google Travel",
+      "url": "https://www.google.com/travel/",
+      "category": "Viaggi, turismo e trasporti",
+      "description": "Portale viaggi; rilevato avviso di browser non supportato.",
+      "tags": [
+        "com",
+        "e",
+        "google",
+        "https",
+        "javascript",
+        "livello3",
+        "standard",
+        "trasporti",
+        "travel",
+        "turismo",
+        "viaggi",
+        "www"
+      ],
+      "weight": "standard",
+      "javascript": "required",
+      "type": "unknown",
+      "status": "retired",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "level": "3",
+        "status": "standard",
+        "risk": "",
+        "source": "2.0"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (limitazione osservata, non prova di guasto)",
+          "source": "https://www.google.com/travel/",
+          "result": "Redirect a browser unsupported; nessuna ricerca viaggio effettuata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://www.google.com/travel/",
+          "result": "Sovrapposizione con altri planner; browser non supportato nello snapshot."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Sovrapposizione con altri planner; browser non supportato nello snapshot."
+  },
+  {
+    "record": {
+      "id": "b016",
+      "name": "LibMedium – Medium frontend",
+      "url": "https://libmedium.batsense.net/",
+      "category": "Reader, wiki e archivi",
+      "description": "Proxy pubblico per articoli Medium; utile come fallback. Non inviare URL privati o credenziali.",
+      "tags": [
+        "batsense",
+        "e",
+        "fallback",
+        "frontend",
+        "https",
+        "leggeri",
+        "libmedium",
+        "lite",
+        "livello4",
+        "lowband",
+        "medium",
+        "net",
+        "privacy",
+        "reader",
+        "scribe",
+        "strumenti",
+        "ultra",
+        "ultra-leggeri",
+        "wiki",
+        "archivi"
+      ],
+      "weight": "lite",
+      "javascript": "unknown",
+      "type": "proxy",
+      "status": "retired",
+      "risk": true,
+      "role": "fallback",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "level": "4",
+        "status": "fallback",
+        "risk": "fragile",
+        "source": "2.0"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://libmedium.batsense.net/",
+          "result": "Home del proxy recuperata con link demo; conversione articoli non provata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://libmedium.batsense.net/",
+          "result": "Proxy Medium fragile; operatività non collaudata. Archiviazione editoriale, non prova di cessazione."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Proxy Medium fragile; operatività non collaudata. Archiviazione editoriale, non prova di cessazione."
+  },
+  {
+    "record": {
+      "id": "b075",
+      "name": "CloudTube",
+      "url": "https://tube.cadence.moe/",
+      "category": "Video e media – frontend alternativi",
+      "description": "Frontend YouTube no-JS utile su browser leggeri, ma non va trattato come affidabile: YouTube e le istanze pubbliche cambiano spesso.",
+      "tags": [
+        "alternativi",
+        "anche",
+        "cadence",
+        "cloudtube",
+        "fragile",
+        "frontend",
+        "https",
+        "instabile",
+        "istanza",
+        "light",
+        "lite",
+        "livello4",
+        "lowband",
+        "moe",
+        "musica",
+        "nojs",
+        "senza",
+        "tube",
+        "ultra",
+        "video",
+        "youtube",
+        "e",
+        "media"
+      ],
+      "weight": "lite",
+      "javascript": "unknown",
+      "type": "alternative",
+      "status": "retired",
+      "risk": true,
+      "role": "fallback",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "level": "4",
+        "status": "fragile",
+        "risk": "fragile",
+        "source": "2.0"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://tube.cadence.moe/",
+          "result": "Accesso documentale inconcludente, non prova guasto."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://tube.cadence.moe/",
+          "result": "Riproduzione non provata; ritiro editoriale, non prova di cessazione. No-JS non confermato."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Riproduzione non provata; ritiro editoriale, non prova di cessazione. No-JS non confermato."
+  },
+  {
+    "record": {
+      "id": "b022",
+      "name": "Google News – 68k",
+      "url": "https://68k.news/",
+      "category": "Notizie e RSS – Lite",
+      "description": "Aggregatore testuale storico non verificato: fallback fragile, non usarlo come unica fonte.",
+      "tags": [
+        "68k",
+        "google",
+        "https",
+        "lettura",
+        "livello1",
+        "lowband",
+        "news",
+        "notizie",
+        "only",
+        "text",
+        "text-only",
+        "e",
+        "rss"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "unknown",
+      "status": "retired",
+      "risk": true,
+      "role": "fallback",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "level": "1",
+        "status": "ok",
+        "risk": "",
+        "source": "2.0"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-11",
+          "method": "consultazione web documentale",
+          "source": "https://68k.news/",
+          "result": "Non accessibile allo strumento web: non prova guasto."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://68k.news/",
+          "result": "Nuovo tentativo documentale inconcludente; non prova di guasto. Rimosse etichette essenziale/rete debole, resta fallback fragile."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://68k.news/",
+          "result": "Seconda consultazione non estraibile; resta fallback fragile."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://68k.news/",
+          "result": "Nuovo accesso documentale inconcludente, mantenere fallback fragile."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://68k.news/",
+          "result": "Aggregatore storico fragile; operatività non collaudata, non prova di cessazione."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Aggregatore storico fragile; operatività non collaudata, non prova di cessazione."
+  },
+  {
+    "record": {
+      "id": "b211",
+      "name": "Postal Ninja",
+      "url": "https://postal.ninja/",
+      "category": "Acquisti, tracking e pagamenti",
+      "description": "Aggregatore terzo per tracking spedizioni; molte funzioni richiedono JS. Preferire il sito del corriere per dati privati.",
+      "tags": [],
+      "weight": "standard",
+      "javascript": "required",
+      "type": "proxy",
+      "status": "retired",
+      "risk": true,
+      "role": "fallback",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "1.0 recuperato"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://postal.ninja/",
+          "result": "Home dichiara che molte funzioni non vanno senza JS; tracking non provato."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "r11: riesame documentale / decisione editoriale (non collaudo funzionale)",
+          "source": "https://postal.ninja/",
+          "result": "Ridondanza con 17Track e ParcelsApp; tracking presso terzi."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Ridondanza con 17Track e ParcelsApp; tracking presso terzi."
   }
 ]
