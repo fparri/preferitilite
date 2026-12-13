@@ -7,6 +7,14 @@ on:
         type: choice
         options: [priority, review, all]
         default: priority
+      offset:
+        description: Zero-based position in selected scope (use next_offset from report)
+        type: number
+        default: 0
+      limit:
+        description: Maximum records per run
+        type: number
+        default: 50
 permissions:
   contents: read
 jobs:
@@ -23,7 +31,9 @@ jobs:
       - name: Audit (no changes to catalog)
         env:
           SCOPE: ${{ inputs.scope }}
-        run: python tools/check_links.py --scope "$SCOPE"
+          OFFSET: ${{ inputs.offset }}
+          LIMIT: ${{ inputs.limit }}
+        run: python tools/check_links.py --scope "$SCOPE" --offset "$OFFSET" --limit "$LIMIT"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: always()
         with:

@@ -117,7 +117,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.bing.com/",
+          "result": "Modulo di ricerca visibile; query non provata."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -163,7 +170,14 @@
         "risk": "fragile",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://search.brave.com/",
+          "result": "Modulo e link alla privacy; ricerca e trattamento dati non verificati."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -212,6 +226,18 @@
           "method": "consultazione web documentale, snapshot (non test funzionale)",
           "source": "https://html.duckduckgo.com/html/",
           "result": "Pagina identificata come ricerca senza JS dal titolo ufficiale; modulo estratto, query non provata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame strutturale",
+          "source": "https://html.duckduckgo.com/html/",
+          "result": "Versione HTML ufficiale più completa della Lite: scelta di interfaccia distinta, mantenuta. Nessun test rete nuovo."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot)",
+          "source": "https://duckduckgo.com/duckduckgo-help-pages/privacy/no-tracking",
+          "result": "Il gestore distingue esplicitamente le due versioni HTML e Lite; snapshot HTML mostra form."
         }
       ],
       "admission": {
@@ -269,6 +295,24 @@
           "method": "consultazione web documentale",
           "source": "https://lite.duckduckgo.com/",
           "result": "Snapshot modulo ricerca con redirect /lite/ recuperato; query non provata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame strutturale e decisione editoriale",
+          "source": "https://lite.duckduckgo.com/",
+          "result": "URL generico unico nella baseline JSON; shortcut Quora archiviato per ridondanza. Variante HTML distinta mantenuta. Redirect reali non verificati."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot)",
+          "source": "https://lite.duckduckgo.com/",
+          "result": "Snapshot segue redirect a /lite/ e mostra form; ricerca live non testata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://lite.duckduckgo.com/lite/?q=linux",
+          "result": "Query di esempio linux non recuperabile dallo strumento; nessuna prova di ricerca o di guasto."
         }
       ],
       "admission": {
@@ -330,6 +374,12 @@
           "method": "consultazione web documentale",
           "source": "https://marginalia-search.com/",
           "result": "Home recuperata: gestore raccomanda interfaccia Old Search per browser testuali. Ricerca non provata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://marginalia-search.com/",
+          "result": "Snapshot di quattro mesi: home con modulo e raccomandazione ufficiale di Old Search; ricerca non eseguita."
         }
       ],
       "admission": {
@@ -600,7 +650,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (limitazione osservata, non prova di guasto)",
+          "source": "https://www.startpage.com/",
+          "result": "Redirect a pagina Access Denied di Startpage; non prova indisponibilità generale."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -658,6 +715,12 @@
           "method": "consultazione web documentale",
           "source": "https://wiby.me/",
           "result": "Modulo e link About/Privacy recuperati; query non provata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://wiby.me/?q=linux",
+          "result": "Query di esempio linux non recuperabile dallo strumento; nessuna prova di ricerca o di guasto."
         }
       ],
       "admission": {
@@ -723,144 +786,6 @@
       }
     },
     {
-      "id": "b014",
-      "name": "DuckDuckGo Lite – cerca su Quora",
-      "url": "https://lite.duckduckgo.com/lite/?q=site%3Aquora.com",
-      "category": "Reader, wiki e archivi",
-      "description": "Ricerca Quora senza aprire subito Quora: aggiungi le parole chiave dopo site:quora.com.",
-      "tags": [
-        "3aquora",
-        "cerca",
-        "com",
-        "duckduckgo",
-        "e",
-        "essenziale",
-        "fallback",
-        "https",
-        "leggeri",
-        "lite",
-        "livello1",
-        "lowband",
-        "nojs",
-        "quora",
-        "reader",
-        "ricerca",
-        "search",
-        "site",
-        "site-search",
-        "strumenti",
-        "ultra",
-        "ultra-leggeri",
-        "wiki",
-        "archivi"
-      ],
-      "weight": "lite",
-      "javascript": "none",
-      "type": "official",
-      "status": "unchecked",
-      "risk": false,
-      "role": "primary",
-      "essential": true,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "level": "1",
-        "status": "ok",
-        "risk": "",
-        "source": "2.0"
-      },
-      "evidence": [
-        {
-          "date": "2026-12-11",
-          "method": "consultazione web documentale",
-          "source": "https://lite.duckduckgo.com/lite/?q=site%3Aquora.com",
-          "result": "Endpoint non accessibile allo strumento web; query non provata."
-        },
-        {
-          "date": "2026-12-13",
-          "method": "consultazione web documentale",
-          "source": "https://lite.duckduckgo.com/lite/?q=site%3Aquora.com",
-          "result": "Accesso documentale inconcludente, nessuna prova della query precompilata."
-        }
-      ],
-      "admission": {
-        "mode": "direct",
-        "date": "2026-12-13",
-        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
-      }
-    },
-    {
-      "id": "b015",
-      "name": "FrogFind – ricerca per computer vintage",
-      "url": "https://frogfind.superglobalmegacorp.com/",
-      "category": "Reader, wiki e archivi",
-      "description": "Motore/reader per browser vintage, basato su DuckDuckGo; non è un indice indipendente. Conversione da verificare.",
-      "tags": [
-        "browser",
-        "com",
-        "computer",
-        "e",
-        "emergenza",
-        "essenziale",
-        "frogfind",
-        "hardware",
-        "https",
-        "leggeri",
-        "lite",
-        "livello1",
-        "lowband",
-        "nojs",
-        "old",
-        "per",
-        "reader",
-        "ricerca",
-        "search",
-        "strumenti",
-        "superglobalmegacorp",
-        "ultra",
-        "ultra-leggeri",
-        "vintage",
-        "wiki",
-        "archivi"
-      ],
-      "weight": "lite",
-      "javascript": "none",
-      "type": "unknown",
-      "status": "unchecked",
-      "risk": false,
-      "role": "primary",
-      "essential": true,
-      "emergency": true,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "level": "1",
-        "status": "ok",
-        "risk": "",
-        "source": "2.0"
-      },
-      "evidence": [
-        {
-          "date": "2026-12-11",
-          "method": "consultazione web documentale",
-          "source": "https://frogfind.superglobalmegacorp.com/",
-          "result": "Modulo di ricerca recuperato."
-        },
-        {
-          "date": "2026-12-13",
-          "method": "consultazione web documentale",
-          "source": "https://frogfind.superglobalmegacorp.com/",
-          "result": "Modulo recuperato; dichiara DuckDuckGo come motore sottostante, non è un indice indipendente."
-        }
-      ],
-      "admission": {
-        "mode": "direct",
-        "date": "2026-12-13",
-        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
-      }
-    },
-    {
       "id": "b016",
       "name": "LibMedium – Medium frontend",
       "url": "https://libmedium.batsense.net/",
@@ -910,66 +835,6 @@
           "method": "consultazione web documentale",
           "source": "https://libmedium.batsense.net/",
           "result": "Home del proxy recuperata con link demo; conversione articoli non provata."
-        }
-      ],
-      "admission": {
-        "mode": "direct",
-        "date": "2026-12-13",
-        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
-      }
-    },
-    {
-      "id": "b017",
-      "name": "RSS-Bridge – genera feed RSS",
-      "url": "https://rss-bridge.org/bridge01/",
-      "category": "Reader, wiki e archivi",
-      "description": "Strategico per leggere aggiornamenti via RSS invece di visitare ogni sito. Da usare con moderazione sulle istanze pubbliche.",
-      "tags": [
-        "bridge",
-        "bridge01",
-        "e",
-        "feed",
-        "genera",
-        "https",
-        "leggeri",
-        "lite",
-        "livello4",
-        "lowband",
-        "org",
-        "poweruser",
-        "reader",
-        "rss",
-        "selfhost",
-        "strumenti",
-        "twitter",
-        "ultra",
-        "ultra-leggeri",
-        "wiki",
-        "x",
-        "archivi"
-      ],
-      "weight": "lite",
-      "javascript": "unknown",
-      "type": "proxy",
-      "status": "unchecked",
-      "risk": false,
-      "role": "fallback",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "level": "4",
-        "status": "fallback",
-        "risk": "",
-        "source": "2.0"
-      },
-      "evidence": [
-        {
-          "date": "2026-12-13",
-          "method": "consultazione web documentale, snapshot (non test funzionale)",
-          "source": "https://github.com/RSS-Bridge/rss-bridge",
-          "result": "Repository e documentazione del progetto recuperati; non prova dell’istanza pubblica bridge01."
         }
       ],
       "admission": {
@@ -1107,62 +972,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
-      "admission": {
-        "mode": "direct",
-        "date": "2026-12-13",
-        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
-      }
-    },
-    {
-      "id": "b020",
-      "name": "Wikimore – Wikimedia frontend",
-      "url": "https://wp.dc09.ru/",
-      "category": "Reader, wiki e archivi",
-      "description": "Frontend semplice per progetti Wikimedia: istanza alternativa elencata dal progetto, utile per più progetti e lingue.",
-      "tags": [
-        "e",
-        "fallback",
-        "frontend",
-        "https",
-        "lite",
-        "livello4",
-        "privacy",
-        "reader",
-        "strumenti",
-        "ultra-leggeri",
-        "unknown",
-        "wiki",
-        "wikimedia",
-        "wikimore",
-        "wp.dc09.ru",
-        "wikipedia",
-        "archivi",
-        "ultra",
-        "leggeri"
-      ],
-      "weight": "lite",
-      "javascript": "unknown",
-      "type": "proxy",
-      "status": "unchecked",
-      "risk": true,
-      "role": "fallback",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "level": "4",
-        "status": "fallback",
-        "risk": "",
-        "source": "2.0"
-      },
       "evidence": [
         {
           "date": "2026-12-13",
-          "method": "consultazione web documentale, snapshot (non test funzionale)",
-          "source": "https://wp.dc09.ru/",
-          "result": "Estrazione web non disponibile; non è prova di guasto. Mantenere fallback fragile, con Wikipedia diretta come alternativa."
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://web.archive.org/",
+          "result": "Interfaccia archivio e richiesta donazioni; recupero di URL storico non provato."
         }
       ],
       "admission": {
@@ -1220,6 +1035,12 @@
           "method": "consultazione web documentale, snapshot (non test funzionale)",
           "source": "https://lite.cnn.com/",
           "result": "Seconda consultazione non estraibile; non prova indisponibilità al browser."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://lite.cnn.com/",
+          "result": "Nuovo accesso documentale inconcludente, nessuna prova di guasto."
         }
       ],
       "admission": {
@@ -1283,6 +1104,12 @@
           "method": "consultazione web documentale, snapshot (non test funzionale)",
           "source": "https://68k.news/",
           "result": "Seconda consultazione non estraibile; resta fallback fragile."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://68k.news/",
+          "result": "Nuovo accesso documentale inconcludente, mantenere fallback fragile."
         }
       ],
       "admission": {
@@ -1345,6 +1172,12 @@
           "method": "consultazione web documentale",
           "source": "https://news.ycombinator.com/",
           "result": "Indice pubblico recuperato, crawl due giorni prima della consultazione."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://news.ycombinator.com/",
+          "result": "Indice con titoli e commenti recuperato, crawl indicato due giorni prima; navigazione interattiva non provata."
         }
       ],
       "admission": {
@@ -1460,6 +1293,12 @@
           "method": "consultazione web documentale",
           "source": "https://text.npr.org/",
           "result": "Indice Text-Only datato 6 agosto 2026; snapshot non dimostra aggiornamento odierno."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://text.npr.org/",
+          "result": "Indice Text-Only recuperato, datato 6 agosto 2026; non prova aggiornamento attuale."
         }
       ],
       "admission": {
@@ -1572,6 +1411,18 @@
           "method": "consultazione web documentale",
           "source": "https://www.televideo.rai.it/televideo/pub/solotesto.jsp",
           "result": "Pagina 100 e collegamenti tematici recuperati, inclusi meteo e viabilità; navigazione non provata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot)",
+          "source": "https://www.televideo.rai.it/televideo/pub/solotesto.jsp",
+          "result": "Snapshot mostra indice, navigazione per pagine e ultime notizie. La pagina RSS contiene feed nello snapshot ma rimossa per volontà autore; nessun redirect live attestato."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://www.televideo.rai.it/televideo/pub/solotesto.jsp",
+          "result": "Pagina 100 testuale con collegamenti alle sezioni; snapshot di quattro mesi, navigazione non provata."
         }
       ],
       "admission": {
@@ -1683,7 +1534,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://openlibrary.org/",
+          "result": "Catalogo, scaffali, ricerca e login presenti nello snapshot; prestito/lettura non collaudati."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -1742,6 +1600,12 @@
           "method": "consultazione web documentale",
           "source": "https://www.gutenberg.org/",
           "result": "Catalogo recuperato, download non provato; pubblico dominio secondo diritto USA, verificare diritti locali."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://www.gutenberg.org/",
+          "result": "Catalogo con ricerca e collegamenti ai libri recuperato; snapshot di quattro mesi, download non provato."
         }
       ],
       "admission": {
@@ -1790,7 +1654,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://standardebooks.org/",
+          "result": "Accesso documentale inconcludente; nessuna prova di guasto."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -1799,10 +1670,10 @@
     },
     {
       "id": "b032",
-      "name": "Wikisource – biblioteca libera",
-      "url": "https://wikisource.org/wiki/Main_Page",
+      "name": "Wikisource – biblioteca libera italiana",
+      "url": "https://it.wikisource.org/wiki/Pagina_principale",
       "category": "Libri / Lettura offline",
-      "description": "Biblioteca testuale multilingua del progetto Wikimedia: utile per testi, documenti, classici e fonti libere.",
+      "description": "Biblioteca libera in italiano, con lettura online ed esportazione di opere; altre lingue dal progetto Wikimedia.",
       "tags": [
         "affidabile",
         "biblioteca",
@@ -1834,14 +1705,29 @@
       "essential": false,
       "emergency": false,
       "last_checked": null,
-      "legacy_urls": [],
+      "legacy_urls": [
+        "https://wikisource.org/wiki/Main_Page"
+      ],
       "legacy": {
         "level": "1",
         "status": "ok",
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://wikisource.org/wiki/Main_Page",
+          "result": "Portale multilingue con ricerca e navigazione recuperato; non testato senza JS."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "r8: aggiornamento editoriale da fonte pubblica",
+          "source": "https://it.wikisource.org/wiki/Divina_Commedia",
+          "result": "Edizione italiana e scheda Divina Commedia recuperate; export ePub non testato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -1907,9 +1793,9 @@
     {
       "id": "b034",
       "name": "DeepL",
-      "url": "https://www.deepl.com/",
+      "url": "https://www.deepl.com/it/translator",
       "category": "Traduzione e lingue",
-      "description": "",
+      "description": "Traduttore web in italiano.",
       "tags": [
         "com",
         "deepl",
@@ -1931,14 +1817,29 @@
       "essential": false,
       "emergency": false,
       "last_checked": null,
-      "legacy_urls": [],
+      "legacy_urls": [
+        "https://www.deepl.com/"
+      ],
       "legacy": {
         "level": "3",
         "status": "standard",
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.deepl.com/",
+          "result": "Homepage aziendale; pagina italiana del traduttore recuperata con campi di testo e selettori."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "r8: aggiornamento editoriale da fonte pubblica",
+          "source": "https://www.deepl.com/it/translator",
+          "result": "Pagina italiana con editor di testo recuperata; traduzione non provata."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -1978,69 +1879,18 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://translate.google.com/",
+          "result": "Interfaccia testo, immagini, documenti, siti; traduzione non eseguita."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
         "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
-      }
-    },
-    {
-      "id": "b036",
-      "name": "LibreTranslate – mirror pubblici",
-      "url": "https://docs.libretranslate.com/community/mirrors/",
-      "category": "Traduzione e lingue",
-      "description": "Lista di istanze pubbliche LibreTranslate: utile quando l’istanza principale non va o richiede chiave API.",
-      "tags": [
-        "alternative",
-        "api",
-        "com",
-        "community",
-        "docs",
-        "fallback",
-        "istanze",
-        "js",
-        "key",
-        "libretranslate",
-        "lista",
-        "lite",
-        "livello4",
-        "mirror",
-        "mirrors",
-        "pubbliche",
-        "pubblici",
-        "traduzione",
-        "e",
-        "lingue"
-      ],
-      "weight": "unknown",
-      "javascript": "unknown",
-      "type": "index",
-      "status": "unchecked",
-      "risk": false,
-      "role": "fallback",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "level": "4",
-        "status": "fallback",
-        "risk": "",
-        "source": "2.0"
-      },
-      "evidence": [
-        {
-          "date": "2026-12-13",
-          "method": "consultazione web documentale (snapshot, non test funzionale)",
-          "source": "https://docs.libretranslate.com/community/mirrors/",
-          "result": "Pagina mirror consultabile; traduzioni non provate."
-        }
-      ],
-      "admission": {
-        "mode": "index",
-        "date": "2026-12-13",
-        "basis": "Indice utile consultabile; destinazioni da verificare separatamente."
       }
     },
     {
@@ -2084,7 +1934,14 @@
         "risk": "fragile",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://libretranslate.com/",
+          "result": "Interfaccia traduzione testo/file recuperata con template non risolti; traduzione non provata, nessuna verifica di accesso gratuito."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -2191,7 +2048,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://context.reverso.net/traduzione/",
+          "result": "Interfaccia traduzione in contesto e selezione lingue; query non provata."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -2248,7 +2112,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://www.treccani.it/vocabolario/",
+          "result": "Pagina Vocabolario con campo ricerca e sezioni recuperata; query non provata."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -2359,7 +2230,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://www.wordreference.com/",
+          "result": "Indice dei dizionari bilingui, incluso inglese-italiano, recuperato; query non provata."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -2411,6 +2289,12 @@
           "method": "consultazione web documentale",
           "source": "https://foreca.mobi/",
           "result": "Pagina mobile recuperata con icone meteo e iframe Google Tag Manager; No-JS non verificato."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://foreca.mobi/",
+          "result": "Redirect alla previsione di Londra, con dati del 5 agosto e selezione località; non è una previsione attuale, ricerca non provata."
         }
       ],
       "admission": {
@@ -2446,7 +2330,7 @@
         "www"
       ],
       "weight": "lite",
-      "javascript": "unknown",
+      "javascript": "required",
       "type": "official",
       "status": "unchecked",
       "risk": false,
@@ -2463,7 +2347,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (limitazione osservata, non prova di guasto)",
+          "source": "https://www.meteoam.it/it/meteo-citta/rimini",
+          "result": "Pagina Rimini dichiara JS necessario; previsioni non recuperate."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -2506,7 +2397,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://www.meteoblue.com/en/weather/maps/",
+          "result": "Titolo mappe meteo, solo iframe nello snapshot; mappa non provata."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -2562,6 +2460,12 @@
           "method": "consultazione web documentale",
           "source": "https://wttr.in/rimini?lang=it&0",
           "result": "Nuovo accesso documentale inconcludente, endpoint non testato; progetto documenta formati testuali."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://wttr.in/rimini?lang=it&0",
+          "result": "Endpoint non recuperabile dallo strumento, che normalizza la query; non prova guasto."
         }
       ],
       "admission": {
@@ -2609,7 +2513,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://www.yr.no/en",
+          "result": "Endpoint non accessibile allo strumento web."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -2654,7 +2565,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://www.stradeanas.it/it/vai-traffico-in-tempo-reale",
+          "result": "Endpoint non accessibile allo strumento web."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -2703,7 +2621,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://brouter.damsy.net/latest/",
+          "result": "Client con controlli e attribuzioni OSM recuperato; calcolo percorso non provato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -2713,9 +2638,9 @@
     {
       "id": "b050",
       "name": "cycle.travel – planner bici",
-      "url": "https://cycle.travel/",
+      "url": "https://cycle.travel/map",
       "category": "Mappe e trasporti – strumenti",
-      "description": "Planner bici orientato a strade tranquille, ciclabili e percorsi piacevoli; utile per cicloturismo, GPX e pianificazione non automobilistica.",
+      "description": "Planner ciclistico diretto: mappa, percorsi e GPX; salvataggio/account separato. Calcolo non collaudato.",
       "tags": [
         "mappe",
         "e",
@@ -2747,7 +2672,7 @@
         "route"
       ],
       "weight": "standard",
-      "javascript": "unknown",
+      "javascript": "required",
       "type": "unknown",
       "status": "unchecked",
       "risk": false,
@@ -2755,18 +2680,39 @@
       "essential": false,
       "emergency": false,
       "last_checked": null,
-      "legacy_urls": [],
+      "legacy_urls": [
+        "https://cycle.travel/"
+      ],
       "legacy": {
         "level": "3",
         "status": "ok",
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://cycle.travel/map",
+          "result": "Snapshot con campi partenza/destinazione e pulsante percorso; richiesta autore."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://cycle.travel/map",
+          "result": "Modulo mappa e controlli Get route recuperati; calcolo non provato."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "documentazione del gestore",
+          "source": "https://cycle.travel/map/help",
+          "result": "Guida del gestore documenta il planner e la condivisione dei percorsi."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
-        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+        "basis": "Destinazione aggiornata; evidenza documentale, operatività non attestata."
       }
     },
     {
@@ -2921,7 +2867,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.luceverde.it/",
+          "result": "Interfaccia scelta città e percorso con traffico; percorso non provato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -2967,7 +2920,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://mapcarta.com/",
+          "result": "Atlante con ricerca e collegamenti a luoghi recuperato (crawl indicato una settimana prima); interazione mappa non provata."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -3045,10 +3005,10 @@
     },
     {
       "id": "b056",
-      "name": "OpenRouteService – routing OSM",
-      "url": "https://maps.openrouteservice.org/",
+      "name": "OpenRouteService – HeiGIT Routing",
+      "url": "https://routing.heigit.org/",
       "category": "Mappe e trasporti – strumenti",
-      "description": "Mappe e routing open-source basati su OSM per auto, bici, trekking, isocrone e profili avanzati. Potente, ma richiede browser moderno.",
+      "description": "Nuovo planner ufficiale HeiGIT: vecchi client dismessi a novembre 2026. Calcolo percorso da verificare; BRouter e OpenStreetMap già in raccolta.",
       "tags": [
         "mappe",
         "e",
@@ -3088,23 +3048,44 @@
       "javascript": "required",
       "type": "unknown",
       "status": "unchecked",
-      "risk": false,
+      "risk": true,
       "role": "fallback",
       "essential": false,
       "emergency": false,
       "last_checked": null,
-      "legacy_urls": [],
+      "legacy_urls": [
+        "https://maps.openrouteservice.org/"
+      ],
       "legacy": {
         "level": "3",
         "status": "fallback",
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://heigit.org/changes-in-the-openrouteservice-universe/",
+          "result": "Annuncio ufficiale indica dismissione il 16 novembre 2026 e nuovo client; accesso diretto inconcludente. Forum 26 novembre conferma migrazione: https://ask.openrouteservice.org/t/what-happened-for-sat-view/8193/2."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://routing.heigit.org/",
+          "result": "Accesso diretto inconcludente; forum ufficiale del 9 dicembre documenta la nuova sintassi di condivisione percorsi, non un test di routing."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "documentazione del gestore",
+          "source": "https://ask.openrouteservice.org/t/route-sharing-via-url-on-routing-heigit-org/8237",
+          "result": "Forum ufficiale: nuove URL di condivisione, confermata migrazione; routing non eseguito."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
-        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+        "basis": "Destinazione aggiornata; evidenza documentale, operatività non attestata."
       }
     },
     {
@@ -3112,7 +3093,7 @@
       "name": "OpenRunner",
       "url": "https://www.openrunner.com/",
       "category": "Mappe e trasporti – strumenti",
-      "description": "Planner standard per percorsi outdoor, running, bici e tracce GPX; più sportivo di cycle.travel e BRouter.",
+      "description": "Percorsi outdoor e planner web con login; nessuna installazione obbligatoria.",
       "tags": [
         "mappe",
         "trasporti",
@@ -3147,7 +3128,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.openrunner.com/",
+          "result": "Portale e percorsi pubblici; collegamento al planner rinvia al login, ammesso dal master."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -3263,6 +3251,18 @@
           "method": "consultazione web documentale (snapshot, non test funzionale)",
           "source": "https://transitous.org/",
           "result": "Homepage con elenco client nello snapshot; documentazione privacy https://transitous.org/privacy/ descrive widget incorporato. Interfaccia e routing da verificare."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://transitous.org/",
+          "result": "Homepage con elenco client e API; documentazione ufficiale conferma widget di ricerca collegamenti sul sito. Mantenere, funzione non collaudata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "documentazione del gestore",
+          "source": "https://github.com/public-transport/transitous/wiki/Transitous-Widget",
+          "result": "Wiki del progetto documenta la ricerca collegamenti sul sito e widget incorporabile."
         }
       ],
       "admission": {
@@ -3307,7 +3307,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://www.tuttocitta.it/",
+          "result": "Endpoint non accessibile allo strumento web."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -3369,6 +3376,12 @@
           "method": "consultazione web documentale",
           "source": "https://www.viaggiatreno.it/vt_pax_internet/mobile/numero?lang=IT",
           "result": "Accesso documentale ancora inconcludente, nessuna prova del modulo."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://www.viaggiatreno.it/vt_pax_internet/mobile/numero?lang=IT",
+          "result": "Endpoint numero treno non recuperabile; nessuna prova di guasto."
         }
       ],
       "admission": {
@@ -3413,7 +3426,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://www.waze.com/live-map/",
+          "result": "Titolo indicazioni stradali, mappa non recuperata."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -3423,9 +3443,9 @@
     {
       "id": "b063",
       "name": "Alternative Front-Ends – indice tecnico",
-      "url": "https://github.com/mendel5/alternative-front-ends",
+      "url": "https://github.com/ParniDEO/alternative-front-ends-unofficial",
       "category": "Indici, redirector e progetti",
-      "description": "Rubrica tecnica per trovare frontend alternativi e sostituti quando le istanze salvate cadono.",
+      "description": "Indice di frontend alternativi indicato dall’autore; verificare le singole istanze, non garantisce operatività.",
       "tags": [
         "alternative",
         "com",
@@ -3448,7 +3468,7 @@
         "redirectors",
         "tecnico"
       ],
-      "weight": "lite",
+      "weight": "unknown",
       "javascript": "unknown",
       "type": "index",
       "status": "unchecked",
@@ -3457,18 +3477,27 @@
       "essential": false,
       "emergency": false,
       "last_checked": null,
-      "legacy_urls": [],
+      "legacy_urls": [
+        "https://github.com/mendel5/alternative-front-ends"
+      ],
       "legacy": {
         "level": "4",
         "status": "fallback",
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://github.com/ParniDEO/alternative-front-ends-unofficial",
+          "result": "README e raccolta consultabili nello snapshot; aggiornamento corrente e istanze non certificati."
+        }
+      ],
       "admission": {
         "mode": "index",
         "date": "2026-12-13",
-        "basis": "Indice utile consultabile; destinazioni da verificare separatamente."
+        "basis": "Destinazione aggiornata; evidenza documentale, operatività non attestata."
       }
     },
     {
@@ -3660,62 +3689,6 @@
       }
     },
     {
-      "id": "b068",
-      "name": "Bluesky – Anartia",
-      "url": "https://anartia.kelinci.net/",
-      "category": "Social – frontend e fallback",
-      "description": "Frontend pubblico Bluesky JavaScript-opzionale. Interessante per lettura leggera, ma resta un’istanza giovane e fragile.",
-      "tags": [
-        "bluesky",
-        "anartia",
-        "kelinci",
-        "net",
-        "social",
-        "frontend",
-        "alternativi",
-        "pubblico",
-        "javascript",
-        "opzionale",
-        "interessante",
-        "per",
-        "lettura",
-        "leggera",
-        "ma",
-        "resta",
-        "un",
-        "istanza",
-        "giovane",
-        "fragile",
-        "atproto",
-        "optional",
-        "nojs",
-        "e",
-        "fallback"
-      ],
-      "weight": "lite",
-      "javascript": "unknown",
-      "type": "alternative",
-      "status": "unchecked",
-      "risk": true,
-      "role": "fallback",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "level": "4",
-        "status": "fallback",
-        "risk": "fragile",
-        "source": "2.0"
-      },
-      "evidence": [],
-      "admission": {
-        "mode": "direct",
-        "date": "2026-12-13",
-        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
-      }
-    },
-    {
       "id": "b069",
       "name": "Elk – client Mastodon moderno",
       "url": "https://elk.zone/",
@@ -3765,7 +3738,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://elk.zone/",
+          "result": "Titolo, nessun contenuto leggibile nello snapshot; client non collaudato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -3810,7 +3790,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://phanpy.social/",
+          "result": "Titolo Phanpy, nessun contenuto leggibile; client non collaudato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -3866,6 +3853,12 @@
           "method": "consultazione web documentale",
           "source": "https://old.reddit.com/",
           "result": "Indice e menu recuperati; lettura thread e requisiti JS non testati."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://old.reddit.com/",
+          "result": "Indice e modulo di ricerca recuperati in snapshot di quattro mesi; no prova di compatibilità o aggiornamento live."
         }
       ],
       "admission": {
@@ -3936,57 +3929,11 @@
       }
     },
     {
-      "id": "b077",
-      "name": "LibremDB (IMDb proxy)",
-      "url": "https://libremdb.iket.me/",
-      "category": "Video e media – frontend alternativi",
-      "description": "Frontend IMDb leggero e senza JS, utile per consultazione rapida; resta un proxy pubblico, quindi non sostituisce IMDb ufficiale.",
-      "tags": [
-        "alternativi",
-        "fallback",
-        "frontend",
-        "https",
-        "imdb",
-        "intrattenimento",
-        "libremdb",
-        "libremdb.iket.me",
-        "lite",
-        "livello4",
-        "nojs",
-        "proxy",
-        "video",
-        "e",
-        "media"
-      ],
-      "weight": "lite",
-      "javascript": "none",
-      "type": "alternative",
-      "status": "unchecked",
-      "risk": true,
-      "role": "fallback",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "level": "4",
-        "status": "fallback",
-        "risk": "fragile",
-        "source": "2.0"
-      },
-      "evidence": [],
-      "admission": {
-        "mode": "direct",
-        "date": "2026-12-13",
-        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
-      }
-    },
-    {
       "id": "b078",
       "name": "SepiaSearch – ricerca PeerTube",
       "url": "https://sepiasearch.org/",
       "category": "Video e media – frontend alternativi",
-      "description": "Motore per trovare video, canali e playlist PeerTube: non è un frontend YouTube né una pagina No-JS pura, ma è più coerente per video decentralizzati.",
+      "description": "Ricerca video, canali e playlist PeerTube. Il client dichiara JavaScript necessario; ricerca non collaudata.",
       "tags": [
         "canali",
         "decentralizzato",
@@ -4007,7 +3954,7 @@
         "alternativi"
       ],
       "weight": "standard",
-      "javascript": "unknown",
+      "javascript": "required",
       "type": "alternative",
       "status": "unchecked",
       "risk": false,
@@ -4022,7 +3969,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://sepiasearch.org/",
+          "result": "Pagina recuperata dichiara che il client non funziona correttamente senza JavaScript; ricerca video non provata."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -4061,7 +4015,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: documentazione pubblica del gestore, non prova endpoint/account",
+          "source": "https://www.google.com/gmail/about/",
+          "result": "Pagina ufficiale Gmail con accesso; nessun login o test della casella."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -4098,7 +4059,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: documentazione pubblica del gestore, non prova endpoint/account",
+          "source": "https://aiuto.libero.it/articolo/mail/mantieni-aggiornato-il-tuo-browser/",
+          "result": "Assistenza ufficiale documenta accesso alla webmail e requisiti browser; login non provato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -4137,7 +4105,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: documentazione pubblica del gestore, non prova endpoint/account",
+          "source": "https://www.microsoft.com/it-it/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook",
+          "result": "Pagina Microsoft di Outlook per email e calendario; login non provato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -4179,7 +4154,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: documentazione pubblica del gestore, non prova endpoint/account",
+          "source": "https://proton.me/mail",
+          "result": "Pagina pubblica Proton Mail documenta il servizio; login non provato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -4189,9 +4171,9 @@
     {
       "id": "b083",
       "name": "Tuta Mail",
-      "url": "https://tuta.com/",
+      "url": "https://app.tuta.com/",
       "category": "Email",
-      "description": "Provider email/calendario privacy-oriented con crittografia end-to-end; alternativa valida a Proton Mail.",
+      "description": "Accesso diretto alla webmail ufficiale.",
       "tags": [
         "calendar",
         "email",
@@ -4215,14 +4197,29 @@
       "essential": false,
       "emergency": false,
       "last_checked": null,
-      "legacy_urls": [],
+      "legacy_urls": [
+        "https://tuta.com/"
+      ],
       "legacy": {
         "level": "3",
         "status": "standard",
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: documentazione pubblica del gestore, non prova endpoint/account",
+          "source": "https://tuta.com/",
+          "result": "Il sito del gestore rimanda al client browser app.tuta.com; destinazione Login recuperata, nessun accesso effettuato."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "r8: aggiornamento editoriale da fonte pubblica",
+          "source": "https://tuta.com/",
+          "result": "Login del client web collegato dalla home ufficiale; nessun account testato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -4260,7 +4257,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: documentazione pubblica del gestore, non prova endpoint/account",
+          "source": "https://help.yahoo.com/kb/SLN8223.html",
+          "result": "Assistenza Yahoo indica mail.yahoo.com per browser mobili; login non provato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -4305,7 +4309,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (limitazione osservata, non prova di guasto)",
+          "source": "https://bsky.app/",
+          "result": "Pagina Bluesky dichiara JS necessario; feed non recuperato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -4317,7 +4328,7 @@
       "name": "Facebook Mobile",
       "url": "https://m.facebook.com/",
       "category": "Social",
-      "description": "",
+      "description": "Versione mobile ufficiale; il browser di verifica è risultato non supportato.",
       "tags": [
         "com",
         "facebook",
@@ -4343,7 +4354,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (limitazione osservata, non prova di guasto)",
+          "source": "https://m.facebook.com/",
+          "result": "Pagina segnala browser non supportato; non prova cessazione del servizio."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -4380,7 +4398,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (limitazione osservata, non prova di guasto)",
+          "source": "https://fosstodon.org/",
+          "result": "Istanza Mastodon dichiara JS necessario; feed non provato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -4419,7 +4444,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://www.instagram.com/",
+          "result": "Endpoint non accessibile allo strumento web."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -4469,7 +4501,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://lemmy.zip/",
+          "result": "Endpoint non accessibile allo strumento web."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -4508,7 +4547,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.linkedin.com/",
+          "result": "Pagina login e contenuti pubblici; banner consenso; account non provato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -4554,7 +4600,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://www.pinterest.com/",
+          "result": "Endpoint non accessibile allo strumento web."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -4600,7 +4653,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (limitazione osservata, non prova di guasto)",
+          "source": "https://pixelfed.social/",
+          "result": "Pagina richiede JS; contenuti non recuperati."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -4639,7 +4699,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.reddit.com/",
+          "result": "Feed, ricerca e login presenti nello snapshot; interazioni non provate."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -4678,7 +4745,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://web.telegram.org/",
+          "result": "Titolo Telegram Web; nessun contenuto leggibile, account non provato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -4722,7 +4796,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://www.threads.com/",
+          "result": "Endpoint non accessibile allo strumento web."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -4775,7 +4856,14 @@
         "risk": "fragile",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://www.tiktok.com/",
+          "result": "Redirect a /explore; nessun contenuto leggibile, playback non provato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -4815,7 +4903,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://twitter.com/",
+          "result": "Endpoint non accessibile allo strumento web."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -4857,7 +4952,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.dropbox.com/",
+          "result": "Pagina pubblica storage e condivisione; account e invio file non provati."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -4899,7 +5001,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: documentazione pubblica del gestore, non prova endpoint/account",
+          "source": "https://workspace.google.com/products/calendar/",
+          "result": "Pagina prodotto ufficiale calendario online; nessun accesso personale."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -4941,7 +5050,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: documentazione pubblica del gestore, non prova endpoint/account",
+          "source": "https://workspace.google.com/products/drive/",
+          "result": "Pagina prodotto ufficiale Drive; nessun accesso ai file."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -4986,7 +5102,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: documentazione pubblica del gestore, non prova endpoint/account",
+          "source": "https://www.google.com/photos/about/",
+          "result": "Pagina ufficiale Foto collega photos.google.com; nessun accesso personale."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -5028,7 +5151,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: documentazione pubblica del gestore, non prova endpoint/account",
+          "source": "https://workspace.google.com/products/keep/",
+          "result": "Pagina prodotto ufficiale Keep; nessun accesso alle note."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -5071,7 +5201,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://ifttt.com/",
+          "result": "Catalogo automazioni e link login; nessuna automazione attivata."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -5117,7 +5254,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.swisstransfer.com/en",
+          "result": "Interfaccia pubblica e consenso termini; nessun file inviato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -5129,7 +5273,7 @@
       "name": "WeTransfer",
       "url": "https://wetransfer.com/",
       "category": "Cloud e produttività",
-      "description": "",
+      "description": "Trasferimento file; richiede JavaScript. Nessun invio collaudato.",
       "tags": [
         "cloud",
         "com",
@@ -5158,7 +5302,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (limitazione osservata, non prova di guasto)",
+          "source": "https://wetransfer.com/",
+          "result": "Pagina dichiara JS necessario e componenti non caricati; nessun trasferimento effettuato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -5203,7 +5354,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://wormhole.app/",
+          "result": "Selettore file e descrizione cifratura del gestore; nessun file inviato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -5246,7 +5404,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://zapier.com/",
+          "result": "Portale automazioni e prodotti; nessun workflow eseguito."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -5258,7 +5423,7 @@
       "name": "Arena AI – confronta modelli AI",
       "url": "https://arena.ai/",
       "category": "AI",
-      "description": "Piattaforma per chattare, confrontare e votare modelli AI, utile quando vuoi capire quali modelli performano meglio in pratica.",
+      "description": "Confronto fra modelli AI. Il gestore avverte che conversazioni e altri dati possono essere condivisi con provider o pubblicati: non inviare informazioni sensibili.",
       "tags": [
         "ai",
         "arena",
@@ -5303,7 +5468,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://arena.ai/",
+          "result": "Interfaccia chat e avvertenza sulla condivisione dei dati con provider e possibile pubblicazione; nessun prompt inviato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -5345,7 +5517,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: documentazione pubblica del gestore, non prova endpoint/account",
+          "source": "https://chatgpt.com/overview/",
+          "result": "Pagina ufficiale descrive ChatGPT; non testato account o invio prompt."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -5385,7 +5564,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: documentazione pubblica del gestore, non prova endpoint/account",
+          "source": "https://claude.com/product/overview",
+          "result": "Pagina ufficiale Claude collega claude.ai; non testato account o invio prompt."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -5426,7 +5612,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: documentazione pubblica del gestore, non prova endpoint/account",
+          "source": "https://www.deepseek.com/",
+          "result": "Home ufficiale collega chat.deepseek.com; nessun prompt inviato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -5438,7 +5631,7 @@
       "name": "Duck.ai – AI chat privato",
       "url": "https://duck.ai/",
       "category": "AI",
-      "description": "Interfaccia DuckDuckGo per chattare con modelli di terze parti senza account. Non è No-JS, ma è la voce più “leggera/privacy” del gruppo.",
+      "description": "Chat con modelli terzi; privacy e trattamento secondo le condizioni del gestore. Non è No-JS; evitare dati sensibili.",
       "tags": [
         "ai",
         "llm",
@@ -5471,7 +5664,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: documentazione pubblica del gestore, non prova endpoint/account",
+          "source": "https://duckduckgo.com/duckai/privacy-terms",
+          "result": "Informativa del gestore distingue anonimizzazione e trattamento da parte dei provider; nessun prompt inviato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -5512,7 +5712,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: documentazione pubblica del gestore, non prova endpoint/account",
+          "source": "https://gemini.google/overview/",
+          "result": "Presentazione ufficiale collega gemini.google.com; nessun prompt inviato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -5554,7 +5761,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: documentazione pubblica del gestore, non prova endpoint/account",
+          "source": "https://grok.com/product/grok",
+          "result": "Pagina prodotto ufficiale Grok; nessun prompt inviato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -5612,7 +5826,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://huggingface.co/chat/",
+          "result": "Interfaccia HuggingChat e selezione modelli recuperate; nessun prompt inviato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -5658,7 +5879,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://www.kimi.com/",
+          "result": "Titolo Kimi AI; nessun contenuto leggibile, nessun prompt inviato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -5701,7 +5929,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://www.meta.ai/",
+          "result": "Endpoint non accessibile allo strumento web; nessun prompt inviato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -5743,7 +5978,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: documentazione pubblica del gestore, non prova endpoint/account",
+          "source": "https://www.microsoft.com/en-us/copilot",
+          "result": "Pagina prodotto Microsoft Copilot; nessun prompt inviato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -5786,7 +6028,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: documentazione pubblica del gestore, non prova endpoint/account",
+          "source": "https://mistral.ai/",
+          "result": "Mistral collega chat.mistral.ai con nome Vibe; nessun prompt inviato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -5828,7 +6077,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://www.perplexity.ai/",
+          "result": "Titolo Perplexity e sola immagine nello snapshot; nessun prompt inviato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -5875,7 +6131,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: documentazione pubblica del gestore, non prova endpoint/account",
+          "source": "https://qwenlm.github.io/",
+          "result": "Blog ufficiale collega chat.qwen.ai; nessun prompt inviato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -5887,7 +6150,7 @@
       "name": "ANSA",
       "url": "https://www.ansa.it/",
       "category": "Notizie e RSS – standard",
-      "description": "",
+      "description": "Notizie italiane; accesso ai contenuti soggetto a consenso alla profilazione o formule di abbonamento.",
       "tags": [
         "ansa",
         "https",
@@ -5914,7 +6177,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.ansa.it/",
+          "result": "Indice notizie e scelta consenso profilazione/abbonamento; non attestato accesso agli articoli."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -5953,7 +6223,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://www.askanews.it/",
+          "result": "Endpoint non accessibile allo strumento web."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -5993,7 +6270,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.euronews.com/",
+          "result": "Indice notizie inglese e selettore lingua; articoli non provati."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -6104,7 +6388,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://news.google.com/",
+          "result": "Endpoint non accessibile allo strumento web."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -6146,7 +6437,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.ilrestodelcarlino.it/",
+          "result": "Indice notizie, città e ricerca; articoli non provati."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -6188,7 +6486,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://www.ilsole24ore.com/",
+          "result": "Endpoint non accessibile allo strumento web."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -6227,7 +6532,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.repubblica.it/",
+          "result": "Indice e ricerca; contenuti premium possibili, lettura completa non provata."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -6267,7 +6579,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.lastampa.it/",
+          "result": "Indice e ricerca, link abbonamenti; lettura completa non provata."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -6415,46 +6734,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
-      "admission": {
-        "mode": "direct",
-        "date": "2026-12-13",
-        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
-      }
-    },
-    {
-      "id": "b134",
-      "name": "TheOldReader",
-      "url": "https://theoldreader.com/",
-      "category": "Notizie e RSS – standard",
-      "description": "",
-      "tags": [
-        "com",
-        "https",
-        "livello3",
-        "notizie",
-        "standard",
-        "theoldreader",
-        "e",
-        "rss"
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://slashdot.org/",
+          "result": "Indice tematico e link RSS; interazioni non provate."
+        }
       ],
-      "weight": "standard",
-      "javascript": "unknown",
-      "type": "unknown",
-      "status": "unchecked",
-      "risk": false,
-      "role": "primary",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "level": "3",
-        "status": "standard",
-        "risk": "",
-        "source": "2.0"
-      },
-      "evidence": [],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -6494,7 +6781,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.ho-mobile.it/",
+          "result": "Offerte, supporto e accesso area personale; nessuna ricarica effettuata."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -6536,7 +6830,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.kenamobile.it/",
+          "result": "Offerte, supporto e ricarica; nessuna operazione effettuata."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -6576,7 +6877,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.tiscali.it/",
+          "result": "Portale offerte con link ai servizi; nessuna sottoscrizione."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -6619,7 +6927,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.virgilio.it/",
+          "result": "Portale e ricerca; dichiara risultati forniti da Google."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -6629,9 +6944,9 @@
     {
       "id": "b139",
       "name": "Autostrade",
-      "url": "https://www.autostrade.it/it/news",
+      "url": "https://www.autostrade.it/",
       "category": "Viaggi, turismo e trasporti",
-      "description": "",
+      "description": "Portale ufficiale di Autostrade per l’Italia, viabilità e informazioni.",
       "tags": [
         "autostrade",
         "e",
@@ -6653,18 +6968,27 @@
       "essential": false,
       "emergency": false,
       "last_checked": null,
-      "legacy_urls": [],
+      "legacy_urls": [
+        "https://www.autostrade.it/it/news"
+      ],
       "legacy": {
         "level": "3",
         "status": "standard",
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://www.autostrade.it/",
+          "result": "Snapshot segue redirect verso /it/home, pagina ufficiale con informazioni e viabilità; richiesta autore."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
-        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+        "basis": "Destinazione aggiornata; evidenza documentale, operatività non attestata."
       }
     },
     {
@@ -6702,7 +7026,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.booking.com/",
+          "result": "Modulo ricerca alloggi; nessuna prenotazione effettuata."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -6743,7 +7074,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://www.easyjet.com/it/",
+          "result": "Endpoint non accessibile allo strumento web."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -6793,7 +7131,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://it.flightaware.com/live/",
+          "result": "Modulo tracking per numero di volo e aeroporti; ricerca non provata."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -6836,7 +7181,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (limitazione osservata, non prova di guasto)",
+          "source": "https://www.google.com/maps/",
+          "result": "Pagina dichiara JS necessario; mappa non recuperata."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -6848,7 +7200,7 @@
       "name": "Google Travel",
       "url": "https://www.google.com/travel/",
       "category": "Viaggi, turismo e trasporti",
-      "description": "",
+      "description": "Portale viaggi; rilevato avviso di browser non supportato.",
       "tags": [
         "com",
         "e",
@@ -6879,7 +7231,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (limitazione osservata, non prova di guasto)",
+          "source": "https://www.google.com/travel/",
+          "result": "Redirect a browser unsupported; nessuna ricerca viaggio effettuata."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -6939,7 +7298,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.italotreno.com/",
+          "result": "Portale ferroviario, redirect lingua inglese; nessuna prenotazione."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -6989,7 +7355,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://www.marinetraffic.com/",
+          "result": "Endpoint non accessibile allo strumento web."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -7049,7 +7422,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.omio.com/",
+          "result": "Portale confronto mezzi e destinazioni; nessuna prenotazione."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -7163,7 +7543,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.rome2rio.com/",
+          "result": "Modulo planner multimodale; percorso non provato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -7204,7 +7591,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://www.ryanair.com/",
+          "result": "Redirect alla lingua spagnola, nessuna riga leggibile; nessuna prenotazione."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -7245,73 +7639,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
-      "admission": {
-        "mode": "direct",
-        "date": "2026-12-13",
-        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
-      }
-    },
-    {
-      "id": "b152",
-      "name": "The Man in Seat 61 – guide treni",
-      "url": "https://www.seat61.com/",
-      "category": "Viaggi, turismo e trasporti",
-      "description": "Guida editoriale molto utile per viaggiare in treno in Europa e nel mondo: rotte, consigli, biglietti e alternative all’aereo.",
-      "tags": [
-        "viaggi",
-        "turismo",
-        "e",
-        "trasporti",
-        "the",
-        "man",
-        "in",
-        "seat",
-        "61",
-        "guide",
-        "treni",
-        "www",
-        "seat61",
-        "com",
-        "guida",
-        "editoriale",
-        "molto",
-        "utile",
-        "per",
-        "viaggiare",
-        "treno",
-        "europa",
-        "nel",
-        "mondo",
-        "rotte",
-        "consigli",
-        "biglietti",
-        "alternative",
-        "all",
-        "aereo",
-        "lite",
-        "ok",
-        "unknown",
-        "livello2",
-        "ferrovia"
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://www.skyscanner.it/",
+          "result": "Titolo ricerca voli, nessuna riga leggibile; nessuna prenotazione."
+        }
       ],
-      "weight": "lite",
-      "javascript": "unknown",
-      "type": "unknown",
-      "status": "unchecked",
-      "risk": false,
-      "role": "primary",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "level": "2",
-        "status": "ok",
-        "risk": "",
-        "source": "2.0"
-      },
-      "evidence": [],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -7374,7 +7709,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.thetrainline.com/",
+          "result": "Portale biglietti treno/bus e planner; nessuna prenotazione."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -7415,7 +7757,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.trenitalia.com/",
+          "result": "Redirect ufficiale it.html e portale; nessuna prenotazione."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -7461,7 +7810,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://www.vesselfinder.com/",
+          "result": "Titolo e immagini, dati AIS non recuperati."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -7667,7 +8023,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://forum.xda-developers.com/",
+          "result": "Endpoint non accessibile allo strumento web."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -7707,7 +8070,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://www.xda-developers.com/",
+          "result": "Endpoint non accessibile allo strumento web."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -7745,7 +8115,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://tv.apple.com/",
+          "result": "Catalogo Apple TV e accesso; playback non provato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -7788,7 +8165,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.canalisat.it/",
+          "result": "Liste e frequenze satellitari consultabili nello snapshot; aggiornamento dei singoli canali non provato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -7828,7 +8212,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.disneyplus.com/",
+          "result": "Portale ufficiale e login; playback e disponibilità in Italia non provati."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -7870,7 +8261,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.exibart.com/",
+          "result": "Indice rivista arte e cultura; articoli non provati."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -7908,7 +8306,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://www.imdb.com/",
+          "result": "Endpoint non accessibile allo strumento web."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -7918,9 +8323,9 @@
     {
       "id": "b166",
       "name": "JustWatch",
-      "url": "https://www.justwatch.com/",
+      "url": "https://www.justwatch.com/it",
       "category": "Intrattenimento",
-      "description": "",
+      "description": "Guida alla disponibilità di film e serie in streaming in Italia.",
       "tags": [
         "com",
         "https",
@@ -7939,14 +8344,29 @@
       "essential": false,
       "emergency": false,
       "last_checked": null,
-      "legacy_urls": [],
+      "legacy_urls": [
+        "https://www.justwatch.com/"
+      ],
       "legacy": {
         "level": "3",
         "status": "standard",
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.justwatch.com/",
+          "result": "Home localizzata in tedesco; versione italiana recuperata separatamente con catalogo e provider."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "r8: aggiornamento editoriale da fonte pubblica",
+          "source": "https://www.justwatch.com/it",
+          "result": "Catalogo/provider Italia recuperati; streaming non provato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -7958,7 +8378,7 @@
       "name": "Metacritic",
       "url": "https://www.metacritic.com/browse/tv/release-date/new-series/date",
       "category": "Intrattenimento",
-      "description": "",
+      "description": "Nuove serie e recensioni; aggiornamento dell’indice non attestato dallo snapshot.",
       "tags": [
         "browse",
         "com",
@@ -7989,7 +8409,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.metacritic.com/browse/tv/release-date/new-series/date",
+          "result": "Indice nuove serie recuperato da snapshot molto vecchio; aggiornamento non attestato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -8028,7 +8455,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.netflix.com/",
+          "result": "Pagina ufficiale iscrizione e login; playback non provato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -8065,7 +8499,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (limitazione osservata, non prova di guasto)",
+          "source": "https://pluto.tv/",
+          "result": "Pagina dichiara JS necessario; playback non provato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -8106,7 +8547,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.primevideo.com/",
+          "result": "Catalogo, ricerca e categorie; playback non provato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -8144,7 +8592,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.raiplay.it/",
+          "result": "Catalogo e ricerca RaiPlay; playback non provato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -8183,7 +8638,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.superguidatv.it/ora-in-onda/",
+          "result": "Indice guida TV e categorie; palinsesto live non provato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -8220,7 +8682,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.tivu.tv/",
+          "result": "Guida TV e palinsesto nello snapshot; dati live non attestati."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -8258,7 +8727,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.tvdream.net/",
+          "result": "Indice canali in streaming, legalità dichiarata dal gestore; playback non provato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -8297,7 +8773,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://www.youtube.com/",
+          "result": "Campo di ricerca e link istituzionali, nessun video recuperato; playback non provato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -8338,7 +8821,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.17track.net/",
+          "result": "Portale pubblico documenta tracking corrieri; nessun codice spedizione inviato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -8378,7 +8868,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.aldi.it/",
+          "result": "Offerte, volantini e prodotti consultabili; nessun acquisto."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -8419,7 +8916,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (limitazione osservata, non prova di guasto)",
+          "source": "https://www.amazon.it/",
+          "result": "Protezione anti-bot richiede JS nello snapshot; non prova guasto del sito."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -8459,7 +8963,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://camelcamelcamel.com/",
+          "result": "Endpoint non accessibile allo strumento web."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -8499,7 +9010,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.ebay.it/",
+          "result": "Portale marketplace e accesso; nessun acquisto."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -8542,7 +9060,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: documentazione pubblica del gestore, non prova endpoint/account",
+          "source": "https://www.edenred.it/",
+          "result": "Sito pubblico ufficiale Edenred collega accesso; area beneficiari non verificata."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -8552,7 +9077,7 @@
     {
       "id": "b182",
       "name": "Eurospin",
-      "url": "https://www.eurospin.it/",
+      "url": "https://www.eurospin.com/it-it/",
       "category": "Acquisti, tracking e pagamenti",
       "description": "",
       "tags": [
@@ -8575,14 +9100,29 @@
       "essential": false,
       "emergency": false,
       "last_checked": null,
-      "legacy_urls": [],
+      "legacy_urls": [
+        "https://www.eurospin.it/"
+      ],
       "legacy": {
         "level": "3",
         "status": "standard",
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.eurospin.it/",
+          "result": "Redirect a eurospin.com/it-it, offerte e ricette; nessun acquisto."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "r8: aggiornamento editoriale da fonte pubblica",
+          "source": "https://www.eurospin.it/",
+          "result": "Redirect ufficiale osservato, offerte e ricette recuperate."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -8623,7 +9163,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web inconcludente",
+          "source": "https://www.hagglezon.com/",
+          "result": "Endpoint non accessibile allo strumento web."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -8663,7 +9210,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.interflora.it/",
+          "result": "Catalogo e categorie; nessun acquisto."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -8703,7 +9257,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (limitazione osservata, non prova di guasto)",
+          "source": "https://www.lidl.it/",
+          "result": "Offerte e avviso browser non supportato nello snapshot; nessun acquisto."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -8743,7 +9304,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://parcelsapp.com/",
+          "result": "Portale tracking e selezione lingua italiana; nessun codice spedizione inviato."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -8785,7 +9353,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: documentazione pubblica del gestore, non prova endpoint/account",
+          "source": "https://www.paypal.com/it/home",
+          "result": "Pagina istituzionale italiana PayPal; nessuna operazione o login."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -8824,7 +9399,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: documentazione pubblica del gestore, non prova endpoint/account",
+          "source": "https://www.credit-agricole.it/sicurezza/servizi-di-banca-online",
+          "result": "Fonte istituzionale descrive Nowbanking e sicurezza; nessuna operazione o login."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -8861,7 +9443,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.nexi.it/",
+          "result": "Portale ufficiale Nexi e servizi; nessuna operazione o login."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -8899,7 +9488,14 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web (contenuto/interfaccia, non prova operativa)",
+          "source": "https://www.poste.it/",
+          "result": "Portale Poste con area personale; nessuna operazione o login."
+        }
+      ],
       "admission": {
         "mode": "direct",
         "date": "2026-12-13",
@@ -8972,6 +9568,12 @@
           "method": "consultazione web documentale (snapshot, non test funzionale)",
           "source": "https://openweathermap.org/",
           "result": "Campo ricerca città e sezione previsioni nello snapshot; dati non disponibili per giorno mostrato, mappa in caricamento. Nessuna query collaudata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://openweathermap.org/",
+          "result": "Home orientata alle API ma contiene sezione Weather forecast e campo Search City; conservare con nota, query non provata."
         }
       ],
       "admission": {
@@ -9219,40 +9821,6 @@
       }
     },
     {
-      "id": "b201",
-      "name": "EdenRed4You",
-      "url": "https://edenred4you.it/",
-      "category": "Acquisti, tracking e pagamenti",
-      "description": "Portale di promozioni Edenred, richiede account; non è un servizio low-band.",
-      "tags": [],
-      "weight": "standard",
-      "javascript": "unknown",
-      "type": "official",
-      "status": "unchecked",
-      "risk": false,
-      "role": "primary",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "source": "1.0 recuperato"
-      },
-      "evidence": [
-        {
-          "date": "2026-12-13",
-          "method": "consultazione web documentale",
-          "source": "https://edenred4you.it/",
-          "result": "Redirect a registrazione, area login e privacy policy; nessuna autenticazione."
-        }
-      ],
-      "admission": {
-        "mode": "direct",
-        "date": "2026-12-13",
-        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
-      }
-    },
-    {
       "id": "b202",
       "name": "Europcar",
       "url": "https://www.europcar.com/",
@@ -9491,74 +10059,6 @@
       }
     },
     {
-      "id": "b209",
-      "name": "Telefonino.net – forum",
-      "url": "https://forum.telefonino.net/",
-      "category": "Tecnologia",
-      "description": "Recuperato dalla raccolta originale; funzionalità da verificare.",
-      "tags": [],
-      "weight": "standard",
-      "javascript": "unknown",
-      "type": "unknown",
-      "status": "unchecked",
-      "risk": false,
-      "role": "primary",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "source": "1.0 recuperato"
-      },
-      "evidence": [
-        {
-          "date": "2026-12-13",
-          "method": "consultazione web documentale",
-          "source": "https://forum.telefonino.net/",
-          "result": "Accesso documentale inconcludente; mantenuto per continuità, da ricontrollare."
-        }
-      ],
-      "admission": {
-        "mode": "direct",
-        "date": "2026-12-13",
-        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
-      }
-    },
-    {
-      "id": "b210",
-      "name": "Wired",
-      "url": "https://www.wired.it/",
-      "category": "Tecnologia",
-      "description": "Recuperato dalla raccolta originale; funzionalità da verificare.",
-      "tags": [],
-      "weight": "standard",
-      "javascript": "unknown",
-      "type": "unknown",
-      "status": "unchecked",
-      "risk": false,
-      "role": "primary",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "source": "1.0 recuperato"
-      },
-      "evidence": [
-        {
-          "date": "2026-12-13",
-          "method": "consultazione web documentale, snapshot (non test funzionale)",
-          "source": "https://www.wired.it/",
-          "result": "Home e sezioni editoriali italiane estratte; nessuna misura o test funzionale."
-        }
-      ],
-      "admission": {
-        "mode": "direct",
-        "date": "2026-12-13",
-        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
-      }
-    },
-    {
       "id": "b211",
       "name": "Postal Ninja",
       "url": "https://postal.ninja/",
@@ -9778,45 +10278,6 @@
       }
     },
     {
-      "id": "b218",
-      "name": "Kagi Small Web – scoperta dei blog",
-      "url": "https://kagi.com/smallweb/",
-      "category": "Ricerca – motori e privacy",
-      "description": "Scoperta di contenuti indipendenti e blog; progetto aperto con feed RSS. Non è un motore generalista né una garanzia di pagine leggere.",
-      "tags": [
-        "indieweb",
-        "blog",
-        "rss",
-        "scoperta"
-      ],
-      "weight": "unknown",
-      "javascript": "unknown",
-      "type": "index",
-      "status": "unchecked",
-      "risk": false,
-      "role": "primary",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "source": "curatela-20261213"
-      },
-      "evidence": [
-        {
-          "date": "2026-12-13",
-          "method": "consultazione web documentale",
-          "source": "https://blog.kagi.com/small-web",
-          "result": "Il progetto documenta sito e feed RSS; interfaccia recuperata da kagi.com/smallweb/, peso e JS non misurati."
-        }
-      ],
-      "admission": {
-        "mode": "index",
-        "date": "2026-12-13",
-        "basis": "Indice utile consultabile; destinazioni da verificare separatamente."
-      }
-    },
-    {
       "id": "b219",
       "name": "DICT.org – dizionari testuali",
       "url": "https://www.dict.org/bin/Dict",
@@ -9896,47 +10357,6 @@
         "mode": "direct",
         "date": "2026-12-13",
         "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
-      }
-    },
-    {
-      "id": "b222",
-      "name": "ANSA – elenco feed RSS",
-      "url": "https://www.ansa.it/sito/static/ansa_rss.html",
-      "category": "Notizie e RSS – standard",
-      "description": "Elenco ufficiale dei feed per reader RSS; uso soggetto alle condizioni ANSA, non equivale ad accesso integrale agli articoli. La pagina può presentare richieste di consenso.",
-      "tags": [
-        "rss",
-        "atom",
-        "notizie",
-        "italiane",
-        "feed",
-        "aggregatore"
-      ],
-      "weight": "standard",
-      "javascript": "unknown",
-      "type": "index",
-      "status": "unchecked",
-      "risk": false,
-      "role": "primary",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "source": "curatela-20261213"
-      },
-      "evidence": [
-        {
-          "date": "2026-12-13",
-          "method": "consultazione web documentale",
-          "source": "https://www.ansa.it/sito/static/ansa_rss.html",
-          "result": "Elenco indicizzato e condizioni di uso documentate; pagina con consent wall nello snapshot. Nessun feed testato."
-        }
-      ],
-      "admission": {
-        "mode": "index",
-        "date": "2026-12-13",
-        "basis": "Indice utile consultabile; destinazioni da verificare separatamente."
       }
     },
     {
@@ -10101,52 +10521,6 @@
       }
     },
     {
-      "id": "b229",
-      "name": "Televideo – indice feed RSS",
-      "url": "https://www.televideo.rai.it/televideo/pub/rsslista.jsp",
-      "category": "Notizie e RSS – Lite",
-      "description": "Elenco ufficiale dei feed per ultima ora, Italia, mondo, economia e altre sezioni. Serve un aggregatore; feed da provare.",
-      "tags": [
-        "rss",
-        "rai",
-        "notizie italiane",
-        "economia",
-        "ultimora"
-      ],
-      "weight": "unknown",
-      "javascript": "unknown",
-      "type": "index",
-      "status": "unchecked",
-      "risk": false,
-      "role": "primary",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "source": "2026-12-13-r2"
-      },
-      "evidence": [
-        {
-          "date": "2026-12-13",
-          "method": "consultazione web documentale, snapshot (non test funzionale)",
-          "source": "https://www.televideo.rai.it/televideo/pub/rsslista.jsp",
-          "result": "Indice e sezioni RSS effettivamente estratti; disponibilità dei singoli feed non verificata."
-        },
-        {
-          "date": "2026-12-13",
-          "method": "consultazione web documentale (snapshot, non test funzionale)",
-          "source": "https://www.televideo.rai.it/televideo/pub/rsslista.jsp",
-          "result": "Pagina di indice recuperata, feed non testati."
-        }
-      ],
-      "admission": {
-        "mode": "index",
-        "date": "2026-12-13",
-        "basis": "Indice utile consultabile; destinazioni da verificare separatamente."
-      }
-    },
-    {
       "id": "b231",
       "name": "LibRedirect – indice delle istanze",
       "url": "https://github.com/libredirect/instances",
@@ -10231,6 +10605,1779 @@
         "mode": "direct",
         "date": "2026-12-13",
         "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
+    },
+    {
+      "id": "b233",
+      "name": "SyncMedia",
+      "url": "https://syncmedia.it/",
+      "category": "Tecnologia",
+      "description": "Testata italiana di tecnologia, società e cultura; scelta dell’autore. Accesso diretto da verificare.",
+      "tags": [
+        "tecnologia",
+        "notizie",
+        "italiano"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "independent",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r5"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/11/26/debutta-sync-la-nuova-testata-tech-fondata-da-ex-firme-di-wired-italia_43c6dd9e-5222-48e0-a694-09fbab7cc3a3.html",
+          "result": "ANSA del 26 novembre documenta lancio della testata; apertura del dominio inconcludente. Inserimento esplicitamente autorizzato."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://syncmedia.it/",
+          "result": "Accesso diretto ancora inconcludente; conservare sostituzione richiesta dall’autore."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Servizio destinato all’utilizzo diretto; evidenza documentale, non prova live."
+      }
+    },
+    {
+      "id": "b234",
+      "name": "MYmovies – cinema e serie",
+      "url": "https://www.mymovies.it/",
+      "category": "Intrattenimento",
+      "description": "Schede film e serie in italiano, recensioni e programmazione. Alternativa informativa, non proxy IMDb; sito commerciale con tracking rilevato nello snapshot.",
+      "tags": [
+        "film",
+        "cinema",
+        "serie",
+        "recensioni"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "independent",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r5"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://www.mymovies.it/film/1999/matrix/",
+          "result": "Homepage e scheda film recuperate; iframe Google Tag Manager presente. Nessun benchmark o prova live."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Servizio destinato all’utilizzo diretto; evidenza documentale, non prova live."
+      }
+    },
+    {
+      "id": "b235",
+      "name": "Plain Text Sports – risultati testuali",
+      "url": "https://plaintextsports.com/",
+      "category": "Intrattenimento",
+      "description": "Risultati e calendari sportivi testuali, soprattutto leghe nordamericane e Premier League. Non copre necessariamente la Serie A.",
+      "tags": [
+        "sport",
+        "risultati",
+        "testo",
+        "calendari"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "independent",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r5"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://plaintextsports.com/mlb/2026-08-10/bos-tor",
+          "result": "Da UnScripted: snapshot homepage con risultati/calendari e pagina singola partita recuperata; dati storici, nessuna verifica live/No-JS."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Servizio destinato all’utilizzo diretto; evidenza documentale, non prova live."
+      }
+    },
+    {
+      "id": "b236",
+      "name": "eink.link – directory per e-reader",
+      "url": "https://eink.link/",
+      "category": "Indici, redirector e progetti",
+      "description": "Indice tematico di siti per browser semplici ed e-reader, non garanzia di operatività dei singoli link.",
+      "tags": [
+        "e-reader",
+        "small web",
+        "retro",
+        "directory"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "index",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r5"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://eink.link/",
+          "result": "Directory recuperata con categorie e link; molte voci già presenti, altre da verificare."
+        }
+      ],
+      "admission": {
+        "mode": "index",
+        "date": "2026-12-13",
+        "basis": "Indice consultabile in snapshot; destinazioni non collaudate."
+      }
+    },
+    {
+      "id": "b237",
+      "name": "UnScripted – directory No-JS",
+      "url": "https://alex.envs.net/",
+      "category": "Indici, redirector e progetti",
+      "description": "Raccolta di servizi e frontend orientati al web senza JavaScript. Include riferimenti obsoleti: verificare le destinazioni.",
+      "tags": [
+        "no-js",
+        "directory",
+        "frontend",
+        "small web"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "index",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r5"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://alex.envs.net/",
+          "result": "Indice recuperato con categorie, link diretti e anche Farside dismesso; utile come fonte, non attestazione No-JS."
+        }
+      ],
+      "admission": {
+        "mode": "index",
+        "date": "2026-12-13",
+        "basis": "Indice consultabile in snapshot; destinazioni non collaudate."
+      }
+    },
+    {
+      "id": "b238",
+      "name": "Curlie – directory italiana",
+      "url": "https://curlie.org/it",
+      "category": "Indici, redirector e progetti",
+      "description": "Directory umana multilingue, indice per categorie in italiano. Utile per scoprire siti per argomento, non motore indipendente.",
+      "tags": [
+        "directory",
+        "ricerca",
+        "italiano"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "index",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r5"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://curlie.org/it",
+          "result": "Da UnScripted: recuperate homepage generale e pagina italiana con categorie; apertura singola categoria inconcludente, nessuna garanzia link."
+        }
+      ],
+      "admission": {
+        "mode": "index",
+        "date": "2026-12-13",
+        "basis": "Indice consultabile in snapshot; destinazioni non collaudate."
+      }
+    },
+    {
+      "id": "b239",
+      "name": "e-ink CLUB – giochi per e-reader",
+      "url": "https://e-ink.club/",
+      "category": "Intrattenimento",
+      "description": "Indice di giochi da browser per schermi e-ink, fra cui Sudoku, 2048 e Othello. Interazione e JS da collaudare.",
+      "tags": [
+        "e-reader",
+        "giochi",
+        "sudoku",
+        "2048"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "index",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r5"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://e-ink.club/index.php?gad=play&key=sudoku&pag=m_games",
+          "result": "Da eink.link: indice giochi, pagine Sudoku e 2048 recuperate con controlli e regole; partita non eseguita."
+        }
+      ],
+      "admission": {
+        "mode": "index",
+        "date": "2026-12-13",
+        "basis": "Indice direttamente consultabile; interazione dei giochi non collaudata."
+      }
+    },
+    {
+      "id": "b240",
+      "name": "ifconfig.io – diagnostica connessione",
+      "url": "https://ifconfig.io/",
+      "category": "Tecnologia",
+      "description": "Mostra IP pubblico e informazioni HTTP della connessione; il gestore riceve tali dati. Aprire solo quando serve; non è un test di velocità o anonimato.",
+      "tags": [
+        "ip",
+        "rete",
+        "diagnostica"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "independent",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r5"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://ifconfig.io/",
+          "result": "Da eink.link: pagina recuperata con campi IP, user agent e intestazioni della richiesta; non conservare i valori osservati. Peso/No-JS non misurati."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Servizio diretto di diagnostica HTTP, pagina con contenuti recuperata."
+      }
+    },
+    {
+      "id": "b020",
+      "name": "Wikimore – Wikimedia frontend",
+      "url": "https://wikimore.private.coffee/",
+      "category": "Reader, wiki e archivi",
+      "description": "Frontend alternativo per consultare i progetti Wikimedia. Istanza segnalata funzionante dall’autore; gestore terzo.",
+      "tags": [
+        "e",
+        "fallback",
+        "frontend",
+        "https",
+        "lite",
+        "livello4",
+        "privacy",
+        "reader",
+        "strumenti",
+        "ultra-leggeri",
+        "unknown",
+        "wiki",
+        "wikimedia",
+        "wikimore",
+        "wikipedia",
+        "archivi",
+        "ultra",
+        "leggeri"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "proxy",
+      "status": "unchecked",
+      "risk": true,
+      "role": "fallback",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [
+        "https://wp.dc09.ru/"
+      ],
+      "legacy": {
+        "level": "4",
+        "status": "fallback",
+        "risk": "",
+        "source": "2.0"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://wp.dc09.ru/",
+          "result": "Estrazione web non disponibile; non è prova di guasto. Mantenere fallback fragile, con Wikipedia diretta come alternativa."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "decisione editoriale / segnalazione autore",
+          "source": "https://pypi.org/project/wikimore/",
+          "result": "Autore chiede sostituzione con Wikimore funzionante. Repository inaccessibile; istanze del README PyPI e Private.coffee non collaudabili, una Access Denied. Esclusione prudenziale, mantenere Wikipedia diretta b212; riattivare solo dopo prova."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "prova utente riferita (non riprodotta) e consultazione web inconcludente",
+          "source": "https://wikimore.private.coffee/",
+          "result": "L’autore conferma che funziona; lo strumento web non recupera la pagina. Nessuna prova autonoma di ricerca/articolo, peso o No-JS. Riattivato ID originale e conservato vecchio URL come alias."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://wikimore.private.coffee/",
+          "result": "Accesso documentale ancora inconcludente; resta valida la conferma autonoma dell’autore."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Istanza diretta confermata funzionante dall’autore; test autonomo ancora aperto."
+      }
+    },
+    {
+      "id": "b241",
+      "name": "Wayback Classic",
+      "url": "https://wayback-classic.net/",
+      "category": "Reader, wiki e archivi",
+      "description": "Frontend della Wayback Machine per browser datati; ricerca di pagine archiviate.",
+      "tags": [
+        "archivio",
+        "retrocomputing",
+        "wayback"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "alternative",
+      "status": "unchecked",
+      "risk": true,
+      "role": "fallback",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r6"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "richiesta esplicita autore e consultazione web documentale (non test funzionale)",
+          "source": "https://wayback-classic.net/",
+          "result": "Modulo e descrizione recuperati nello snapshot; ricerca non collaudata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://wayback-classic.net/",
+          "result": "Modulo URL/parole chiave recuperato; gestore dichiara compatibilità con browser vecchi, ricerca non provata."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; servizio diretto previsto, verifica funzionale ancora aperta."
+      }
+    },
+    {
+      "id": "b242",
+      "name": "eTools – metamotore svizzero",
+      "url": "https://www.etools.ch/",
+      "category": "Ricerca – motori e privacy",
+      "description": "Metamotore svizzero che aggrega risultati di più motori; ricerca e filtri.",
+      "tags": [
+        "metaricerca",
+        "svizzera",
+        "motori"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "independent",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r6"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "richiesta esplicita autore e consultazione web documentale (non test funzionale)",
+          "source": "https://www.etools.ch/",
+          "result": "Homepage con modulo e filtri recuperata; ricerca non collaudata, privacy non verificata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://www.etools.ch/",
+          "result": "Modulo e filtri per paese/lingua e link Mobile Search recuperati; risultati non provati."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; servizio diretto previsto, verifica funzionale ancora aperta."
+      }
+    },
+    {
+      "id": "b243",
+      "name": "Dotnom – ricette per ingredienti",
+      "url": "https://dotnom.com/",
+      "category": "Intrattenimento",
+      "description": "Ricerca di ricette a partire dagli ingredienti disponibili, separati da virgola.",
+      "tags": [
+        "ricette",
+        "cucina",
+        "ingredienti"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "independent",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r6"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "richiesta esplicita autore e consultazione web documentale (non test funzionale)",
+          "source": "https://dotnom.com/",
+          "result": "Pagina e collegamenti alle ricette recuperati; ricerca non collaudata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://dotnom.com/",
+          "result": "Home con istruzioni sugli ingredienti e indice All Recipes; ricerca non provata."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; servizio diretto previsto, verifica funzionale ancora aperta."
+      }
+    },
+    {
+      "id": "b244",
+      "name": "CBC Lite",
+      "url": "https://www.cbc.ca/lite/",
+      "category": "Notizie e RSS – Lite",
+      "description": "Versione a basso consumo dati del servizio pubblico canadese CBC, secondo il gestore.",
+      "tags": [
+        "canada",
+        "notizie",
+        "text-only"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r6"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "richiesta esplicita autore e consultazione web documentale (non test funzionale)",
+          "source": "https://cbc.radio-canada.ca/en/your-public-broadcaster/blog/introducing-cbc-lite",
+          "result": "Destinazione non recuperabile dallo strumento; il gestore documenta il servizio. Nessun articolo o peso verificato."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://www.cbc.ca/lite/",
+          "result": "Accesso documentale ancora inconcludente; mantenere inserimento richiesto."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; servizio diretto previsto, verifica funzionale ancora aperta."
+      }
+    },
+    {
+      "id": "b245",
+      "name": "HackerWeb",
+      "url": "https://hackerweb.app/",
+      "category": "Notizie e RSS – Lite",
+      "description": "Interfaccia alternativa per leggere Hacker News; resta disponibile anche il sito ufficiale.",
+      "tags": [
+        "hacker news",
+        "tecnologia",
+        "frontend"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "alternative",
+      "status": "unchecked",
+      "risk": true,
+      "role": "fallback",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r6"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "richiesta esplicita autore e consultazione web documentale (non test funzionale)",
+          "source": "https://github.com/cheeaun/hackerweb",
+          "result": "Recuperata solo pagina About; caricamento feed e commenti non verificato."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://hackerweb.app/",
+          "result": "Pagina About recuperata; feed non verificato, mantenere HN ufficiale."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; servizio diretto previsto, verifica funzionale ancora aperta."
+      }
+    },
+    {
+      "id": "b246",
+      "name": "Skimfeed",
+      "url": "https://skimfeed.com/",
+      "category": "Notizie e RSS – standard",
+      "description": "Aggregatore di titoli tecnologici e di altri argomenti, con più fonti per pagina.",
+      "tags": [
+        "aggregatore",
+        "notizie",
+        "tecnologia"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "independent",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r6"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "richiesta esplicita autore e consultazione web documentale (non test funzionale)",
+          "source": "https://skimfeed.com/",
+          "result": "Snapshot con titoli e fonti recuperato; aggiornamento live e peso non collaudati."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://skimfeed.com/",
+          "result": "Indice con titoli e fonti recuperato; snapshot di quattro mesi, aggiornamento live non provato."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; servizio diretto previsto, verifica funzionale ancora aperta."
+      }
+    },
+    {
+      "id": "b247",
+      "name": "jsfree – directory No-JS",
+      "url": "https://jsfree.btxx.org/",
+      "category": "Indici, redirector e progetti",
+      "description": "Raccolta comunitaria di servizi web orientati all’uso senza JavaScript; verificare separatamente i siti elencati.",
+      "tags": [
+        "directory",
+        "no-js",
+        "accessibilità"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "index",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r6"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "richiesta esplicita autore e consultazione web documentale (non test funzionale)",
+          "source": "https://jsfree.btxx.org/",
+          "result": "Homepage e obiettivi recuperati; navigazione dell’intero indice e destinazioni non collaudate."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "riesame r7: consultazione web documentale (non test funzionale)",
+          "source": "https://jsfree.btxx.org/",
+          "result": "Homepage con obiettivi e contributi recuperata; dichiarazione No-JS della directory non certifica le destinazioni."
+        }
+      ],
+      "admission": {
+        "mode": "index",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; indice utile, verifica funzionale ancora aperta."
+      }
+    },
+    {
+      "id": "b248",
+      "name": "TVmaze – episodi e calendario serie",
+      "url": "https://www.tvmaze.com/",
+      "category": "Intrattenimento",
+      "description": "Calendario episodi e schede delle serie TV; complementare a JustWatch e MYmovies.",
+      "tags": [
+        "serie",
+        "episodi",
+        "calendario"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "independent",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r8"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web documentale, non test funzionale",
+          "source": "https://www.tvmaze.com/shows/82/game-of-thrones",
+          "result": "Homepage e scheda di una serie recuperate; aggiornamento live, peso e JS non misurati."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Contenuti consultabili nello snapshot; utilità complementare e nessun setup richiesto; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b249",
+      "name": "Normattiva – Costituzione e Codici",
+      "url": "https://www.normattiva.it/staticPage/codici",
+      "category": "Reader, wiki e archivi",
+      "description": "Indice istituzionale di Costituzione e codici italiani in versione multivigente; consultazione dei singoli atti da collaudare.",
+      "tags": [
+        "leggi",
+        "codici",
+        "costituzione",
+        "italia"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "index",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r8"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r8: snapshot web documentale, non test funzionale",
+          "source": "https://www.normattiva.it/staticPage/codici",
+          "result": "Indice ufficiale con link ai codici recuperato; apertura Costituzione inconcludente."
+        }
+      ],
+      "admission": {
+        "mode": "index",
+        "date": "2026-12-13",
+        "basis": "Contenuti consultabili nello snapshot; utilità complementare e nessun setup richiesto; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b250",
+      "name": "RetroGateway",
+      "url": "https://www.retrogateway.net/",
+      "category": "Ricerca – motori e privacy",
+      "description": "Ricerca e apertura di URL per browser datati; conversione non collaudata. Proxy pubblico: non inviare dati sensibili.",
+      "tags": [
+        "retrocomputing",
+        "ricerca",
+        "conversione"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "proxy",
+      "status": "unchecked",
+      "risk": true,
+      "role": "fallback",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r9"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r9: richiesta esplicita autore e consultazione web documentale (non test funzionale)",
+          "source": "https://www.retrogateway.net/",
+          "result": "Modulo di ricerca e campo URL recuperati in snapshot di quattro mesi fa; ricerca e conversione non collaudate."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b251",
+      "name": "TrexFind",
+      "url": "https://www.trexfind.com/",
+      "category": "Ricerca – motori e privacy",
+      "description": "Motore di ricerca orientato al web vintage; accesso e ricerca da verificare.",
+      "tags": [
+        "retrocomputing",
+        "ricerca"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "alternative",
+      "status": "unchecked",
+      "risk": true,
+      "role": "fallback",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r9"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r9: richiesta esplicita autore e consultazione web documentale (non test funzionale)",
+          "source": "https://www.trexfind.com/",
+          "result": "Accesso alla home inconcludente; directory indicizzata nel riesame r8, nessuna query provata."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b252",
+      "name": "Plaintext Today",
+      "url": "https://plaintext.today/",
+      "category": "Notizie e RSS – Lite",
+      "description": "Rassegna testuale di notizie con fonti; ultimo snapshot recuperato del 5 aprile 2026, aggiornamento da verificare.",
+      "tags": [
+        "notizie",
+        "rassegna",
+        "rss"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "independent",
+      "status": "unchecked",
+      "risk": true,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r9"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r9: richiesta esplicita autore e consultazione web documentale (non test funzionale)",
+          "source": "https://plaintext.today/",
+          "result": "Edizione del 5 aprile 2026 con riferimenti alle fonti recuperata; nessuna prova di aggiornamento attuale."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b253",
+      "name": "Plainews",
+      "url": "https://www.plainews.com/",
+      "category": "Notizie e RSS – Lite",
+      "description": "Aggregatore internazionale con modalità di lettura testuale; caricamento delle notizie da verificare.",
+      "tags": [
+        "notizie",
+        "aggregatore"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "independent",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r9"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r9: richiesta esplicita autore e consultazione web documentale (non test funzionale)",
+          "source": "https://www.plainews.com/",
+          "result": "Interfaccia recuperata in snapshot di quattro mesi fa; sezioni dinamiche vuote, lettura articolo non provata."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b254",
+      "name": "International Headlines",
+      "url": "https://intlheadlines.com/",
+      "category": "Notizie e RSS – Lite",
+      "description": "Raccolta di titoli internazionali orientata alla lettura testuale; accesso da verificare.",
+      "tags": [
+        "notizie",
+        "titoli",
+        "text-only"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "independent",
+      "status": "unchecked",
+      "risk": true,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r9"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r9: richiesta esplicita autore e consultazione web documentale (non test funzionale)",
+          "source": "https://intlheadlines.com/",
+          "result": "Accesso web inconcludente; funzione descritta nel precedente audit, non collaudata."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b255",
+      "name": "Vahrplan",
+      "url": "https://vahrplan.de/",
+      "category": "Mappe e trasporti – strumenti",
+      "description": "Ricerca di collegamenti del trasporto pubblico; copertura e funzionamento da verificare.",
+      "tags": [
+        "trasporti",
+        "orari",
+        "percorsi"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "unknown",
+      "status": "unchecked",
+      "risk": true,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r9"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r9: richiesta esplicita autore e consultazione web documentale (non test funzionale)",
+          "source": "https://vahrplan.de/",
+          "result": "Accesso web inconcludente; funzione descritta nel precedente audit, nessuna ricerca di itinerario provata."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b256",
+      "name": "WebDave",
+      "url": "https://webdave.app/",
+      "category": "Cloud e produttività",
+      "description": "Strumenti browser per PDF, immagini, file e diagnostica; elaborazione locale dichiarata, contatori aggregati e funzioni di rete.",
+      "tags": [
+        "pdf",
+        "immagini",
+        "strumenti",
+        "local-first"
+      ],
+      "weight": "unknown",
+      "javascript": "required",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r10 – selezione esplicita da archivio autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r10: selezione autore e consultazione documentale pubblica (non test funzionale)",
+          "source": "https://webdave.app/privacy",
+          "result": "Homepage indicizzata; privacy policy dichiara contatori aggregati first-party e funzioni locali WASM/WebGPU, non testate. Accesso diretto inconcludente."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b257",
+      "name": "Lumo – Proton",
+      "url": "https://lumo.proton.me/",
+      "category": "AI",
+      "description": "Assistente IA di Proton; riservatezza dichiarata dal gestore. Richiede JavaScript.",
+      "tags": [
+        "ai",
+        "proton",
+        "privacy"
+      ],
+      "weight": "unknown",
+      "javascript": "required",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r10 – selezione esplicita da archivio autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r10: selezione autore e consultazione documentale pubblica (non test funzionale)",
+          "source": "https://lumo.proton.me/",
+          "result": "Pagina recuperata, dichiara JavaScript obbligatorio; nessun prompt inviato, privacy non verificata autonomamente."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b258",
+      "name": "Eurotopics",
+      "url": "https://www.eurotopics.net/en/",
+      "category": "Notizie e RSS – standard",
+      "description": "Rassegna della stampa europea e confronto delle opinioni, in inglese.",
+      "tags": [
+        "stampa",
+        "europa",
+        "rassegna"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r10 – selezione esplicita da archivio autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r10: selezione autore e consultazione documentale pubblica (non test funzionale)",
+          "source": "https://www.eurotopics.net/en/",
+          "result": "Snapshot del 10 agosto 2026 con rassegne e fonti; freschezza attuale e No-JS non collaudati."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b259",
+      "name": "MLOL – Biblioteche di Romagna",
+      "url": "https://bibliotecheromagna.medialibrary.it/",
+      "category": "Libri / Lettura offline",
+      "description": "Prestito digitale tramite biblioteche aderenti; credenziali e, per alcuni contenuti, lettore dedicato.",
+      "tags": [
+        "ebook",
+        "audiolibri",
+        "giornali",
+        "prestito"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r10 – selezione esplicita da archivio autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r10: selezione autore e consultazione documentale pubblica (non test funzionale)",
+          "source": "https://scoprirete.bibliotecheromagna.it/opac/.do",
+          "result": "Il catalogo ufficiale ScopriRete collega questo portale locale MLOL; accesso diretto inconcludente. Documentazione https://medialibrary.it/solution/library; nessun prestito provato."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b260",
+      "name": "Portale Antenati",
+      "url": "https://antenati.cultura.gov.it/",
+      "category": "Reader, wiki e archivi",
+      "description": "Registri storici digitalizzati degli Archivi di Stato italiani, ricerca genealogica.",
+      "tags": [
+        "archivi",
+        "genealogia",
+        "storia"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r10 – selezione esplicita da archivio autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r10: selezione autore e consultazione documentale pubblica (non test funzionale)",
+          "source": "https://archivi.cultura.gov.it/strumenti-di-ricerca-online/i-portali-tematici/portale-antenati",
+          "result": "Funzionalità documentata dal Ministero della Cultura; endpoint diretto inconcludente, nessuna ricerca nominativa."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b261",
+      "name": "VirusTotal",
+      "url": "https://www.virustotal.com/gui/",
+      "category": "Tecnologia",
+      "description": "Analisi di file e URL sospetti; non inviare file riservati o indirizzi privati.",
+      "tags": [
+        "sicurezza",
+        "malware",
+        "diagnostica"
+      ],
+      "weight": "unknown",
+      "javascript": "required",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [
+        "https://www.virustotal.com/"
+      ],
+      "legacy": {
+        "source": "r10 – selezione esplicita da archivio autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r10: selezione autore e consultazione documentale pubblica (non test funzionale)",
+          "source": "https://www.virustotal.com/gui/",
+          "result": "Redirect ufficiale dal dominio base; pagina richiede JavaScript, nessun invio di file o URL."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b262",
+      "name": "FamilySearch",
+      "url": "https://www.familysearch.org/en/search/",
+      "category": "Reader, wiki e archivi",
+      "description": "Ricerca di registri genealogici; account gratuito, alcuni documenti con restrizioni.",
+      "tags": [
+        "genealogia",
+        "archivi",
+        "famiglia"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [
+        "https://www.familysearch.org/"
+      ],
+      "legacy": {
+        "source": "r10 – selezione esplicita da archivio autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r10: selezione autore e consultazione documentale pubblica (non test funzionale)",
+          "source": "https://www.familysearch.org/en/search/",
+          "result": "Pagina di ricerca indicizzata e account gratuito documentato (https://articles.familysearch.org/hc/en-us/articles/41173396377115-Is-FamilySearch-free-to-use); nessuna ricerca personale o login."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b263",
+      "name": "PressReader",
+      "url": "https://www.pressreader.com/",
+      "category": "Libri / Lettura offline",
+      "description": "Quotidiani e riviste digitali; accesso tramite abbonamento o biblioteca aderente.",
+      "tags": [
+        "giornali",
+        "riviste",
+        "biblioteche"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r10 – selezione esplicita da archivio autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r10: selezione autore e consultazione documentale pubblica (non test funzionale)",
+          "source": "https://libraryguides.itu.int/pressreader/browser",
+          "result": "Guida istituzionale documenta uso via browser; accesso diretto inconcludente, nessuna autenticazione."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b264",
+      "name": "ScopriRete",
+      "url": "https://scoprirete.bibliotecheromagna.it/opac/.do",
+      "category": "Libri / Lettura offline",
+      "description": "Catalogo bibliotecario di Romagna e San Marino; ricerca e servizi con tessera.",
+      "tags": [
+        "biblioteca",
+        "catalogo",
+        "romagna"
+      ],
+      "weight": "unknown",
+      "javascript": "required",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r10 – selezione esplicita da archivio autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r10: selezione autore e consultazione documentale pubblica (non test funzionale)",
+          "source": "https://scoprirete.bibliotecheromagna.it/opac/.do",
+          "result": "Catalogo, login e modulo recuperati; avviso JavaScript non abilitato. Nessuna ricerca o login."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b265",
+      "name": "CheckMyBus",
+      "url": "https://www.checkmybus.it/",
+      "category": "Viaggi, turismo e trasporti",
+      "description": "Confronto di orari, compagnie e prezzi degli autobus a lunga percorrenza.",
+      "tags": [
+        "bus",
+        "pullman",
+        "comparatore"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r10 – selezione esplicita da archivio autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r10: selezione autore e consultazione documentale pubblica (non test funzionale)",
+          "source": "https://www.checkmybus.it/",
+          "result": "Indice di tratte e descrizione del comparatore recuperati; nessuna ricerca o prenotazione."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b266",
+      "name": "FlixBus",
+      "url": "https://www.flixbus.it/",
+      "category": "Viaggi, turismo e trasporti",
+      "description": "Ricerca e prenotazione di autobus a lunga percorrenza in Italia ed Europa.",
+      "tags": [
+        "bus",
+        "pullman",
+        "biglietti"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r10 – selezione esplicita da archivio autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r10: selezione autore e consultazione documentale pubblica (non test funzionale)",
+          "source": "https://www.flixbus.it/",
+          "result": "Navigazione e servizi recuperati; nessuna ricerca o prenotazione."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b267",
+      "name": "Itabus",
+      "url": "https://www.itabus.it/",
+      "category": "Viaggi, turismo e trasporti",
+      "description": "Ricerca e prenotazione di collegamenti in autobus in Italia e all’estero.",
+      "tags": [
+        "bus",
+        "pullman",
+        "biglietti"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r10 – selezione esplicita da archivio autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r10: selezione autore e consultazione documentale pubblica (non test funzionale)",
+          "source": "https://www.itabus.it/",
+          "result": "Navigazione, tratte e servizi recuperati; nessuna ricerca o prenotazione."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b268",
+      "name": "DoveSiamoNelMondo – Farnesina",
+      "url": "https://www.dovesiamonelmondo.it/",
+      "category": "Viaggi, turismo e trasporti",
+      "description": "Registrazione volontaria dei viaggi all’estero presso l’Unità di Crisi.",
+      "tags": [
+        "viaggi",
+        "sicurezza",
+        "farnesina"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r10 – selezione esplicita da archivio autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r10: selezione autore e consultazione documentale pubblica (non test funzionale)",
+          "source": "https://www.dovesiamonelmondo.it/",
+          "result": "Pagina di accesso per privati e organizzazioni recuperata; nessun dato di viaggio inviato."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b269",
+      "name": "Emilia-Romagna Turismo",
+      "url": "https://emiliaromagnaturismo.it/it",
+      "category": "Viaggi, turismo e trasporti",
+      "description": "Portale turistico regionale: itinerari, eventi, località e idee di viaggio.",
+      "tags": [
+        "romagna",
+        "emilia",
+        "eventi"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [
+        "https://emiliaromagnaturismo.it/"
+      ],
+      "legacy": {
+        "source": "r10 – selezione esplicita da archivio autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r10: selezione autore e consultazione documentale pubblica (non test funzionale)",
+          "source": "https://emiliaromagnaturismo.it/it",
+          "result": "Edizione italiana recuperata; homepage generica nello strumento rinviava alla versione inglese. Snapshot storico."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b270",
+      "name": "Visit Romagna",
+      "url": "https://www.visitromagna.it/",
+      "category": "Viaggi, turismo e trasporti",
+      "description": "Portale turistico della Romagna: eventi, itinerari e informazioni territoriali.",
+      "tags": [
+        "romagna",
+        "eventi",
+        "itinerari"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r10 – selezione esplicita da archivio autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r10: selezione autore e consultazione documentale pubblica (non test funzionale)",
+          "source": "https://www.visitromagna.it/",
+          "result": "Homepage rinvia nello snapshot alla versione inglese, contenuti recuperati; percorso /it inconcludente, mantenuto URL originale."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b271",
+      "name": "Adriabus",
+      "url": "https://www.adriabus.eu/",
+      "category": "Viaggi, turismo e trasporti",
+      "description": "Orari, avvisi e servizi del trasporto pubblico di Pesaro e Urbino.",
+      "tags": [
+        "marche",
+        "bus",
+        "orari"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r10 – selezione esplicita da archivio autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r10: selezione autore e consultazione documentale pubblica (non test funzionale)",
+          "source": "https://www.adriabus.eu/",
+          "result": "Avvisi e collegamento alla ricerca orari recuperati; nessuna ricerca effettuata."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b272",
+      "name": "Emilia-Romagna Cultura",
+      "url": "https://www.emiliaromagnacultura.it/",
+      "category": "Reader, wiki e archivi",
+      "description": "Portale regionale di cultura, spettacolo, cinema e patrimonio.",
+      "tags": [
+        "cultura",
+        "emilia",
+        "romagna"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r10 – selezione esplicita da archivio autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r10: selezione autore e consultazione documentale pubblica (non test funzionale)",
+          "source": "https://www.emiliaromagnacultura.it/",
+          "result": "Indice di contenuti culturali recuperato, snapshot agosto 2026."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b273",
+      "name": "Google Alerts",
+      "url": "https://www.google.com/alerts",
+      "category": "Cloud e produttività",
+      "description": "Avvisi sulle nuove pubblicazioni web; account Google per salvarli.",
+      "tags": [
+        "monitoraggio",
+        "notizie",
+        "alert"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r10 – selezione esplicita da archivio autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r10: selezione autore e consultazione documentale pubblica (non test funzionale)",
+          "source": "https://www.google.com/alerts",
+          "result": "Modulo impostazioni e login recuperati; nessun avviso creato."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b274",
+      "name": "San Marino RTV",
+      "url": "https://www.sanmarinortv.sm/",
+      "category": "Notizie e RSS – standard",
+      "description": "Notizie sammarinesi e regionali, articoli e contenuti radiotelevisivi.",
+      "tags": [
+        "san",
+        "marino",
+        "romagna",
+        "notizie"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r10 – selezione esplicita da archivio autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r10: selezione autore e consultazione documentale pubblica (non test funzionale)",
+          "source": "https://www.sanmarinortv.sm/",
+          "result": "Indice di notizie recuperato; snapshot storico, nessuna prova di riproduzione."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
+      }
+    },
+    {
+      "id": "b275",
+      "name": "Feedly",
+      "url": "https://feedly.com/i/",
+      "category": "Notizie e RSS – standard",
+      "description": "Reader RSS commerciale con account; accesso al client web da verificare.",
+      "tags": [
+        "rss",
+        "feed",
+        "aggregatore"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "unchecked",
+      "risk": true,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [
+        "https://feedly.com/"
+      ],
+      "legacy": {
+        "source": "r10 – selezione esplicita da archivio autore"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "r10: selezione autore e consultazione documentale pubblica (non test funzionale)",
+          "source": "https://feedly.com/i/",
+          "result": "Client ha restituito messaggio failed to load; documentazione RSS https://help.feedly.com/article/288-how-to-follow-a-feed-in-your-feedly-account. Non implica cessazione."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Inserimento esplicitamente richiesto dall’autore; verifica funzionale aperta."
       }
     }
   ]

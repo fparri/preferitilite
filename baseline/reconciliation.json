@@ -691,9 +691,9 @@
     "name": "TheOldReader",
     "url": "https://theoldreader.com/",
     "category": "Notizie – Standard",
-    "decision": "maintained",
+    "decision": "archived",
     "target_id": "b134",
-    "reason": "URL mantenuto"
+    "reason": "The Old Reader: rimozione esplicita dell’intero servizio, anche alias /el/."
   },
   {
     "name": "AccuWeather",
@@ -843,9 +843,9 @@
     "name": "EdenRed4You",
     "url": "https://edenred4you.it/",
     "category": "Viaggi / Turismo",
-    "decision": "restored",
+    "decision": "archived",
     "target_id": "b201",
-    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+    "reason": "Edenred4You: rimozione esplicita; mantenuto distinto EdenRed beneficiari b181."
   },
   {
     "name": "Europcar",
@@ -1003,17 +1003,17 @@
     "name": "HDBlog (Forum)",
     "url": "https://forum.telefonino.net/",
     "category": "Tecnologia",
-    "decision": "restored",
+    "decision": "archived",
     "target_id": "b209",
-    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+    "reason": "Forum Telefonino.net: rimozione esplicita."
   },
   {
     "name": "Wired",
     "url": "https://www.wired.it/",
     "category": "Tecnologia",
-    "decision": "restored",
+    "decision": "archived",
     "target_id": "b210",
-    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+    "reason": "Sostituzione editoriale richiesta Wired → SyncMedia; testata distinta, non trasferire stelle."
   },
   {
     "name": "XDA Forum",
@@ -1067,9 +1067,9 @@
     "name": "LibremDB (IMDb Lite)",
     "url": "https://libremdb.iket.me/",
     "category": "Intrattenimento",
-    "decision": "maintained",
+    "decision": "archived",
     "target_id": "b077",
-    "reason": "URL mantenuto"
+    "reason": "Autore segnala guasto; apertura inconcludente, nessuna istanza equivalente verificata. Esclusione prudenziale; IMDb b165 già presente; aggiunta alternativa editoriale MYmovies senza rimappatura stelle."
   },
   {
     "name": "JustWatch",

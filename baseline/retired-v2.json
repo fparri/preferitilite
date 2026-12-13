@@ -526,5 +526,854 @@
     "decision": "archived",
     "target_id": null,
     "reason": "Rimozione esplicitamente richiesta dall’autore; non implica guasto né esclusione generale dei manuali."
+  },
+  {
+    "record": {
+      "id": "b218",
+      "name": "Kagi Small Web – scoperta dei blog",
+      "url": "https://kagi.com/smallweb/",
+      "category": "Ricerca – motori e privacy",
+      "description": "Scoperta di contenuti indipendenti e blog; progetto aperto con feed RSS. Non è un motore generalista né una garanzia di pagine leggere.",
+      "tags": [
+        "indieweb",
+        "blog",
+        "rss",
+        "scoperta"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "index",
+      "status": "retired",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "curatela-20261213"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://blog.kagi.com/small-web",
+          "result": "Il progetto documenta sito e feed RSS; interfaccia recuperata da kagi.com/smallweb/, peso e JS non misurati."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "decisione editoriale / segnalazione autore",
+          "source": "https://kagi.com/smallweb/",
+          "result": "Kagi Small Web: rimozione esplicita."
+        }
+      ],
+      "admission": {
+        "mode": "index",
+        "date": "2026-12-13",
+        "basis": "Indice utile consultabile; destinazioni da verificare separatamente."
+      }
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Kagi Small Web: rimozione esplicita."
+  },
+  {
+    "record": {
+      "id": "b017",
+      "name": "RSS-Bridge – genera feed RSS",
+      "url": "https://rss-bridge.org/bridge01/",
+      "category": "Reader, wiki e archivi",
+      "description": "Strategico per leggere aggiornamenti via RSS invece di visitare ogni sito. Da usare con moderazione sulle istanze pubbliche.",
+      "tags": [
+        "bridge",
+        "bridge01",
+        "e",
+        "feed",
+        "genera",
+        "https",
+        "leggeri",
+        "lite",
+        "livello4",
+        "lowband",
+        "org",
+        "poweruser",
+        "reader",
+        "rss",
+        "selfhost",
+        "strumenti",
+        "twitter",
+        "ultra",
+        "ultra-leggeri",
+        "wiki",
+        "x",
+        "archivi"
+      ],
+      "weight": "lite",
+      "javascript": "unknown",
+      "type": "proxy",
+      "status": "retired",
+      "risk": false,
+      "role": "fallback",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "level": "4",
+        "status": "fallback",
+        "risk": "",
+        "source": "2.0"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://github.com/RSS-Bridge/rss-bridge",
+          "result": "Repository e documentazione del progetto recuperati; non prova dell’istanza pubblica bridge01."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "decisione editoriale / segnalazione autore",
+          "source": "https://rss-bridge.org/bridge01/",
+          "result": "RSS-Bridge: rimozione esplicita di questa istanza."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "RSS-Bridge: rimozione esplicita di questa istanza."
+  },
+  {
+    "record": {
+      "id": "b229",
+      "name": "Televideo – indice feed RSS",
+      "url": "https://www.televideo.rai.it/televideo/pub/rsslista.jsp",
+      "category": "Notizie e RSS – Lite",
+      "description": "Elenco ufficiale dei feed per ultima ora, Italia, mondo, economia e altre sezioni. Serve un aggregatore; feed da provare.",
+      "tags": [
+        "rss",
+        "rai",
+        "notizie italiane",
+        "economia",
+        "ultimora"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "index",
+      "status": "retired",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "2026-12-13-r2"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://www.televideo.rai.it/televideo/pub/rsslista.jsp",
+          "result": "Indice e sezioni RSS effettivamente estratti; disponibilità dei singoli feed non verificata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://www.televideo.rai.it/televideo/pub/rsslista.jsp",
+          "result": "Pagina di indice recuperata, feed non testati."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "decisione editoriale / segnalazione autore",
+          "source": "https://www.televideo.rai.it/televideo/pub/rsslista.jsp",
+          "result": "Televideo RSS: rimozione esplicita; autore segnala rimando a Televideo già presente (b027)."
+        }
+      ],
+      "admission": {
+        "mode": "index",
+        "date": "2026-12-13",
+        "basis": "Indice utile consultabile; destinazioni da verificare separatamente."
+      }
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Televideo RSS: rimozione esplicita; autore segnala rimando a Televideo già presente (b027)."
+  },
+  {
+    "record": {
+      "id": "b036",
+      "name": "LibreTranslate – mirror pubblici",
+      "url": "https://docs.libretranslate.com/community/mirrors/",
+      "category": "Traduzione e lingue",
+      "description": "Lista di istanze pubbliche LibreTranslate: utile quando l’istanza principale non va o richiede chiave API.",
+      "tags": [
+        "alternative",
+        "api",
+        "com",
+        "community",
+        "docs",
+        "fallback",
+        "istanze",
+        "js",
+        "key",
+        "libretranslate",
+        "lista",
+        "lite",
+        "livello4",
+        "mirror",
+        "mirrors",
+        "pubbliche",
+        "pubblici",
+        "traduzione",
+        "e",
+        "lingue"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "index",
+      "status": "retired",
+      "risk": false,
+      "role": "fallback",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "level": "4",
+        "status": "fallback",
+        "risk": "",
+        "source": "2.0"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://docs.libretranslate.com/community/mirrors/",
+          "result": "Pagina mirror consultabile; traduzioni non provate."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "decisione editoriale / segnalazione autore",
+          "source": "https://docs.libretranslate.com/community/mirrors/",
+          "result": "Indice mirror LibreTranslate: rimozione esplicita; mantenuto b037."
+        }
+      ],
+      "admission": {
+        "mode": "index",
+        "date": "2026-12-13",
+        "basis": "Indice utile consultabile; destinazioni da verificare separatamente."
+      }
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Indice mirror LibreTranslate: rimozione esplicita; mantenuto b037."
+  },
+  {
+    "record": {
+      "id": "b134",
+      "name": "TheOldReader",
+      "url": "https://theoldreader.com/",
+      "category": "Notizie e RSS – standard",
+      "description": "",
+      "tags": [
+        "com",
+        "https",
+        "livello3",
+        "notizie",
+        "standard",
+        "theoldreader",
+        "e",
+        "rss"
+      ],
+      "weight": "standard",
+      "javascript": "unknown",
+      "type": "unknown",
+      "status": "retired",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "level": "3",
+        "status": "standard",
+        "risk": "",
+        "source": "2.0"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "decisione editoriale / segnalazione autore",
+          "source": "https://theoldreader.com/",
+          "result": "The Old Reader: rimozione esplicita dell’intero servizio, anche alias /el/."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "The Old Reader: rimozione esplicita dell’intero servizio, anche alias /el/."
+  },
+  {
+    "record": {
+      "id": "b222",
+      "name": "ANSA – elenco feed RSS",
+      "url": "https://www.ansa.it/sito/static/ansa_rss.html",
+      "category": "Notizie e RSS – standard",
+      "description": "Elenco ufficiale dei feed per reader RSS; uso soggetto alle condizioni ANSA, non equivale ad accesso integrale agli articoli. La pagina può presentare richieste di consenso.",
+      "tags": [
+        "rss",
+        "atom",
+        "notizie",
+        "italiane",
+        "feed",
+        "aggregatore"
+      ],
+      "weight": "standard",
+      "javascript": "unknown",
+      "type": "index",
+      "status": "retired",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "curatela-20261213"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://www.ansa.it/sito/static/ansa_rss.html",
+          "result": "Elenco indicizzato e condizioni di uso documentate; pagina con consent wall nello snapshot. Nessun feed testato."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "decisione editoriale / segnalazione autore",
+          "source": "https://www.ansa.it/sito/static/ansa_rss.html",
+          "result": "ANSA RSS: rimozione esplicita; mantenuta ANSA b122."
+        }
+      ],
+      "admission": {
+        "mode": "index",
+        "date": "2026-12-13",
+        "basis": "Indice utile consultabile; destinazioni da verificare separatamente."
+      }
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "ANSA RSS: rimozione esplicita; mantenuta ANSA b122."
+  },
+  {
+    "record": {
+      "id": "b201",
+      "name": "EdenRed4You",
+      "url": "https://edenred4you.it/",
+      "category": "Acquisti, tracking e pagamenti",
+      "description": "Portale di promozioni Edenred, richiede account; non è un servizio low-band.",
+      "tags": [],
+      "weight": "standard",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "retired",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "1.0 recuperato"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://edenred4you.it/",
+          "result": "Redirect a registrazione, area login e privacy policy; nessuna autenticazione."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "decisione editoriale / segnalazione autore",
+          "source": "https://edenred4you.it/",
+          "result": "Edenred4You: rimozione esplicita; mantenuto distinto EdenRed beneficiari b181."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Edenred4You: rimozione esplicita; mantenuto distinto EdenRed beneficiari b181."
+  },
+  {
+    "record": {
+      "id": "b209",
+      "name": "Telefonino.net – forum",
+      "url": "https://forum.telefonino.net/",
+      "category": "Tecnologia",
+      "description": "Recuperato dalla raccolta originale; funzionalità da verificare.",
+      "tags": [],
+      "weight": "standard",
+      "javascript": "unknown",
+      "type": "unknown",
+      "status": "retired",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "1.0 recuperato"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://forum.telefonino.net/",
+          "result": "Accesso documentale inconcludente; mantenuto per continuità, da ricontrollare."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "decisione editoriale / segnalazione autore",
+          "source": "https://forum.telefonino.net/",
+          "result": "Forum Telefonino.net: rimozione esplicita."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Forum Telefonino.net: rimozione esplicita."
+  },
+  {
+    "record": {
+      "id": "b152",
+      "name": "The Man in Seat 61 – guide treni",
+      "url": "https://www.seat61.com/",
+      "category": "Viaggi, turismo e trasporti",
+      "description": "Guida editoriale molto utile per viaggiare in treno in Europa e nel mondo: rotte, consigli, biglietti e alternative all’aereo.",
+      "tags": [
+        "viaggi",
+        "turismo",
+        "e",
+        "trasporti",
+        "the",
+        "man",
+        "in",
+        "seat",
+        "61",
+        "guide",
+        "treni",
+        "www",
+        "seat61",
+        "com",
+        "guida",
+        "editoriale",
+        "molto",
+        "utile",
+        "per",
+        "viaggiare",
+        "treno",
+        "europa",
+        "nel",
+        "mondo",
+        "rotte",
+        "consigli",
+        "biglietti",
+        "alternative",
+        "all",
+        "aereo",
+        "lite",
+        "ok",
+        "unknown",
+        "livello2",
+        "ferrovia"
+      ],
+      "weight": "lite",
+      "javascript": "unknown",
+      "type": "unknown",
+      "status": "retired",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "level": "2",
+        "status": "ok",
+        "risk": "",
+        "source": "2.0"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "decisione editoriale / segnalazione autore",
+          "source": "https://www.seat61.com/",
+          "result": "Seat 61: rimozione esplicita."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Seat 61: rimozione esplicita."
+  },
+  {
+    "record": {
+      "id": "b014",
+      "name": "DuckDuckGo Lite – cerca su Quora",
+      "url": "https://lite.duckduckgo.com/lite/?q=site%3Aquora.com",
+      "category": "Reader, wiki e archivi",
+      "description": "Ricerca Quora senza aprire subito Quora: aggiungi le parole chiave dopo site:quora.com.",
+      "tags": [
+        "3aquora",
+        "cerca",
+        "com",
+        "duckduckgo",
+        "e",
+        "essenziale",
+        "fallback",
+        "https",
+        "leggeri",
+        "lite",
+        "livello1",
+        "lowband",
+        "nojs",
+        "quora",
+        "reader",
+        "ricerca",
+        "search",
+        "site",
+        "site-search",
+        "strumenti",
+        "ultra",
+        "ultra-leggeri",
+        "wiki",
+        "archivi"
+      ],
+      "weight": "lite",
+      "javascript": "none",
+      "type": "official",
+      "status": "retired",
+      "risk": false,
+      "role": "primary",
+      "essential": true,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "level": "1",
+        "status": "ok",
+        "risk": "",
+        "source": "2.0"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-11",
+          "method": "consultazione web documentale",
+          "source": "https://lite.duckduckgo.com/lite/?q=site%3Aquora.com",
+          "result": "Endpoint non accessibile allo strumento web; query non provata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://lite.duckduckgo.com/lite/?q=site%3Aquora.com",
+          "result": "Accesso documentale inconcludente, nessuna prova della query precompilata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "decisione editoriale / segnalazione autore",
+          "source": "https://lite.duckduckgo.com/lite/?q=site%3Aquora.com",
+          "result": "Deduplicazione funzionale: shortcut Quora basato su DDG Lite, riproducibile con site:quora.com; conservati Lite b005 e HTML b004. ID archiviato, nessun trasferimento automatico."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Deduplicazione funzionale: shortcut Quora basato su DDG Lite, riproducibile con site:quora.com; conservati Lite b005 e HTML b004. ID archiviato, nessun trasferimento automatico."
+  },
+  {
+    "record": {
+      "id": "b210",
+      "name": "Wired",
+      "url": "https://www.wired.it/",
+      "category": "Tecnologia",
+      "description": "Recuperato dalla raccolta originale; funzionalità da verificare.",
+      "tags": [],
+      "weight": "standard",
+      "javascript": "unknown",
+      "type": "unknown",
+      "status": "retired",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "1.0 recuperato"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://www.wired.it/",
+          "result": "Home e sezioni editoriali italiane estratte; nessuna misura o test funzionale."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "decisione editoriale / segnalazione autore",
+          "source": "https://syncmedia.it/",
+          "result": "Sostituzione editoriale richiesta Wired → SyncMedia; testata distinta, non trasferire stelle."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
+    },
+    "decision": "archived",
+    "target_id": "b233",
+    "reason": "Sostituzione editoriale richiesta Wired → SyncMedia; testata distinta, non trasferire stelle."
+  },
+  {
+    "record": {
+      "id": "b015",
+      "name": "FrogFind – ricerca per computer vintage",
+      "url": "https://frogfind.superglobalmegacorp.com/",
+      "category": "Reader, wiki e archivi",
+      "description": "Motore/reader per browser vintage, basato su DuckDuckGo; non è un indice indipendente. Conversione da verificare.",
+      "tags": [
+        "browser",
+        "com",
+        "computer",
+        "e",
+        "emergenza",
+        "essenziale",
+        "frogfind",
+        "hardware",
+        "https",
+        "leggeri",
+        "lite",
+        "livello1",
+        "lowband",
+        "nojs",
+        "old",
+        "per",
+        "reader",
+        "ricerca",
+        "search",
+        "strumenti",
+        "superglobalmegacorp",
+        "ultra",
+        "ultra-leggeri",
+        "vintage",
+        "wiki",
+        "archivi"
+      ],
+      "weight": "lite",
+      "javascript": "none",
+      "type": "unknown",
+      "status": "retired",
+      "risk": false,
+      "role": "primary",
+      "essential": true,
+      "emergency": true,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "level": "1",
+        "status": "ok",
+        "risk": "",
+        "source": "2.0"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-11",
+          "method": "consultazione web documentale",
+          "source": "https://frogfind.superglobalmegacorp.com/",
+          "result": "Modulo di ricerca recuperato."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://frogfind.superglobalmegacorp.com/",
+          "result": "Modulo recuperato; dichiara DuckDuckGo come motore sottostante, non è un indice indipendente."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "decisione editoriale / segnalazione autore",
+          "source": "https://frogfind.de/",
+          "result": "Autore segnala guasto. Snapshot del vecchio modulo non attesta ricerca; frogfind.com e ricerca su frogfind.de inconcludenti. Esclusione prudenziale, non cessazione provata. Wiby e DDG Lite già presenti; alternativa retro completa ancora aperta."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Autore segnala guasto. Snapshot del vecchio modulo non attesta ricerca; frogfind.com e ricerca su frogfind.de inconcludenti. Esclusione prudenziale, non cessazione provata. Wiby e DDG Lite già presenti; alternativa retro completa ancora aperta."
+  },
+  {
+    "record": {
+      "id": "b068",
+      "name": "Bluesky – Anartia",
+      "url": "https://anartia.kelinci.net/",
+      "category": "Social – frontend e fallback",
+      "description": "Frontend pubblico Bluesky JavaScript-opzionale. Interessante per lettura leggera, ma resta un’istanza giovane e fragile.",
+      "tags": [
+        "bluesky",
+        "anartia",
+        "kelinci",
+        "net",
+        "social",
+        "frontend",
+        "alternativi",
+        "pubblico",
+        "javascript",
+        "opzionale",
+        "interessante",
+        "per",
+        "lettura",
+        "leggera",
+        "ma",
+        "resta",
+        "un",
+        "istanza",
+        "giovane",
+        "fragile",
+        "atproto",
+        "optional",
+        "nojs",
+        "e",
+        "fallback"
+      ],
+      "weight": "lite",
+      "javascript": "unknown",
+      "type": "alternative",
+      "status": "retired",
+      "risk": true,
+      "role": "fallback",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "level": "4",
+        "status": "fallback",
+        "risk": "fragile",
+        "source": "2.0"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "decisione editoriale / segnalazione autore",
+          "source": "https://github.com/mary-ext/anartia",
+          "result": "Autore segnala guasto; apertura inconcludente. Nessun equivalente pubblico Anartia collaudato. Esclusione prudenziale; Bluesky ufficiale b085 disponibile come riferimento, non alternativa No-JS."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Autore segnala guasto; apertura inconcludente. Nessun equivalente pubblico Anartia collaudato. Esclusione prudenziale; Bluesky ufficiale b085 disponibile come riferimento, non alternativa No-JS."
+  },
+  {
+    "record": {
+      "id": "b077",
+      "name": "LibremDB (IMDb proxy)",
+      "url": "https://libremdb.iket.me/",
+      "category": "Video e media – frontend alternativi",
+      "description": "Frontend IMDb leggero e senza JS, utile per consultazione rapida; resta un proxy pubblico, quindi non sostituisce IMDb ufficiale.",
+      "tags": [
+        "alternativi",
+        "fallback",
+        "frontend",
+        "https",
+        "imdb",
+        "intrattenimento",
+        "libremdb",
+        "libremdb.iket.me",
+        "lite",
+        "livello4",
+        "nojs",
+        "proxy",
+        "video",
+        "e",
+        "media"
+      ],
+      "weight": "lite",
+      "javascript": "none",
+      "type": "alternative",
+      "status": "retired",
+      "risk": true,
+      "role": "fallback",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "level": "4",
+        "status": "fallback",
+        "risk": "fragile",
+        "source": "2.0"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "decisione editoriale / segnalazione autore",
+          "source": "https://github.com/zyachel/libremdb",
+          "result": "Autore segnala guasto; apertura inconcludente, nessuna istanza equivalente verificata. Esclusione prudenziale; IMDb b165 già presente; aggiunta alternativa editoriale MYmovies senza rimappatura stelle."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
+    },
+    "decision": "archived",
+    "target_id": "b234",
+    "reason": "Autore segnala guasto; apertura inconcludente, nessuna istanza equivalente verificata. Esclusione prudenziale; IMDb b165 già presente; aggiunta alternativa editoriale MYmovies senza rimappatura stelle."
   }
 ]

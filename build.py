@@ -1,5 +1,5 @@
 """Build static standalone pages. Python standard library only."""
-import argparse, gzip, hashlib, html, json, re
+import argparse, gzip, hashlib, html, json, re, unicodedata
 from pathlib import Path
 from urllib.parse import urlsplit
 ROOT=Path(__file__).resolve().parent
@@ -68,10 +68,18 @@ def row(r,lite):
     note=f'<br><small class="note">{E(r["description"])}</small>' if r['description'] else ''
     return f'<li{attrs}><a href="{E(r["url"])}">{E(r["name"])}</a> <small class="meta">{E(" · ".join(labels))}</small>{note}</li>'
 
+def alphabetical_key(r):
+    # Locale-independent ordering: casefold, decompose, strip combining marks.
+    name=unicodedata.normalize('NFD',r['name'].casefold())
+    return (''.join(c for c in name if not unicodedata.category(c).startswith('M')),r['id'])
+
+def category_items(data,category):
+    return sorted((r for r in data['items'] if r['category']==category),key=alphabetical_key)
+
 def render(data,lite=False):
     cats=data['categories']; items=data['items']; nav=[]; sections=[]; options=[]
     for i,cat in enumerate(cats):
-        key=f'c{i+1}'; entries=[r for r in items if r['category']==cat];nav.append(f'<a href="#{key}">{E(cat)}</a>'); options.append(f'<option value="{key}">{E(cat)}</option>'); sections.append(f'<section id="{key}"><h2>{E(cat)} <small class="count">({len(entries)})</small></h2><ul>\n'+ '\n'.join(row(r,lite) for r in entries) +'\n</ul><p class="back"><a href="#top">Torna all’indice</a></p></section>')
+        key=f'c{i+1}'; entries=category_items(data,cat);nav.append(f'<a href="#{key}">{E(cat)}</a>'); options.append(f'<option value="{key}">{E(cat)}</option>'); sections.append(f'<section id="{key}"><h2>{E(cat)} <small class="count">({len(entries)})</small></h2><ul>\n'+ '\n'.join(row(r,lite) for r in entries) +'\n</ul><p class="back"><a href="#top">Torna all’indice</a></p></section>')
     name='lite' if lite else 'full'; template=(ROOT/f'templates/{name}.html').read_text(encoding='utf-8')
     values={'NAV':' · '.join(nav),'SECTIONS':'\n'.join(sections),'COUNT':str(len(items)),'OPTIONS':''.join(options),'CSS':(ROOT/'assets/style.css').read_text(encoding='utf-8'),'JS':(ROOT/'assets/app.js').read_text(encoding='utf-8')}
     return re.sub(r'@@([A-Z]+)@@',lambda m:values[m[1]],template)
@@ -79,7 +87,7 @@ def render(data,lite=False):
 def browser_bookmarks(data):
     s=['<!DOCTYPE NETSCAPE-Bookmark-file-1>','<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=UTF-8">','<TITLE>Preferiti Low-Band</TITLE>','<H1>Preferiti Low-Band</H1>','<DL><p>']
     for c in data['categories']:
-        s.extend([f'<DT><H3>{E(c)}</H3>','<DL><p>']);s.extend(f'<DT><A HREF="{E(r["url"])}">{E(r["name"])}</A>' for r in data['items'] if r['category']==c);s.append('</DL><p>')
+        s.extend([f'<DT><H3>{E(c)}</H3>','<DL><p>']);s.extend(f'<DT><A HREF="{E(r["url"])}">{E(r["name"])}</A>' for r in category_items(data,c));s.append('</DL><p>')
     return '\n'.join(s+['</DL><p>',''])
 
 def build(out):

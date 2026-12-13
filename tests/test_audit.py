@@ -31,8 +31,8 @@ class AuditTest(unittest.TestCase):
   with patch.object(c,'addresses') as dns:
    r=a.check('https://public.test/');self.assertEqual(r['result'],'skipped_sensitive_redirect');dns.assert_not_called()
  def test_sensitive_hosts(self):
-  rows=[{'category':'Email','url':'https://www.example.org/'},{'category':'Tecnologia','url':'https://other.example/'}]
-  self.assertEqual(c.sensitive_hosts(rows),{'example.org'})
+  rows=[{'category':'Email','url':'https://www.example.org/','legacy_urls':['https://old-mail.example/']},{'category':'Tecnologia','url':'https://other.example/'}]
+  self.assertEqual(c.sensitive_hosts(rows),{'example.org','old-mail.example'})
   self.assertTrue(c.sensitive({'category':'Acquisti, tracking e pagamenti'}))
  def test_budget_checkpoint(self):
   import tempfile,json
@@ -40,4 +40,25 @@ class AuditTest(unittest.TestCase):
    p=Path(t)/'audit.json';row={'id':'b005','url':'https://example.org/','category':'Ricerca','essential':True,'emergency':False,'risk':False,'evidence':[]}
    with patch.object(c,'load',return_value={'items':[row]}),patch.object(c.sys,'argv',['check_links.py','--output',str(p),'--budget-seconds','1']),patch.object(c.time,'monotonic',side_effect=[0,2]),patch.object(c.Auditor,'check') as check:
     self.assertEqual(c.main(),2);check.assert_not_called()
-   report=json.loads(p.read_text());self.assertEqual(report['stop_reason'],'time_budget');self.assertFalse(report['complete']);self.assertEqual(report['planned'],1);self.assertEqual(report['items'],[])
+   report=json.loads(p.read_text());self.assertEqual(report['stop_reason'],'time_budget');self.assertFalse(report['complete']);self.assertEqual(report['planned'],1);self.assertEqual(report['items'],[]);self.assertEqual(report['next_offset'],0);self.assertFalse(report['scope_complete'])
+
+ def test_batch_resume(self):
+  import tempfile,json
+  rows=[dict(id='b'+str(i),url='https://example.org/'+str(i),category='Ricerca',essential=True,emergency=False,risk=False,evidence=[]) for i in range(5)]
+  # Sensitive exclusions must still occupy their deterministic position.
+  rows[2]['category']='Email'
+  with tempfile.TemporaryDirectory() as t:
+   p=Path(t)/'audit.json'
+   def run(offset,limit):
+    with patch.object(c,'load',return_value={'items':rows}),patch.object(c.sys,'argv',['check_links.py','--output',str(p),'--offset',str(offset),'--limit',str(limit)]),patch.object(c.Auditor,'check',return_value={'result':'http_response','hops':[]}):
+     self.assertEqual(c.main(),0)
+    return json.loads(p.read_text())
+   first=run(0,2);self.assertTrue(first['complete']);self.assertFalse(first['scope_complete']);self.assertEqual(first['next_offset'],2)
+   second=run(first['next_offset'],3);self.assertTrue(second['complete']);self.assertFalse(second['scope_complete']);self.assertIsNone(second['next_offset']);self.assertEqual(second['items'][0]['result'],'skipped_sensitive')
+   self.assertEqual([x['id'] for x in first['items']+second['items']],[r['id'] for r in rows])
+   whole=run(0,5);self.assertTrue(whole['scope_complete']);self.assertIsNone(whole['next_offset'])
+ def test_invalid_batch(self):
+  for args in (['--offset','-1'],['--limit','0'],['--offset','1']):
+   with patch.object(c,'load',return_value={'items':[]}),patch.object(c.sys,'argv',['check_links.py']+args),patch.object(c.Auditor,'check') as check:
+    with self.assertRaises(SystemExit) as exc:c.main()
+    self.assertEqual(exc.exception.code,2);check.assert_not_called()

@@ -16,7 +16,8 @@ def host_key(host):
     return host[4:] if host.startswith('www.') else host
 
 def sensitive_hosts(rows):
-    return {host_key(urlsplit(r['url']).hostname) for r in rows if sensitive(r)}
+    return {host_key(urlsplit(url).hostname) for r in rows if sensitive(r)
+            for url in [r['url'], *r.get('legacy_urls', [])]}
 
 class SensitiveRedirect(ValueError):
     pass
@@ -86,11 +87,13 @@ def write_report(path,report):
     temp.replace(path)
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--scope',choices=['priority','review','all'],default='priority');p.add_argument('--limit',type=int);p.add_argument('--budget-seconds',type=int,default=1500,help='Stop before starting another item after this elapsed time');p.add_argument('--output',type=Path,default=Path('reports/link-audit.json'));a=p.parse_args()
-    if a.budget_seconds<1 or (a.limit is not None and a.limit<0):p.error('Limiti non validi')
-    catalog=load()['items'];selected=select_rows(catalog,a.scope);rows=selected[:a.limit] if a.limit is not None else selected
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--scope',choices=['priority','review','all'],default='priority');p.add_argument('--offset',type=int,default=0,help='Zero-based offset within selected scope');p.add_argument('--limit',type=int,help='Maximum number of selected records in this run');p.add_argument('--budget-seconds',type=int,default=1500,help='Stop before starting another item after this elapsed time');p.add_argument('--output',type=Path,default=Path('reports/link-audit.json'));a=p.parse_args()
+    if a.budget_seconds<1 or a.offset<0 or (a.limit is not None and a.limit<1):p.error('Limiti non validi')
+    catalog=load()['items'];selected=select_rows(catalog,a.scope)
+    if a.offset>len(selected):p.error('Offset oltre le voci selezionate')
+    rows=selected[a.offset:a.offset+a.limit] if a.limit is not None else selected[a.offset:]
     result=[];audit=Auditor(excluded_hosts=sensitive_hosts(catalog));started=time.monotonic()
-    report={'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'catalog_sha256':hashlib.sha256((ROOT/'bookmarks.json').read_bytes()).hexdigest(),'scope':a.scope,'method':'bounded HTTPS GET; HTTP evidence only, not functional or full transfer size','selected':len(selected),'planned':len(rows),'complete':False,'items':result}
+    report={'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'catalog_sha256':hashlib.sha256((ROOT/'bookmarks.json').read_bytes()).hexdigest(),'scope':a.scope,'method':'bounded HTTPS GET; HTTP evidence only, not functional or full transfer size','selected':len(selected),'planned':len(rows),'offset':a.offset,'complete':False,'scope_complete':False,'next_offset':a.offset if a.offset<len(selected) else None,'items':result}
     write_report(a.output,report)
     for r in rows:
         if time.monotonic()-started>=a.budget_seconds:
@@ -98,6 +101,9 @@ def main():
         if sensitive(r):
             entry={'result':'skipped_sensitive','hops':[]}
         else:entry=audit.check(r['url'])
-        result.append({'id':r['id'],'url':r['url'],**entry});write_report(a.output,report);print(r['id'],entry['result'],flush=True)
-    report['complete']=True;write_report(a.output,report);return 0
+        result.append({'id':r['id'],'url':r['url'],**entry})
+        next_index=a.offset+len(result)
+        report['next_offset']=next_index if next_index<len(selected) else None
+        write_report(a.output,report);print(r['id'],entry['result'],flush=True)
+    report['complete']=True;report['scope_complete']=a.offset==0 and len(result)==len(selected);write_report(a.output,report);return 0
 if __name__=='__main__':sys.exit(main())

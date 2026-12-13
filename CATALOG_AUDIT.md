@@ -1,6 +1,247 @@
-# Audit e curatela — 13 dicembre 2026, revisione r4
+# Audit e curatela del catalogo — candidata 3.0 r10, 13 dicembre 2026
 
-## Esito attuale
+## Esito corrente r10
+
+230 → 250 attivi; 20 inserimenti espliciti da selezione numerata dell'autore. Nessuna rimozione o modifica dei 230 record r9; 235 diretti, 15 indici. Nessun nuovo preferito non autorizzato. L'archivio personale originale non è incluso nel repository: importati solo i servizi selezionati, nessun URL privato, metadato personale o favicon. Tutti i 20 hanno evidenza documentale, non test funzionale; peso unknown, JS unknown salvo quattro con dipendenza documentata o tecnica evidente. Mantenute le 21 categorie.
+
+| ID | Servizio e destinazione | Evidenza e limite |
+|---|---|---|
+| b256 | WebDave — https://webdave.app/ | Homepage indicizzata; privacy policy dichiara contatori aggregati first-party e funzioni locali WASM/WebGPU, non testate. Accesso diretto inconcludente. Fonte: https://webdave.app/privacy |
+| b257 | Lumo – Proton — https://lumo.proton.me/ | Pagina recuperata, dichiara JavaScript obbligatorio; nessun prompt inviato, privacy non verificata autonomamente. Fonte: https://lumo.proton.me/ |
+| b258 | Eurotopics — https://www.eurotopics.net/en/ | Snapshot del 10 agosto 2026 con rassegne e fonti; freschezza attuale e No-JS non collaudati. Fonte: https://www.eurotopics.net/en/ |
+| b259 | MLOL – Biblioteche di Romagna — https://bibliotecheromagna.medialibrary.it/ | Il catalogo ufficiale ScopriRete collega questo portale locale MLOL; accesso diretto inconcludente. Documentazione https://medialibrary.it/solution/library; nessun prestito provato. Fonte: https://scoprirete.bibliotecheromagna.it/opac/.do |
+| b260 | Portale Antenati — https://antenati.cultura.gov.it/ | Funzionalità documentata dal Ministero della Cultura; endpoint diretto inconcludente, nessuna ricerca nominativa. Fonte: https://archivi.cultura.gov.it/strumenti-di-ricerca-online/i-portali-tematici/portale-antenati |
+| b261 | VirusTotal — https://www.virustotal.com/gui/ | Redirect ufficiale dal dominio base; pagina richiede JavaScript, nessun invio di file o URL. Fonte: https://www.virustotal.com/gui/ |
+| b262 | FamilySearch — https://www.familysearch.org/en/search/ | Pagina di ricerca indicizzata e account gratuito documentato (https://articles.familysearch.org/hc/en-us/articles/41173396377115-Is-FamilySearch-free-to-use); nessuna ricerca personale o login. Fonte: https://www.familysearch.org/en/search/ |
+| b263 | PressReader — https://www.pressreader.com/ | Guida istituzionale documenta uso via browser; accesso diretto inconcludente, nessuna autenticazione. Fonte: https://libraryguides.itu.int/pressreader/browser |
+| b264 | ScopriRete — https://scoprirete.bibliotecheromagna.it/opac/.do | Catalogo, login e modulo recuperati; avviso JavaScript non abilitato. Nessuna ricerca o login. Fonte: https://scoprirete.bibliotecheromagna.it/opac/.do |
+| b265 | CheckMyBus — https://www.checkmybus.it/ | Indice di tratte e descrizione del comparatore recuperati; nessuna ricerca o prenotazione. Fonte: https://www.checkmybus.it/ |
+| b266 | FlixBus — https://www.flixbus.it/ | Navigazione e servizi recuperati; nessuna ricerca o prenotazione. Fonte: https://www.flixbus.it/ |
+| b267 | Itabus — https://www.itabus.it/ | Navigazione, tratte e servizi recuperati; nessuna ricerca o prenotazione. Fonte: https://www.itabus.it/ |
+| b268 | DoveSiamoNelMondo – Farnesina — https://www.dovesiamonelmondo.it/ | Pagina di accesso per privati e organizzazioni recuperata; nessun dato di viaggio inviato. Fonte: https://www.dovesiamonelmondo.it/ |
+| b269 | Emilia-Romagna Turismo — https://emiliaromagnaturismo.it/it | Edizione italiana recuperata; homepage generica nello strumento rinviava alla versione inglese. Snapshot storico. Fonte: https://emiliaromagnaturismo.it/it |
+| b270 | Visit Romagna — https://www.visitromagna.it/ | Homepage rinvia nello snapshot alla versione inglese, contenuti recuperati; percorso /it inconcludente, mantenuto URL originale. Fonte: https://www.visitromagna.it/ |
+| b271 | Adriabus — https://www.adriabus.eu/ | Avvisi e collegamento alla ricerca orari recuperati; nessuna ricerca effettuata. Fonte: https://www.adriabus.eu/ |
+| b272 | Emilia-Romagna Cultura — https://www.emiliaromagnacultura.it/ | Indice di contenuti culturali recuperato, snapshot agosto 2026. Fonte: https://www.emiliaromagnacultura.it/ |
+| b273 | Google Alerts — https://www.google.com/alerts | Modulo impostazioni e login recuperati; nessun avviso creato. Fonte: https://www.google.com/alerts |
+| b274 | San Marino RTV — https://www.sanmarinortv.sm/ | Indice di notizie recuperato; snapshot storico, nessuna prova di riproduzione. Fonte: https://www.sanmarinortv.sm/ |
+| b275 | Feedly — https://feedly.com/i/ | Client ha restituito messaggio failed to load; documentazione RSS https://help.feedly.com/article/288-how-to-follow-a-feed-in-your-feedly-account. Non implica cessazione. Fonte: https://feedly.com/i/ |
+
+Scelte editoriali: MLOL punta al portale Romagna ufficialmente collegato da ScopriRete, non alla homepage commerciale; non è garanzia di accesso. FamilySearch punta alla ricerca in inglese indicizzata, VirusTotal al redirect /gui/, Feedly al client /i/ (errore di caricamento), Emilia-Romagna Turismo all’edizione /it. Visit Romagna conserva la root. WebDave: distinguere elaborazione locale dichiarata da assenza di telemetria, non garantita (privacy policy menziona contatori). Nessun login, invio file, prompt, dati personali, creazione avvisi o acquisto. Non riclassificare come Lite/No-JS senza prova. Non confondere report r9 e r10.
+
+## Esito storico r9 (non stato corrente)
+
+224 → 230 attivi; sei inserimenti richiesti esplicitamente, zero rimozioni o modifiche ai record preesistenti. 215 diretti e 15 indici; 230 osservazioni individuali (anche inconcludenti), nessuna prova operativa nuova. Esclusi definitivamente salvo riapertura rssrdr e POST Online Media Lite; erano solo candidati, nessun record da archiviare.
+
+| Servizio / ID | Osservazione web | Decisione |
+|---|---|---|
+| RetroGateway b250 | https://www.retrogateway.net/ — modulo di ricerca e URL, snapshot di quattro mesi fa | Inserito; proxy, non inviare dati sensibili; conversione non provata |
+| TrexFind b251 | https://www.trexfind.com/ — recupero inconcludente | Inserito; ricerca da verificare |
+| Plaintext Today b252 | https://plaintext.today/ — edizione 5 aprile 2026 recuperata | Inserito; continuità non attestata |
+| Plainews b253 | https://www.plainews.com/ — interfaccia recuperata, contenuti dinamici non caricati | Inserito; lettura da provare |
+| International Headlines b254 | https://intlheadlines.com/ — recupero inconcludente | Inserito; accesso da verificare |
+| Vahrplan b255 | https://vahrplan.de/ — recupero inconcludente | Inserito; itinerari e copertura da verificare |
+
+Tutti i sei: peso e JS unknown, unchecked, last_checked null. Le decisioni r9 prevalgono sulle valutazioni storiche riportate sotto. `all`/`review` 230, `priority` 11; 47 sensibili esclusi. Non mescolare report r8 e r9.
+
+## Esito storico r8 (non stato corrente)
+
+Baseline r7: 222 attivi, 103 con osservazioni. Riesame dell'intero inventario: lette le evidenze dei 103 già documentati e recuperate nuove osservazioni per tutte le 119 voci rimanenti. Non si tratta di 222 nuove prove live. Nessuna rimozione; 2 ingressi, 5 aggiornamenti URL con ID e alias preservati. Totale 224, 15 indici, 209 diretti. Tutti hanno almeno una osservazione, tutti restano `unchecked` e `last_checked=null`. Nessun login, invio prompt/file, codice spedizione, acquisto, riproduzione o operazione finanziaria effettuati. Gli snapshot possono essere datati. I campi `evidence` contengono le singole fonti e gli esiti, anche inconcludenti; esportazione CSV completa separata. Il checker diretto sulla baseline ha tentato 18 su 222 (tutti errori DNS, budget 45 secondi); il report JSON è consegnato separatamente, legato all'hash r7 e non confondibile con r8.
+
+| Esito del riesame delle 119 voci non documentate | Numero |
+|---|---:|
+| Interfaccia o contenuti recuperati | 54 |
+| Documentazione pubblica del fornitore (non prova account/endpoint) | 22 |
+| Limitazione osservata (JS, anti-bot, browser, ecc.) | 12 |
+| Inconcludente | 31 |
+
+## Cinque URL migliorati
+
+| ID | Destinazione | Evidenza e limite |
+|---|---|---|
+| b034 DeepL | https://www.deepl.com/it/translator | Editor e selettori nella pagina italiana; home precedente aziendale; non provata traduzione |
+| b083 Tuta | https://app.tuta.com/ | Link Browser/Login ufficiale da https://tuta.com/; pagina Login recuperata, nessun accesso |
+| b166 JustWatch | https://www.justwatch.com/it | Indice e provider Italia, home precedente localizzata in tedesco nello snapshot |
+| b182 Eurospin | https://www.eurospin.com/it-it/ | Redirect ufficiale da https://www.eurospin.it/, offerte e ricette |
+| b032 Wikisource | https://it.wikisource.org/wiki/Pagina_principale | Scelta editoriale della lingua italiana; https://it.wikisource.org/wiki/Divina_Commedia contiene indice dell’opera, esportazione non testata |
+
+## Nuove voci selezionate
+
+- b248 **TVmaze** https://www.tvmaze.com/ : calendario di episodi e schede serie, complementare a MYmovies/IMDb (schede generali) e JustWatch (disponibilità streaming). https://www.tvmaze.com/shows/82/game-of-thrones recuperata con informazioni e episodi. Nessuna misura No-JS, peso, privacy o aggiornamento live. Categoria Intrattenimento.
+- b249 **Normattiva – Costituzione e Codici** https://www.normattiva.it/staticPage/codici : indice ufficiale dei testi legislativi multivigenti, lacuna del catalogo informativo. Indice con collegamenti recuperato, apertura del singolo atto Costituzione inconcludente; ammesso come indice consultabile, non certificazione dell'accesso ai testi. Categoria Reader, wiki e archivi. Non aggiunta una seconda homepage duplicata.
+
+## Candidati della r7 e nuove scoperte: esito individuale
+
+| Candidato | Fonte osservata | Decisione / limiti |
+|---|---|---|
+| RetroGateway | https://www.retrogateway.net/ | Modulo e conversione URL documentati; query esplorativa non recuperata, non collaudato. Monitorare. |
+| FrogFind.de | https://frogfind.de/ | Modulo e quote Google/Brave; query non recuperata. Non promuovere solo per la home. |
+| FrogFind.au | https://www.frogfind.au/ | Modulo indicizzato, apertura diretta e query inconcludenti. Candidato nuovo, non promosso. |
+| TrexFind | https://www.trexfind.com/links.php | Directory indicizzata, home non recuperabile; nessuna ricerca testata. |
+| BoingSearch | https://boingsearch.com/ | HTTPS non recuperato; non passare a HTTP. |
+| Plaintext Today | https://plaintext.today/ | Edizione completa del 5 aprile 2026; continuità non attestata. Monitorare. |
+| POST Online Media Lite | https://lite.poandpo.com/ | Indice ed estratti recuperati; articolo campione non accessibile, snapshot vecchio. Monitorare. |
+| BskyViewer | https://bskyviewer.app/ | Accesso inconcludente; non prova cessazione, non sostituto verificato di Anartia. |
+| Skyview | https://skyview.social/ | Titolo, nessun testo; uso per thread, non equivalente completo. |
+| Plainews | https://www.plainews.com/ | Interfaccia e comandi di lettura recuperati, notizie non caricate; non promuovere. |
+| International Headlines | https://intlheadlines.com/ | Accesso inconcludente. |
+| rssrdr | https://rssrdr.com/ | Accesso inconcludente. |
+| Kiwix Online Library | https://browse.library.kiwix.org/ | Blocco Anubis, non aggirato; nessun libro recuperato. |
+| Vahrplan | https://vahrplan.de/ | Accesso inconcludente. |
+| LibremDB | https://github.com/zyachel/libremdb ; https://libremdb.pussthecat.org/ ; https://libremdb.privacydev.net/ | Le due istanze non recuperabili; riscontro secondario del 9 novembre https://conscryption.com/blog/privacy-frontends-29/imdb-without-tracking-a-guide-to-libremdb-5139 ; nessun proxy equivalente dimostrato. |
+| Scribe | https://scribe.rip/ | Il gestore espone avviso Offline, cita blocchi Medium; non inserire. LibMedium già presente, funzione da provare. |
+| Wikisource italiano | https://it.wikisource.org/wiki/Pagina_principale | Integrato mediante sostituzione localizzata b032, non duplicato. |
+| TVmaze | https://www.tvmaze.com/ | Inserito b248 per funzione concreta distinta; vedi sopra. |
+| Normattiva | https://www.normattiva.it/staticPage/codici | Inserito b249 come indice, non come prova di lettura dei singoli atti. |
+
+Restano valide le decisioni r6: Wikimore confermato dall'autore, Wayback Classic, eTools, Dotnom, CBC Lite, HackerWeb, Skimfeed, jsfree ammessi esplicitamente; non rimuovere per assenza di prova locale. Restano aperti HeiGIT Routing, Cycle Travel, SyncMedia e i fallback. Non riproporre servizi esclusi dall'autore. Le pagine delle raccolte e le fonti già documentate nelle revisioni precedenti sono state utilizzate come base; non copiate indiscriminatamente.
+
+## Correzioni qualitative del catalogo
+
+- MeteoAM Rimini, Bluesky, Fosstodon, Pixelfed, WeTransfer, Google Maps e Pluto TV: dichiarazione esplicita di necessità di JS nello snapshot; 1 riclassificazione effettiva (gli altri già required).
+- Arena AI: il gestore espone avvertenza sulla possibile condivisione/pubblicazione delle conversazioni, ora nota visibile. Duck.ai: non equiparare dichiarazioni di privacy a zero trattamento; note e fonte dei termini aggiornate.
+- ANSA: osservata scelta tra profilazione e abbonamento senza consenso; nota, mantenere sito principale come richiesto, non reintrodurre feed escluso. Facebook Mobile e Google Travel: avvisi browser non supportato, non prova guasto globale; mantenere servizi standard. OpenRunner: planner rinvia al login, ammesso dal master. Metacritic: snapshot vecchio, non prova calendario aggiornato.
+- Tutti i link sensibili rimangono diretti/ufficiali, nessun proxy login; il checker ora considera anche gli host degli alias sensibili. Nessun cambio automatico dello stato operativo.
+
+## Audit successivo con dati reali
+
+`priority` 11; `review` e `all` 224, coincidono perché tutte le voci hanno osservazioni; 47 voci di categorie sensibili escluse dal checker, 177 altre prima di eventuali redirect esclusi. Unire i report della stessa versione con `tools/merge_audits.py`; non mescolare r7 e r8. L'intero inventario può essere riesaminato nel CSV, ma nessun servizio è certificato funzionante dal checker. Gate reale GitHub Actions, file/HTTP, verifiche funzionali e browser vintage restano aperti. Il criterio di ammissione non diventa un semplice conteggio di fonti.
+
+---
+
+## Storico delle revisioni precedenti
+
+## Esito storico r7 (non stato corrente)
+
+222 → 222 attivi, 208 diretti e 14 indici; 24 archiviati invariati. 35 record riesaminati con osservazioni individuali (vedi JSON, metodo `riesame r7`), 9 nuovi record con osservazioni: 103/222 (46,4%), 119 senza. Tutti unchecked: nessun test funzionale remoto riuscito. Conservati tutti gli URL e gli ID r6, inclusi gli otto autorizzati. Unica modifica editoriale visibile: SepiaSearch b078, JS necessario perché dichiarato esplicitamente dal client, non misurato. Nessuna nuova voce promossa: i candidati non migliorano con evidenza sufficiente le alternative già presenti. Nessuna rimozione su errore di accesso.
+
+| Ambito | Risultato documentale, non test live |
+|---|---|
+| Prioritari (11) | HN, Marginalia, NPR, Televideo, Gutenberg, Foreca e Old Reddit: pagine recuperate; snapshot per lo più agosto. DuckDuckGo Lite e Wiby: query di esempio inconcludenti; wttr e Viaggiatreno non recuperati. Nessun aggiornamento arbitrario di last_checked. |
+| SepiaSearch | https://sepiasearch.org/ esplicita necessità JS; ricerca video non provata. |
+| HeiGIT / Cycle Travel | https://ask.openrouteservice.org/t/route-sharing-via-url-on-routing-heigit-org/8237 (9 dicembre, condivisione percorsi); https://cycle.travel/map/ e https://cycle.travel/map/help mostrano controlli e documentazione; routing non eseguito. |
+| Transitous | https://transitous.org/ mostra client/API; https://github.com/public-transport/transitous/wiki/Transitous-Widget documenta la ricerca connessioni sul sito; mantenere, funzione non provata. |
+| OpenWeather | https://openweathermap.org/ mostra anche sezione previsioni/campo città, oltre alle API; mantenere, non provata query. |
+| Otto inserimenti r6 | Wayback Classic, eTools, Dotnom, HackerWeb, Skimfeed, jsfree: pagine o informazioni recuperate, non interazione. CBC Lite e Wikimore inconcludenti; prevale conferma dell’autore per Wikimore. |
+| CNN Lite, 68k, SyncMedia | Accesso documentale inconcludente, non prova guasto; mantenuti. |
+| Biblioteche/dizionari/cartografia | Open Library, Wikisource, WordReference, Treccani, BRouter, Mapcarta: pagine recuperate; Standard Ebooks non recuperato; LibreTranslate template non risolto. Nessuna prova ricerca, percorso o download. |
+
+## Ricerca di alternative e nuovi servizi
+
+| Candidato | Decisione e fonte |
+|---|---|
+| RetroGateway | https://www.retrogateway.net/ mostra ricerca e campo URL, basato su FrogFind. Promettente ma nessuna prova della conversione; non inserito. |
+| FrogFind.de / TrexFind / BoingSearch | https://frogfind.de/about.php/?lg=en-us ; https://www.trexfind.com/ ; https://hackaday.com/2025/10/31/theres-nothing-boring-about-web-search-on-retro-amigas/ . Query FrogFind inconcludente, home TrexFind non recuperata, BoingSearch documentato con HTTP: non derogare a HTTPS. |
+| LibremDB | https://github.com/zyachel/libremdb elenca https://libremdb.pussthecat.org/ e https://libremdb.privacydev.net/ ; entrambi non recuperabili, nessuna prova guasto o operatività. |
+| Bluesky | https://skyview.social/ strumento thread, non sostituto generale; https://bskyviewer.app/ documenta visualizzazione profili/post senza account, non testato e privacy non provata. Anartia resta archiviato. |
+| Kiwix online / rssrdr | https://browse.library.kiwix.org/ blocco Anubis, https://rssrdr.com/ accesso inconcludente. Non promossi. |
+| Plaintext Today | https://plaintext.today/ digest recuperato del 5 aprile 2026; archivio non recuperato. About indicizzato recentemente (https://plaintext.today/about), ma aggiornamento live non provato. |
+| Plainews | https://www.plainews.com/ snapshot con sezioni vuote e caricamento; https://www.plainews.com/about documenta aggregazione e sintesi. Non prioritario, no-JS non provato. |
+| POST Lite / International Headlines | https://lite.poandpo.com/ indice recuperato, articolo campione non recuperato; https://intlheadlines.com/ non recuperato. |
+| Wiktionary inglese | https://en.wiktionary.org/wiki/Wiktionary:Main_Page e voce translate recuperate; già raggiungibile da Wiktionary b041, nessun doppione. |
+| Bimba / Vahrplan | https://bimba.app/ richiede app, https://vahrplan.de/ non recuperato; non aggiunti. |
+
+Audit HTTP r6 interrotto dopo 4/11 richieste (b005, b006, b012, b023), tutte errore DNS locale. R7 prova diretta b005 stesso errore. Nessuna inferenza di indisponibilità dei servizi. Rete/CI e collaudo funzionale ancora aperti. Le fonti documentali sono snapshot di date diverse, non benchmark. Non ripetere l’intero audit documentale come sostituto di un collaudo reale.
+
+---
+
+## Storico r6 (non stato corrente)
+
+
+## Esito corrente
+
+214 → 222 attivi: riattivato Wikimore, sette inserimenti richiesti, nessun’altra rimozione. 208 diretti e 14 indici, 24 record archiviati, 94 attivi con osservazioni, 128 senza. Tutti unchecked. Le scelte esplicite dell’autore prevalgono sulla precedente selezione prudenziale; non implicano test autonomi. Ricerca mirata agli otto URL, non audit completo.
+
+| ID | Servizio | Evidenza e limite |
+|---|---|---|
+| b020 | https://wikimore.private.coffee/ | Conferma di funzionamento dell’autore; strumento web inconcludente. Ripristinato ID e mantenuto alias wp.dc09.ru; storico archiviazione conservato nelle evidenze. |
+| b241 | https://wayback-classic.net/ | Modulo e descrizione frontend recuperati; ricerca non collaudata. |
+| b242 | https://www.etools.ch/ | Modulo e filtri recuperati; ricerca non collaudata. |
+| b243 | https://dotnom.com/ | Pagina e collegamenti ricette recuperati; ricerca non collaudata. |
+| b244 | https://www.cbc.ca/lite/ | Accesso inconcludente; fonte del gestore https://cbc.radio-canada.ca/en/your-public-broadcaster/blog/introducing-cbc-lite. |
+| b245 | https://hackerweb.app/ | About recuperato, feed non verificato; https://github.com/cheeaun/hackerweb. HN ufficiale conservato. |
+| b246 | https://skimfeed.com/ | Titoli e fonti recuperati, aggiornamento live non provato. |
+| b247 | https://jsfree.btxx.org/ | Homepage e obiettivi recuperati, elenco completo non verificato; indice e fonte di ricerca. |
+
+Peso e JS di tutti gli otto ignoti; snapshot di mesi diversi, nessuna misura o test interattivo remoto. Scelte di categoria: Dotnom in Intrattenimento (nessuna categoria cucina), HackerWeb/CBC nella sezione notizie Lite come destinazione editoriale non misura di peso, Skimfeed in notizie standard. Nessuna modifica runtime o workflow. Residui: FrogFind, Anartia, LibremDB; verificare anche gli otto richiesti e i gate precedenti. Nessuna altra aggiunta autonoma in questo intervento mirato.
+
+---
+
+## Storico r5 e precedenti (non stato corrente)
+
+Le decisioni su Wikimore e sui sette candidati nelle sezioni sottostanti sono superate dalla richiesta r6; conservate come storico.
+
+### Esito r5
+
+Baseline r4 (221 voci, 24 test PASS riprodotti); applicata la coda normativa r5 dell’autore. 214 attivi = 221 − 15 + 8. 201 servizi diretti, 13 indici, 21 categorie invariate. 25 record archiviati complessivi, 86 attivi con osservazioni (anche inconcludenti), 128 senza; tutti gli attivi `unchecked`. Quattro aggiornamenti URL con ID e alias preservati. La ricerca web è documentale: snapshot di età variabile, motore di ricerca e pagine recuperate non equivalgono a prova HTTP live o prova interattiva. Il DNS locale impedisce le richieste dirette. Nessuna certificazione di peso o No-JS.
+
+## Rendicontazione delle 22 indicazioni dell’autore
+
+| N. | Indicazione | Esito e fonte |
+|---:|---|---|
+| 1 | Kagi Small Web | b218 archiviato, esclusione esplicita. |
+| 2 | FrogFind | b015 archiviato prudenzialmente per segnalazione autore; ricerca sostituto non conclusa. Snapshot vecchio modulo presente ma ricerca non verificata. Vedi sotto. |
+| 3 | RSS-Bridge bridge01 | b017 archiviato, esclusione esplicita. |
+| 4 | DuckDuckGo Lite duplicato | b014 shortcut Quora archiviato; b005 unico host Lite in tutti gli export. b004 HTML distinto mantenuto, dichiarato dal gestore. |
+| 5 | Wikimore | b020 archiviato prudenzialmente, nessuna istanza collaudata; sostituzione ancora aperta. |
+| 6 | Televideo RSS | b229 archiviato come richiesto, b027 solo testo mantenuto. Snapshot RSS contiene anche feed, non dimostra redirect live segnalato. |
+| 7 | LibreTranslate mirror | b036 archiviato; b037 traduttore diretto mantenuto. |
+| 8 | Cycle Travel | b050 ora https://cycle.travel/map, campi percorso nello snapshot; calcolo non testato. |
+| 9 | eink.link | Raccolta esaminata; nuovi b236, b239, b240, duplicati e candidati sotto. |
+| 10 | alex.envs.net | Raccolta esaminata; nuovi b235, b237, b238, duplicati e candidati sotto. |
+| 11 | OpenRouteService | b056 ora https://routing.heigit.org/ (migrazione ufficiale); prova interattiva aperta. |
+| 12 | Alternative Front-Ends | b063 ora https://github.com/ParniDEO/alternative-front-ends-unofficial; indice README recuperato; istanze non testate. |
+| 13 | Anartia | b068 archiviato prudenzialmente; nessun equivalente leggero collaudato. Bluesky ufficiale già presente, JS necessario. |
+| 14 | LibremDB | b077 archiviato prudenzialmente; nessuna istanza collaudata; IMDb resta, aggiunto MYmovies (non proxy). |
+| 15 | The Old Reader | b134 archiviato (catalogo https://theoldreader.com/, autore indicava /el/). |
+| 16 | ANSA RSS | b222 archiviato; b122 ANSA mantenuta. |
+| 17 | Edenred4You | b201 archiviato; b181 EdenRed beneficiari distinto mantenuto. |
+| 18 | Telefonino.net forum | b209 archiviato. |
+| 19 | Wired → SyncMedia | b210 archiviato, nuovo b233 https://syncmedia.it/; nessuna rimappatura stelle fra testate. Accesso diretto inconcludente, lancio documentato. |
+| 20 | Autostrade | b139 ora https://www.autostrade.it/, snapshot redirect /it/home e informazioni di viabilità. |
+| 21 | Seat 61 | b152 archiviato. |
+| 22 | Ordine alfabetico | Implementato in tutti gli export, categorie invariate, NFD/casefold/rimozione segni combinanti/ID spareggio; test e fixture browser PASS. |
+
+Le 9 esclusioni esplicite e Wired sono permanenti salvo richiesta dell'autore. Le 4 archiviazioni prudenziali sono decisioni editoriali reversibili, non dichiarazioni di cessazione; i record e le evidenze restano nel JSON. Il shortcut Quora si riproduce con `site:quora.com` in Lite. Nessun URL visibile di queste voci nei tre export. Alias storici dei soli aggiornamenti equivalenti preservati. Le stelle v3 degli ID archiviati rimangono nel backup; non trasferire quelle di Wired a SyncMedia o quelle di LibremDB a MYmovies. URL legacy non mappati restano nel vecchio backup, come nei cicli precedenti.
+
+## Verifiche mirate e alternative
+
+- **OpenRouteService:** il gestore ha annunciato che i vecchi client sarebbero stati dismessi il 16 novembre 2026: https://heigit.org/changes-in-the-openrouteservice-universe/ ; il forum conferma la sostituzione il 26 novembre: https://ask.openrouteservice.org/t/what-happened-for-sat-view/8193/2 ; annuncio https://ask.openrouteservice.org/t/new-web-client-shutting-down-old-clients/8072 . Il nuovo client è indicato ufficialmente come https://routing.heigit.org/ , accesso diretto in questo strumento inconcludente. Inserimento come migrazione ufficiale e rischio esplicito, non prova del calcolo. Alternative già presenti: BRouter Web per bici/percorsi, FacilMap, cycle.travel; https://www.openstreetmap.org/directions mostra form da/a e richiede JS (OpenStreetMap è già nel catalogo). Non aggiungere duplicato OSM.
+- **FrogFind:** https://frogfind.superglobalmegacorp.com/ restituisce snapshot con modulo, non ricerca live; https://frogfind.com/ e query linux inaccessibili. https://frogfind.de/ restituisce modulo e indicazione di bot/quota, FAQ https://www.frogfind.de/about.php/?lg=en-us descrive fork e conversione HTML, ricerca linux non recuperata. Non promuovere il fork per solo modulo. Wiby e DDG Lite sono già in catalogo, ma non sostituiscono il reader/conversione di siti moderni; ricerca alternativa aperta.
+- **Wikimore:** repository richiesto https://git.private.coffee/privatecoffee/wikimore inaccessibile. Il README riprodotto nella pagina ufficiale https://pypi.org/project/wikimore/ elenca wikimore.private.coffee, wm.bloat.cat, wp.dc09.ru, wikimore.privadency.com, wikimore.blitzw.in. Directory del gestore https://private.coffee/services.html conferma la principale. Tentate aperture di tutte e cinque: quattro inconcludenti, privadency mostra Access Denied/Anubis. Nessuna ricerca o articolo Wikimore verificato; non aggirare blocco. Segnalazione di nuova istanza https://r4fo.com/posts/new-instance-wikimore/ (10 novembre) non basta: anche candidato r4fo non collaudato. https://conscryption.com/blog/privacy-frontends-29/wikipedia-through-a-private-front-end-wikiless-and-wikimore-5138 segnala problemi in novembre (fonte secondaria, non prova attuale). Wikipedia italiana b212 già presente. Conservare possibilità di riattivare b020 dopo verifica di un articolo e ricerca su un'istanza documentata.
+- **Anartia:** https://anartia.kelinci.net/ apertura inconcludente. Repository https://github.com/mary-ext/anartia documenta frontend JS opzionale, non istanze operative. Skylib (https://f-droid.org/it/packages/dev.bg.skylib/) richiede app/istanza, non ammesso. https://tumton.com/ mostra galleria pubblica di contenuti Bluesky, ma profilo campione non recuperato e non è equivalente testuale. https://bskyviewer.app/ inaccessibile; https://bskycheck.com/ mostra statistiche e utenti ma non sostituisce un lettore. https://bsky.app/profile/bsky.app mostra profilo e avviso JS; b085 già presente. Nessun sostituto aggiunto a questa categoria.
+- **LibremDB:** https://libremdb.iket.me/ inaccessibile; https://github.com/zyachel/libremdb descrive proxy IMDb. https://libremdb.pussthecat.org/title/tt0133093 e candidato r4fo non recuperabili; report secondario https://conscryption.com/blog/privacy-frontends-29/imdb-without-tracking-a-guide-to-libremdb-5139 segnala assenza di istanza pienamente operativa il 9 novembre; non prova indisponibilità oggi. MYmovies homepage e scheda film recuperate (vedi nuovi). TMDB apertura inconcludente; TVmaze homepage con palinsesto e serie, non necessario aggiungere un ulteriore catalogo specialistico; nessuna sostituzione proxy attestata.
+- **DuckDuckGo:** https://lite.duckduckgo.com/ snapshot redirect https://lite.duckduckgo.com/lite/ con form; https://html.duckduckgo.com/html/ form distinto. https://duckduckgo.com/duckduckgo-help-pages/privacy/no-tracking distingue due versioni non-JS. Non verificato il submit live. **Televideo:** https://www.televideo.rai.it/televideo/pub/rsslista.jsp snapshot comprende sezione feed; https://www.televideo.rai.it/televideo/pub/solotesto.jsp indice pagine e notizie. Rimozione RSS rispettata indipendentemente dallo snapshot.
+- **SyncMedia:** https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/11/26/debutta-sync-la-nuova-testata-tech-fondata-da-ex-firme-di-wired-italia_43c6dd9e-5222-48e0-a694-09fbab7cc3a3.html documenta debutto 26 novembre; https://engage.it/media-industry/debutta-sync-la-testata-tech-fondata-da-ex-firme-di-wired-italia.aspx conferma. https://syncmedia.it/ apertura inconcludente. Inserimento richiesto espressamente, stato unchecked.
+
+## Nuove voci: motivazione, evidenza e limiti
+
+| ID | Destinazione | Valore e limite |
+|---|---|---|
+| b233 | https://syncmedia.it/ | Sostituzione Wired autorizzata; lancio documentato, accesso non verificato. |
+| b234 | https://www.mymovies.it/ | Alternativa italiana per cinema e serie; homepage e https://www.mymovies.it/film/1999/matrix/ recuperate, contenuti consultabili in snapshot; sito commerciale con tracker rilevato, non proxy privacy né Lite. |
+| b235 | https://plaintextsports.com/ | Da UnScripted: risultati e calendari testuali sport USA e Premier League. Homepage e https://plaintextsports.com/mlb/2026-08-10/bos-tor recuperate; dati storici, non verifica risultati attuali. |
+| b236 | https://eink.link/ | Indice e-reader consultato; complementare agli indici di frontend, non garanzia dei link. |
+| b237 | https://alex.envs.net/ | UnScripted, indice orientato No-JS e utilità; include anche link obsoleti Farside, dichiarato. |
+| b238 | https://curlie.org/it | Da UnScripted: directory curata multilingue; categorie italiane recuperate, singola categoria non recuperata. Indice ammesso, non certifica link. |
+| b239 | https://e-ink.club/ | Da eink.link: indice giochi progettati per e-ink, https://e-ink.club/index.php?gad=play&key=sudoku&pag=m_games e pagina 2048 recuperate; partita/JS non testati. |
+| b240 | https://ifconfig.io/ | Da eink.link: diagnostica connessione e intestazioni, pagina mostra campi effettivi. Il gestore riceve IP e dati HTTP; non conservare valori, non attribuire privacy o anonimato. |
+
+### Selezione dalle due fonti e confronto
+
+**eink.link** (snapshot con categorie Search, Ebooks, News, Weather, Social, Tech, Other): DuckDuckGo Lite, Wiby, Textise, Gutenberg, Standard Ebooks, CNN Lite, 68k.news, Lobsters, Legible News, NPR, Old Reddit, Alterslash, Low-tech Magazine e gdir sono già presenti; non duplicare. FrogFind e CBC Lite: inconcludenti. POST Online Media Lite: homepage recuperata, articolo non recuperato, snapshot datato; non aggiungere. Dotnom: homepage ma ricerca non verificata. HackerWeb: mostra pagina About, feed non recuperato; HN ufficiale già presente. Skimfeed: aggregatore con titoli, sovrapposizione a HN/Lobsters/Brutalist, non prioritario. weather.lunarproject.org, f6oclock e Kindleplay inaccessibili; bustimes UK e weather.maniac USA copertura poco pertinente; istheinternetdown mostra sola risposta storica e duplica diagnostica. e-ink CLUB e ifconfig.io selezionati per funzioni assenti.
+
+**UnScripted** (snapshot categorie Search/Tube/Social/Wiki/RSS/Translate/Music/Pastebin/Misc/Directories): DDG, Mojeek, Marginalia, Wiby, Search My Site, Mwmbl, SearXNG, 4get, Invidious, CloudTube, Redlib, Lobsters, Mozhi, Gdir, wttr e LibRedirect già presenti. Non riproporre Farside, RSS-Bridge escluso, Nitter non verificato, mirror già segnalati. Wayback Classic https://wayback-classic.net/ ha modulo e documentazione, ricerca campione non recuperata: candidato, non sostituisce Wayback già presente. eTools.ch https://www.etools.ch/ modulo presente, ricerca non verificata; non aggiunto. rssrdr.com modulo/config documentato, esempio feed inaccessibile; non aggiunto. SmolFedi inaccessibile. jsfree.btxx.org pagina progetto recuperata ma non ulteriore indice prioritario; pastebin/file host e proxy di contenuti non collaudati, nessuna aggiunta indiscriminata. Selezionati Plain Text Sports e Curlie (funzioni complementari). Le due directory consultate sono anche utili indici autonomi. Non copiare raccolte o codice. Tutte le nuove descrizioni sono originali.
+
+## Gate aperti
+
+Wikimore funzionante, FrogFind conversione/ricerca, alternativa Bluesky e proxy IMDb non chiusi; riaprire solo dopo prova rappresentativa. Nuovo ORS e SyncMedia da provare nel browser reale. Controllo HTTP priority limit 3 inconcludente (DNS); nessuna CI reale. 128 attivi senza osservazioni; 86 con osservazioni non certificano operatività. Nessuna misura No-JS, peso, privacy o accessibilità dei siti. Nessun nuovo progetto da installare, nessun link automaticamente rimosso da singolo errore.
+
+---
+
+## Storico r4 (stato al ciclo precedente; non catalogo corrente)
+
+### Esito r4
 
 Baseline r2: 226 record; r3 solo regola normativa. L’autore ha poi autorizzato gli indici e richiesto di rimuovere Debian Manpages. Riesaminati tutti i 226 record per la funzione dichiarata (nome, URL, descrizione, tipo ed evidenze pregresse), non per funzionamento effettivo. 221 attivi = 226 − 6 + 1, di cui 13 indici e 208 destinati a servizi diretti. 85 con osservazioni documentali (anche inconcludenti), 136 senza. Stato operativo unchecked per tutti. 10 record archiviati complessivi, 4 pregressi e 6 nuovi. Tutti gli ID e gli URL storici sono riconciliati. Il campo admission è distinto da evidence e last_checked. Nessuna prova di No-JS o peso dei siti esterni. Le fonti sono snapshot recuperati il 13 dicembre, anche vecchi di mesi; non costituiscono accessi HTTP live da questa macchina.
 
@@ -12,7 +253,7 @@ Baseline r2: 226 record; r3 solo regola normativa. L’autore ha poi autorizzato
 | b225 | Organic Maps | Richiede app e download delle mappe. |
 | b226 | Dillo | Browser da installare. |
 | b216 | Kiwix – homepage | Lettore da installare; biblioteca online https://library.kiwix.org/ nello snapshot bloccata da Anubis, non dedurre cessazione. |
-| b073 | RSS-Bridge Twitter/X V2 | Guida di configurazione, non viewer né indice di servizi. Resta il bridge web b017. |
+| b073 | RSS-Bridge Twitter/X V2 | Guida di configurazione, non viewer né indice di servizi. Il bridge web b017 rimase in r4; archiviato in r5. |
 | b192 | Wttr Help | Guida alle opzioni, non previsione né indice di servizi. Restano endpoint testo e PNG per Rimini. |
 
 I record interi sono conservati in baseline/retired-v2.json; il nome del file è storico. Lo stato retired qui significa esclusione editoriale, non guasto. Per b192 aggiornato anche il ledger 1.0. Debian Manpages non va riproposto senza riapertura esplicita.
@@ -40,7 +281,7 @@ Gli indici 4get, SearXNG, LibreTranslate, Alternative Front-Ends, Invidious, Red
 
 ## Storico delle evidenze precedenti (r2 e cicli precedenti)
 
-Le sezioni seguenti documentano decisioni al tempo del ciclo indicato; lo stato attivo corrente è quello sopra e nel JSON. In particolare Debian Manpages, Kiwix, Organic Maps, Dillo, guida RSS-Bridge e Wttr Help sono ora archiviati.
+Le sezioni seguenti documentano decisioni al tempo del ciclo indicato; lo stato attivo corrente è quello del riepilogo r5 e del JSON. In particolare Debian Manpages, Kiwix, Organic Maps, Dillo, guida RSS-Bridge e Wttr Help sono ora archiviati.
 
 ## Nuove voci r2 (3)
 

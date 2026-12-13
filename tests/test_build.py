@@ -50,7 +50,7 @@ class BuildTest(unittest.TestCase):
    with self.subTest(change=change):self.assertRaises(ValueError,build.validate,d)
  def test_indices_preserved(self):
   ids={r['id'] for r in self.data['items'] if r['admission']['mode']=='index'}
-  self.assertTrue({'b001','b010','b036','b063','b065','b215','b218','b222','b229','b231'}<=ids)
+  self.assertTrue({'b001','b010','b063','b065','b215','b231','b236','b237','b238'}<=ids)
  def test_archived_not_exported(self):
   import json
   retired=json.loads((build.ROOT/'baseline/retired-v2.json').read_text());urls={r['record']['url'] for r in retired};self.assertIn('https://manpages.debian.org/',urls)
@@ -60,4 +60,66 @@ class BuildTest(unittest.TestCase):
  def test_retired_url_reserved(self):
   import json
   retired=json.loads((build.ROOT/'baseline/retired-v2.json').read_text());d=copy.deepcopy(self.data);d['items'][0]['url']=retired[-1]['record']['url'];self.assertRaises(ValueError,build.validate_retired,d,retired)
+ def test_alphabetical_exports(self):
+  import unicodedata
+  def key(r):return (''.join(c for c in unicodedata.normalize('NFD',r['name'].casefold()) if not unicodedata.category(c).startswith('M')),r['id'])
+  expected=[r['url'] for c in self.data['categories'] for r in sorted((r for r in self.data['items'] if r['category']==c),key=key)]
+  for text in (build.render(self.data),build.render(self.data,True),build.browser_bookmarks(self.data)):
+   self.assertEqual(Parser(text).urls,expected)
+  d=copy.deepcopy(self.data);d['items'].reverse()
+  self.assertEqual(build.render(d),build.render(self.data));self.assertEqual(build.browser_bookmarks(d),build.browser_bookmarks(self.data))
+ def test_accent_case_tiebreak(self):
+  rows=[{'name':'ÉCOLE','id':'b003'},{'name':'ecole','id':'b002'},{'name':'àbc','id':'b004'},{'name':'Zebra','id':'b001'}]
+  self.assertEqual([r['id'] for r in sorted(rows,key=build.alphabetical_key)],['b004','b002','b003','b001'])
+ def test_r5_editorial_decisions(self):
+  active={r['id']:r for r in self.data['items']}
+  self.assertFalse(set(active)&{'b218','b017','b229','b036','b134','b222','b201','b209','b152','b210','b014','b015','b068','b077'})
+  self.assertTrue({'b027','b037','b122','b181','b004','b005','b233'}<=set(active))
+  for i,url in {'b050':'https://cycle.travel/map','b063':'https://github.com/ParniDEO/alternative-front-ends-unofficial','b139':'https://www.autostrade.it/','b056':'https://routing.heigit.org/','b233':'https://syncmedia.it/'}.items():self.assertEqual(active[i]['url'],url)
+  from urllib.parse import urlsplit
+  for text in (build.render(self.data),build.render(self.data,True),build.browser_bookmarks(self.data)):
+   self.assertEqual([u for u in Parser(text).urls if urlsplit(u).hostname=='lite.duckduckgo.com'],['https://lite.duckduckgo.com/'])
+ def test_r5_aliases_and_archive(self):
+  import json
+  active={r['id']:r for r in self.data['items']};retired={e['record']['id']:e for e in json.loads((build.ROOT/'baseline/retired-v2.json').read_text())}
+  for i,url in {'b050':'https://cycle.travel/','b063':'https://github.com/mendel5/alternative-front-ends','b139':'https://www.autostrade.it/it/news','b056':'https://maps.openrouteservice.org/'}.items():self.assertIn(url,active[i]['legacy_urls'])
+  self.assertEqual(retired['b210']['target_id'],'b233');self.assertNotIn(retired['b210']['record']['url'],active['b233']['legacy_urls'])
+  for i in ('b014','b015','b068','b077'):self.assertIn(i,retired)
+ def test_r6_requested_services(self):
+  import json
+  active={r['id']:r for r in self.data['items']}
+  retired={e['record']['id'] for e in json.loads((build.ROOT/'baseline/retired-v2.json').read_text())}
+  expected={'b020':'https://wikimore.private.coffee/','b241':'https://wayback-classic.net/','b242':'https://www.etools.ch/','b243':'https://dotnom.com/','b244':'https://www.cbc.ca/lite/','b245':'https://hackerweb.app/','b246':'https://skimfeed.com/','b247':'https://jsfree.btxx.org/'}
+  self.assertNotIn('b020',retired);self.assertIn('https://wp.dc09.ru/',active['b020']['legacy_urls']);self.assertEqual(active['b247']['admission']['mode'],'index')
+  for i,url in expected.items():
+   self.assertEqual(active[i]['url'],url);self.assertEqual(active[i]['status'],'unchecked');self.assertTrue(active[i]['evidence'])
+  for text in (build.render(self.data),build.render(self.data,True),build.browser_bookmarks(self.data)):
+   urls=Parser(text).urls
+   for url in expected.values():self.assertEqual(urls.count(url),1)
+ def test_r8_evidence_and_updates(self):
+  active={r['id']:r for r in self.data['items']}
+  self.assertTrue(all(r['evidence'] for r in active.values()))
+  for i,url,old in [('b034','https://www.deepl.com/it/translator','https://www.deepl.com/'),('b083','https://app.tuta.com/','https://tuta.com/'),('b166','https://www.justwatch.com/it','https://www.justwatch.com/'),('b182','https://www.eurospin.com/it-it/','https://www.eurospin.it/'),('b032','https://it.wikisource.org/wiki/Pagina_principale','https://wikisource.org/wiki/Main_Page')]:
+   self.assertEqual(active[i]['url'],url);self.assertIn(old,active[i]['legacy_urls'])
+  self.assertEqual(active['b248']['url'],'https://www.tvmaze.com/')
+  self.assertEqual(active['b249']['admission']['mode'],'index')
+  self.assertEqual(active['b044']['javascript'],'required')
+ def test_r9_requested_and_excluded_services(self):
+  from urllib.parse import urlsplit
+  expected={'b250':'https://www.retrogateway.net/','b251':'https://www.trexfind.com/','b252':'https://plaintext.today/','b253':'https://www.plainews.com/','b254':'https://intlheadlines.com/','b255':'https://vahrplan.de/'}
+  active={r['id']:r for r in self.data['items']}
+  for i,url in expected.items():
+   r=active[i];self.assertEqual(r['url'],url);self.assertEqual(r['status'],'unchecked');self.assertIsNone(r['last_checked']);self.assertTrue(r['evidence']);self.assertEqual(r['weight'],'unknown');self.assertEqual(r['javascript'],'unknown')
+  for text in (build.render(self.data),build.render(self.data,True),build.browser_bookmarks(self.data)):
+   urls=Parser(text).urls
+   for url in expected.values():self.assertEqual(urls.count(url),1)
+   self.assertFalse(any((urlsplit(u).hostname or '').removeprefix('www.') in {'rssrdr.com','lite.poandpo.com'} for u in urls))
+ def test_r10_author_selected(self):
+  expected={'b256': 'https://webdave.app/', 'b257': 'https://lumo.proton.me/', 'b258': 'https://www.eurotopics.net/en/', 'b259': 'https://bibliotecheromagna.medialibrary.it/', 'b260': 'https://antenati.cultura.gov.it/', 'b261': 'https://www.virustotal.com/gui/', 'b262': 'https://www.familysearch.org/en/search/', 'b263': 'https://www.pressreader.com/', 'b264': 'https://scoprirete.bibliotecheromagna.it/opac/.do', 'b265': 'https://www.checkmybus.it/', 'b266': 'https://www.flixbus.it/', 'b267': 'https://www.itabus.it/', 'b268': 'https://www.dovesiamonelmondo.it/', 'b269': 'https://emiliaromagnaturismo.it/it', 'b270': 'https://www.visitromagna.it/', 'b271': 'https://www.adriabus.eu/', 'b272': 'https://www.emiliaromagnacultura.it/', 'b273': 'https://www.google.com/alerts', 'b274': 'https://www.sanmarinortv.sm/', 'b275': 'https://feedly.com/i/'}
+  active={r['id']:r for r in self.data['items']}
+  for i,url in expected.items():
+   r=active[i];self.assertEqual(r['url'],url);self.assertEqual(r['status'],'unchecked');self.assertIsNone(r['last_checked']);self.assertTrue(r['evidence']);self.assertEqual(r['weight'],'unknown')
+  for text in (build.render(self.data),build.render(self.data,True),build.browser_bookmarks(self.data)):
+   urls=Parser(text).urls
+   for url in expected.values():self.assertEqual(urls.count(url),1)
 if __name__=='__main__':unittest.main()

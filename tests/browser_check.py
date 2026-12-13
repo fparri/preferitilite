@@ -17,6 +17,8 @@ with sync_playwright() as pw:
  page=browser.new_page(viewport={'width':320,'height':568}); errors=[]; requests=[];page.on('pageerror',lambda e:errors.append(str(e)));page.on('request',lambda r:requests.append(r.url));navigate(page)
  assert page.locator('#controls').is_visible();n=page.locator('#catalog li').count();assert n>0
  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+ original_order=page.locator('#catalog li').evaluate_all('(els)=>els.map(e=>e.id)')
+ page.locator('#q').fill('ricerca');visible_order=page.locator('#catalog li:visible').evaluate_all('(els)=>els.map(e=>e.id)');assert visible_order==[i for i in original_order if i in visible_order];page.locator('#reset').click()
  page.locator('#q').fill('wiby motori');assert page.locator('#catalog li:visible').count()==1
  page.locator('#q').fill('motori wiby');assert page.locator('#catalog li:visible').count()==1
  page.locator('#q').fill('credit agricole');assert page.locator('#catalog li:visible').count()==1
@@ -32,6 +34,10 @@ with sync_playwright() as pw:
  page.locator('#backup').fill(json.dumps({'version':1,'ids':['b074']}));page.locator('#import').click();assert page.locator('#catalog li:visible').count()==3;assert 'ID inattivi conservati: 1' in page.locator('#storage').text_content();page.locator('#export').click();assert 'b074' in json.loads(page.locator('#backup').input_value())['ids']
  (navigate(page) if a.embedded else page.reload());page.locator('summary').click();page.locator('#export').click();assert 'b074' in json.loads(page.locator('#backup').input_value())['ids']
  page.locator('#backup').fill(json.dumps({'version':1,'ids':['b230']}));page.locator('#import').click();page.locator('#export').click();assert 'b230' in json.loads(page.locator('#backup').input_value())['ids'];assert page.locator('#b230').count()==0
+ page.locator('#backup').fill(json.dumps({'version':1,'ids':['b014','b210']}));page.locator('#import').click();page.locator('#export').click();saved=json.loads(page.locator('#backup').input_value())['ids'];assert {'b014','b210'}<=set(saved);assert 'b233' not in saved;assert page.locator('#b014,#b210').count()==0
+ # Restored Wikimore uses the original ID, including old URL migrations.
+ page.locator('#backup').fill(json.dumps({'version':1,'ids':['b020']}));page.locator('#import').click();assert page.locator('#b020').is_visible();assert page.locator('#b020 .star').get_attribute('aria-pressed')=='true'
+ page.locator('#backup').fill(json.dumps({'https://wp.dc09.ru/':1}));page.locator('#import').click();assert page.locator('#b020 .star').get_attribute('aria-pressed')=='true'
  # Import/export must round-trip even for valid inactive IDs of maximum length.
  long_ids=['future-'+str(i).zfill(4)+'-'+'a'*52 for i in range(1100)]
  page.locator('#backup').fill(json.dumps({'version':1,'ids':long_ids}));page.locator('#import').click();assert 'non valido' not in page.locator('#storage').text_content();page.locator('#export').click();large=page.locator('#backup').input_value();assert len(large)>65536
