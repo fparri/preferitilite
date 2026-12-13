@@ -1,38 +1,40 @@
-# Risultati delle verifiche — candidata 13 dicembre 2026
+# Risultati delle verifiche — candidata 13 dicembre 2026 r4
 
-## Ambiente e stato
+## Baseline e ambiente
 
-Python 3.13.5, Node 22.16.0, Chromium 144.0.7559.96 su Linux, Playwright. Sorgente precedente `preferiti-lowband-candidate-20261211-source.zip`; gli originali nella baseline sono immutati. Nessuna run GitHub Actions, repository o release attestati. Build ufficiale esclusivamente in CI. Le verifiche dirette di rete sono bloccate dal DNS; `file://` nel browser bloccato da policy. La fixture usa `page.set_content` e storage simulato, non è prova reale di persistenza locale. HTTP loopback non riprovato (bloccato nel ciclo precedente).
+Sorgente estratto da `preferiti-lowband-candidate-20261213-r2-source.zip`; applicata la revisione normativa r3 con la successiva eccezione degli indici e rimozione Debian Manpages. Originali confrontati byte per byte con `/mnt/data/preferiti.html` e `preferiti2.0.html`, identici. Linux, Python 3.13.5, Node 22.16.0, Chromium 144.0.7559.96, Playwright. Baseline 20 unittest PASS. Nessuna CI reale o release attestata.
 
-## Misure riproducibili
+## Misure della build locale (solo collaudo)
 
-| File | Byte raw | Byte gzip (mtime=0) |
+| File | Raw byte | Gzip (mtime=0) |
 |---|---:|---:|
-| originale 1.0 | 11.185 | 3.153 |
-| originale 2.0 | 179.551 | 21.785 |
-| candidata 11 dicembre completa | 74.332 | 17.101 |
-| candidata 13 dicembre completa | 79.147 | 18.664 |
-| candidata 13 dicembre lite | 53.025 | 11.821 |
-| candidata 13 dicembre export browser | 16.089 | 4.756 |
+| Originale 1.0 | 11.185 | 3.153 |
+| Originale 2.0 | 179.551 | 21.785 |
+| Completo r2 | 81.263 | 19.320 |
+| Completo r4 | 79.799 | 19.000 |
+| Lite r4 | 52.878 | 11.922 |
+| Export browser r4 | 16.043 | 4.722 |
 
-Completo: -55,9% raw rispetto alla 2.0, +6,47% rispetto alla candidata precedente, con 223 vs 213 voci. 77,3 KiB: entro il budget orientativo 60–80 KiB. Gzip non è misura del file locale o dei siti; nessun benchmark hardware. Hash SHA256 delle preview locali (non distribuite):
+221 link, 77,93 KiB completo, circa -55,6% raw rispetto alla 2.0. Nessun benchmark hardware o dei siti. Hash SHA256:
 
-- completa `39d32d680075f746b738495115c68658937b0e57090709b2ef618de94a8ef784`
-- lite `5165936dc83c13237ceef855674fedde05f3606b1afa7490b612132c56be4449`
-- export `113032e69e70b07374f332e237ee6f9a357ade87c50294da64ecc3dc0143c284`
+- completo `4ee692a9b03ccb27bfd707ad4cf3c7e1622724ef28bd5c3ca030893d4111c7d0`
+- lite `d6c60b4d87cee9931b15ed1d0a5d96947ba4d4d3fa185795a53a0189a6055625`
+- export `ce98ac18b12a64432ba10ed376bd1dc87499c725d84ebe89054afb5c9612fb7d`
+- catalogo `a90180fa167632e63dca06bb81545058eecbae0aaaef8f35a6063ddd27bcd36b`
 
-## Esecuzioni
+## Verifiche effettive
 
-- `python -m unittest discover -s tests -v`: **17 PASS** (10 generazione/catalogo, 7 checker). Il primo tentativo del ciclo ha intercettato Lobsters duplicato, poi corretto mantenendo l'ID b157; nessun test indebolito. Nuove regressioni: riserva ID archiviati, XCancel non attivo, selezione review, checkpoint report. Gli otto test originali di build e cinque del checker restano. Riconciliazione integrale dei due HTML originari e parità degli output.
-- `node --check assets/app.js`: PASS. Parsing YAML via PyYAML BaseLoader: PASS, non equivale a validazione/esecuzione GitHub. `python build.py --out /tmp/pref-preview` e seconda generazione, `diff -r`: identiche.
-- `python tests/browser_check.py /tmp/pref-preview --chromium /usr/bin/chromium --embedded`: PASS, 223 link; ricerca multiparola/ordine inverso/accenti, filtri, zero risultati, reset, stelle/ripristino con storage simulato, import/export v3 e legacy, backup malformato, ID XCancel inattivo conservato anche dopo ricarica e nuovo export, No-JS, Lite priva di script, storage negato, migrazione legacy, viewport 320 senza overflow, nessuna richiesta remota osservata.
-- Stesso browser test senza `--embedded`: FAIL per `ERR_BLOCKED_BY_ADMINISTRATOR` su `file://`, non errore dimostrato dell'HTML. Non aggirare policy. HTTP loopback resta gate CI, non riprovato.
-- `python tools/check_links.py --limit 2 ...`: DuckDuckGo e Marginalia, inconclusive DNS. `python tools/check_links.py --scope review --limit 2 ...`: 4get e DuckDuckGo, inconclusive DNS. Report `planned=2`, `complete=true`, non significa successo HTTP. Nessun sito dichiarato guasto per questi risultati. Scope priority 13, review 56, all 223 prima delle esclusioni.
+- `python -m unittest discover -s tests -v`: **24 PASS**, quattro nuovi rispetto a r2: ammissione obbligatoria e coerente (quattro casi negativi), conservazione degli indici, esclusione delle voci archiviate da tutti e tre gli export, blocco riutilizzo URL archiviato. Riconciliazione dei due originali, escaping, URL/ID, parità, export e checker continuano a passare. Nessun test precedente eliminato; copertura URL baseline estesa agli alias degli archiviati.
+- `python build.py`, `python build.py --out /tmp/plb-r4-rebuild`, `diff -r dist /tmp/plb-r4-rebuild`: identici. `node --check assets/app.js`: PASS. YAML dei due workflow parsato con PyYAML BaseLoader: PASS, non validazione o esecuzione CI.
+- `python tests/browser_check.py dist --chromium /usr/bin/chromium --embedded`: PASS, 221 link. Test pregressi su ricerca multiword/accenti, filtri, reset, indice, stelle, import/export, ID inattivi, migrazione, No-JS, nessuna richiesta remota osservata nel test principale, storage negato, backup lungo, Ultra-lite fixture, CSS-less, 320px, font radice 200%, dark/print. Aggiunto controllo che b230 sia conservabile nel backup delle stelle ma assente dal DOM. Fixture incorporata con storage simulato, non prova del file reale né certificazione WCAG.
+- `python tests/browser_check.py dist --chromium /usr/bin/chromium` fallisce su apertura file con `ERR_BLOCKED_BY_ADMINISTRATOR`. HTTP locale già bloccato in r2, non ripetuto r4. Nessuna prova che il file sia difettoso; resta gate CI.
+- `python tools/check_links.py --scope priority --limit 3 --output /tmp/plb-r4-check.json`: selected=13, planned=3, complete=true rispetto al piano limitato; hash uguale al catalogo r4. b005 DDG Lite, b006 Marginalia, b012 Wiby: tutti `inconclusive`, `gaierror [Errno -3] Temporary failure in name resolution`, zero hop HTTP. Nessuna prova di guasto. Scope review 88, all 221 prima delle esclusioni.
+- Riesame strutturale di tutti i 226 record precedenti: 220 conservati, 6 archiviati, 1 nuovo; 4 aggiornamenti URL tra i conservati. 13 indici, 208 voci orientate a servizi diretti. 85 voci con osservazioni documentali (incluse inconcludenti), 136 senza. Tutti gli attivi unchecked: classificazioni Lite/JS non misurate. Fonti e motivazioni in CATALOG_AUDIT.md e JSON.
 
 ## Gate aperti
 
-1. Prima run ufficiale su commit esatto, test reali file/HTTP, download artifact e checksum. Nessuna modifica delle dipendenze/stack del workflow di build; il workflow audit ora offre review e scrive checkpoint progressivi.
-2. Audit tecnico da rete reale e verifiche funzionali manuali. 47 voci con osservazioni documentali, 42 aggiornate/inserite in questo ciclo; non sono 47 servizi verificati operativamente. Tutti i 223 status attivi unchecked. Nessuna prova di No-JS, peso, privacy completa, login o playback dei siti.
-3. Migrazione e persistenza effettiva sul browser dell'autore; accessibilità, dark/print, zoom e tastiera, Firefox/Safari, browser vintage e benchmark hardware non collaudati.
+1. CI reale su commit esatto; file e HTTP locale, artifact e checksum. Nessuna pubblicazione o modifica workflow in r4. Audit priority/review/all da rete reale.
+2. Verifica funzionale delle destinazioni, anche Transitous/OpenWeather, login ufficiali senza accesso autenticato, endpoint di istanze e nuovi servizi; nessuna prova di peso/No-JS effettivi. Gli indici non certificano la disponibilità dei servizi elencati.
+3. Persistenza reale e migrazione tra file sul browser dell'autore; Firefox/Safari, browser vintage, screen reader, tastiera completa, contrasto e benchmark hardware non collaudati.
 
-Pacchetto sorgente soltanto, nessun HTML nuovo distribuito localmente, nessun tag, licenza o repository assegnato. Gli originali sono conservati.
+Consegna solo sorgenti e documentazione; gli HTML ufficiali devono essere prodotti da GitHub Actions. Nessuna licenza, tag o release stabile assegnati.

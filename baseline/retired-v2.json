@@ -236,5 +236,295 @@
     "decision": "archived",
     "target_id": null,
     "reason": "Sospensione dichiarata dal gestore nello snapshot; nessun sostituto equivalente verificato. Rivalutare se riapre."
+  },
+  {
+    "record": {
+      "id": "b073",
+      "name": "RSS-Bridge – bridge Twitter/X V2",
+      "url": "https://rss-bridge.github.io/rss-bridge/Bridge_Specific/TwitterV2.html",
+      "category": "Social – frontend e fallback",
+      "description": "Documentazione del bridge Twitter/X V2; richiede configurazione e dipende da accesso/API X. Non è un viewer pronto.",
+      "tags": [
+        "bridge",
+        "fallback",
+        "feed",
+        "github",
+        "html",
+        "https",
+        "lite",
+        "livello4",
+        "lowband",
+        "poweruser",
+        "rss",
+        "selfhost",
+        "social",
+        "specific",
+        "twitter",
+        "twitterv2",
+        "x",
+        "frontend",
+        "e"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "project",
+      "status": "retired",
+      "risk": true,
+      "role": "fallback",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "level": "4",
+        "status": "fallback",
+        "risk": "",
+        "source": "2.0"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://github.com/RSS-Bridge/rss-bridge/blob/master/docs/10_Bridge_Specific/TwitterV2.md",
+          "result": "Documentazione descrive requisiti API/token per alcuni contenuti; non è un viewer né garanzia di accesso gratuito."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "decisione editoriale / verifica strutturale; non prova di cessazione",
+          "source": "https://rss-bridge.github.io/rss-bridge/Bridge_Specific/TwitterV2.html",
+          "result": "Guida di configurazione di bridge Twitter/X, non un viewer né un indice di servizi pronti."
+        }
+      ]
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Guida di configurazione di bridge Twitter/X, non un viewer né un indice di servizi pronti."
+  },
+  {
+    "record": {
+      "id": "b192",
+      "name": "Wttr – Help",
+      "url": "https://wttr.in/:help",
+      "category": "Meteo",
+      "description": "Formato immagine o pagina di guida documentati dal progetto wttr.in; endpoint non verificato.",
+      "tags": [],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "independent",
+      "status": "retired",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "1.0 recuperato"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://wttr.in/:help",
+          "result": "Guida del servizio estratta con opzioni testo, unità e PNG."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "decisione editoriale / verifica strutturale; non prova di cessazione",
+          "source": "https://wttr.in/:help",
+          "result": "Guida alle opzioni wttr, non previsione né indice di servizi; restano i due endpoint Rimini."
+        }
+      ]
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Guida alle opzioni wttr, non previsione né indice di servizi; restano i due endpoint Rimini."
+  },
+  {
+    "record": {
+      "id": "b216",
+      "name": "Kiwix – preparare letture offline",
+      "url": "https://kiwix.org/en/about/",
+      "category": "Libri / Lettura offline",
+      "description": "Progetto per consultare archivi ZIM offline; occorre scaricare in anticipo gli archivi e usare un lettore compatibile. I download possono essere grandi.",
+      "tags": [
+        "wikipedia",
+        "zim",
+        "offline",
+        "archivi"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "project",
+      "status": "retired",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "nuovo 2026-12-11"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-11",
+          "method": "documentazione progetto",
+          "source": "https://get.kiwix.org/en/solutions/applications/kiwix-reader/",
+          "result": "Lettore ZIM documentato; nessun download o test del lettore."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "decisione editoriale / verifica strutturale; non prova di cessazione",
+          "source": "https://library.kiwix.org/",
+          "result": "Homepage del lettore da installare; biblioteca online candidata ma accesso bloccato da Anubis nello snapshot, nessuna prova di lettura."
+        }
+      ]
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Homepage del lettore da installare; biblioteca online candidata ma accesso bloccato da Anubis nello snapshot, nessuna prova di lettura."
+  },
+  {
+    "record": {
+      "id": "b225",
+      "name": "Organic Maps – mappe offline",
+      "url": "https://organicmaps.app/",
+      "category": "Mappe e trasporti – strumenti",
+      "description": "Progetto di navigazione libera basata su OSM. Richiede installazione e download anticipato delle mappe; non è navigazione web offline.",
+      "tags": [
+        "osm",
+        "foss",
+        "gps",
+        "mappe",
+        "escursioni",
+        "bici",
+        "offline"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "project",
+      "status": "retired",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "curatela-20261213"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://organicmaps.app/",
+          "result": "Il progetto documenta ricerca e navigazione offline, import/export GPX e mappe scaricabili; app non testata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "decisione editoriale / verifica strutturale; non prova di cessazione",
+          "source": "https://organicmaps.app/",
+          "result": "App di navigazione da installare e mappe da scaricare; non servizio web di routing."
+        }
+      ]
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "App di navigazione da installare e mappe da scaricare; non servizio web di routing."
+  },
+  {
+    "record": {
+      "id": "b226",
+      "name": "Dillo – browser per hardware limitato",
+      "url": "https://dillo-browser.org/",
+      "category": "Indici, redirector e progetti",
+      "description": "Progetto di browser grafico libero e compatto per dispositivi modesti. Supporto a file locali e HTTPS dichiarato; richiede installazione, non è un frontend web.",
+      "tags": [
+        "retrocomputing",
+        "foss",
+        "browser",
+        "vintage",
+        "small",
+        "web"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "project",
+      "status": "retired",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "curatela-20261213"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale",
+          "source": "https://dillo-browser.org/",
+          "result": "Pagina ufficiale documenta obiettivi e piattaforme, repository migrato a server proprio; non installato."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "decisione editoriale / verifica strutturale; non prova di cessazione",
+          "source": "https://dillo-browser.org/",
+          "result": "Browser da scaricare e installare; non servizio web direttamente utilizzabile."
+        }
+      ]
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Browser da scaricare e installare; non servizio web direttamente utilizzabile."
+  },
+  {
+    "record": {
+      "id": "b230",
+      "name": "Debian Manpages – manuali Linux",
+      "url": "https://manpages.debian.org/",
+      "category": "Tecnologia",
+      "description": "Manuali dei pacchetti Debian in HTML, ricercabili per comando e versione. Documentazione utile anche senza installare software.",
+      "tags": [
+        "linux",
+        "man",
+        "manuale",
+        "debian",
+        "foss",
+        "documentazione"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "official",
+      "status": "retired",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "2026-12-13-r2"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://manpages.debian.org/",
+          "result": "Indice ufficiale con ricerca e versioni Debian, snapshot 10 agosto 2026; query e peso non misurati."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "decisione editoriale / verifica strutturale; non prova di cessazione",
+          "source": "https://manpages.debian.org/",
+          "result": "Rimozione esplicitamente richiesta dall’autore; non implica guasto né esclusione generale dei manuali."
+        }
+      ]
+    },
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Rimozione esplicitamente richiesta dall’autore; non implica guasto né esclusione generale dei manuali."
   }
 ]

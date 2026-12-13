@@ -1,11 +1,26 @@
 """Opt-in bounded HTTPS audit. No JS, cookies, logins, third-party scanner or catalog edits."""
-import argparse, datetime, http.client, ipaddress, json, socket, ssl, time, sys
+import argparse, datetime, hashlib, http.client, ipaddress, json, socket, ssl, time, sys
 from pathlib import Path
 from urllib.parse import urlsplit, urljoin
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from build import load, valid_url
+from build import ROOT, load, valid_url
 MAX_BODY=65536
 MAX_REDIRECTS=4
+SENSITIVE_CATEGORIES={'Email','HomeBanking','AI','Cloud e produttività','Acquisti, tracking e pagamenti'}
+
+def sensitive(row):
+    return row['category'] in SENSITIVE_CATEGORIES
+
+def host_key(host):
+    host=host.lower().rstrip('.')
+    return host[4:] if host.startswith('www.') else host
+
+def sensitive_hosts(rows):
+    return {host_key(urlsplit(r['url']).hostname) for r in rows if sensitive(r)}
+
+class SensitiveRedirect(ValueError):
+    pass
+
 
 def addresses(host,port):
     info=socket.getaddrinfo(host,port,type=socket.SOCK_STREAM)
@@ -23,10 +38,13 @@ class PinnedHTTPS(http.client.HTTPSConnection):
         except BaseException:raw.close();raise
 
 class Auditor:
-    def __init__(self,timeout=8,delay=1.0): self.timeout=timeout;self.delay=delay;self.last={};self.blocked=set()
+    def __init__(self,timeout=8,delay=1.0,excluded_hosts=()): self.timeout=timeout;self.delay=delay;self.last={};self.blocked=set();self.excluded_hosts=set(excluded_hosts)
     def request(self,url):
         if not valid_url(url) or urlsplit(url).port not in (None,443):raise ValueError('URL/redirect non HTTPS o porta non ammessa')
         u=urlsplit(url); host=u.hostname
+        normalized=host_key(host)
+        if any(normalized==h or normalized.endswith('.'+h) for h in self.excluded_hosts):
+            raise SensitiveRedirect('Host escluso dal controllo automatico')
         if host in self.blocked:raise ValueError("Host ha richiesto pausa: nessun altro tentativo in questo audit")
         ip=addresses(host,443)[0]
         # One request at a time; per-host pacing, no retry after throttling.
@@ -53,6 +71,8 @@ class Auditor:
                     return {'result':result,'hops':hops,'final_url':current}
                 current=urljoin(current,h['location'])
             raise ValueError('Troppi redirect')
+        except SensitiveRedirect as e:
+            return {'result':'skipped_sensitive_redirect','error':str(e),'hops':hops,'final_url':current}
         except (OSError,ValueError,http.client.HTTPException) as e:
             return {'result':'inconclusive','error':type(e).__name__+': '+str(e),'hops':hops,'final_url':current}
 
@@ -66,14 +86,18 @@ def write_report(path,report):
     temp.replace(path)
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--scope',choices=['priority','review','all'],default='priority');p.add_argument('--limit',type=int);p.add_argument('--output',type=Path,default=Path('reports/link-audit.json'));a=p.parse_args();rows=select_rows(load()['items'],a.scope);rows=rows[:max(0,a.limit)] if a.limit is not None else rows
-    result=[];audit=Auditor()
-    report={'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'scope':a.scope,'method':'bounded HTTPS GET; HTTP evidence only, not functional or full transfer size','planned':len(rows),'complete':False,'items':result}
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--scope',choices=['priority','review','all'],default='priority');p.add_argument('--limit',type=int);p.add_argument('--budget-seconds',type=int,default=1500,help='Stop before starting another item after this elapsed time');p.add_argument('--output',type=Path,default=Path('reports/link-audit.json'));a=p.parse_args()
+    if a.budget_seconds<1 or (a.limit is not None and a.limit<0):p.error('Limiti non validi')
+    catalog=load()['items'];selected=select_rows(catalog,a.scope);rows=selected[:a.limit] if a.limit is not None else selected
+    result=[];audit=Auditor(excluded_hosts=sensitive_hosts(catalog));started=time.monotonic()
+    report={'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'catalog_sha256':hashlib.sha256((ROOT/'bookmarks.json').read_bytes()).hexdigest(),'scope':a.scope,'method':'bounded HTTPS GET; HTTP evidence only, not functional or full transfer size','selected':len(selected),'planned':len(rows),'complete':False,'items':result}
     write_report(a.output,report)
     for r in rows:
-        if r['category'] in ('Email','HomeBanking','AI','Cloud e produttività') or 'pagamenti' in r['category']:
+        if time.monotonic()-started>=a.budget_seconds:
+            report['stop_reason']='time_budget';write_report(a.output,report);print('Audit parziale: budget temporale raggiunto',flush=True);return 2
+        if sensitive(r):
             entry={'result':'skipped_sensitive','hops':[]}
         else:entry=audit.check(r['url'])
         result.append({'id':r['id'],'url':r['url'],**entry});write_report(a.output,report);print(r['id'],entry['result'],flush=True)
-    report['complete']=True;write_report(a.output,report)
-if __name__=='__main__':main()
+    report['complete']=True;write_report(a.output,report);return 0
+if __name__=='__main__':sys.exit(main())

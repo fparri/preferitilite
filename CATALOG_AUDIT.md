@@ -1,12 +1,71 @@
-# Audit e curatela del catalogo — 13 dicembre 2026
+# Audit e curatela — 13 dicembre 2026, revisione r4
 
-## Esito e perimetro
+## Esito attuale
 
-I due originali contengono 161 e 190 URL distinti (92 in comune, 259 nell’unione esatta). Il ciclo 11 dicembre ha prodotto 213 voci; questo ciclo ne mantiene 212, aggiunge 11 e archivia XCancel: **223 voci in 21 categorie**. Provenienza: 186 voci 2.0, 21 recuperate dalla 1.0, 5 nuove del ciclo precedente, 11 nuove del presente ciclo. La 1.0 mantiene la riconciliazione 92 esatti, 21 recuperati, 9 equivalenti, 39 archiviati; nella 2.0 quattro record archiviati, tre Farside e XCancel. Nessuna perdita di URL originari senza traccia. `baseline/reconciliation.json`, `baseline/retired-v2.json` e `bookmarks.json` sono i registri verificabili.
+Baseline r2: 226 record; r3 solo regola normativa. L’autore ha poi autorizzato gli indici e richiesto di rimuovere Debian Manpages. Riesaminati tutti i 226 record per la funzione dichiarata (nome, URL, descrizione, tipo ed evidenze pregresse), non per funzionamento effettivo. 221 attivi = 226 − 6 + 1, di cui 13 indici e 208 destinati a servizi diretti. 85 con osservazioni documentali (anche inconcludenti), 136 senza. Stato operativo unchecked per tutti. 10 record archiviati complessivi, 4 pregressi e 6 nuovi. Tutti gli ID e gli URL storici sono riconciliati. Il campo admission è distinto da evidence e last_checked. Nessuna prova di No-JS o peso dei siti esterni. Le fonti sono snapshot recuperati il 13 dicembre, anche vecchi di mesi; non costituiscono accessi HTTP live da questa macchina.
 
-**Metodo:** confronto integrale di dati/URL/ID e classificazioni, ricerca pubblica mirata su motori indipendenti, small web, fonti RSS italiane, lettura offline, browser vintage, trasporti, frontend e candidati già proposti. Fonti ufficiali e documentali, comunità e directory soltanto per scoperta. 42 voci attive hanno ricevuto osservazioni nuove (11 nuove e 31 preesistenti), 47 voci attive hanno almeno un'evidenza cumulativa; altre 176 non hanno ancora osservazioni documentali registrate. Quattro richieste dirette in questo ciclo bloccate da DNS. Gli snapshot possono essere datati, quindi nessuna certificazione di operatività, JS o traffico. Tutti i 223 status attivi sono unchecked. 50 Lite, 156 Standard, 17 peso ignoto; 23 No-JS, 93 JS richiesto, 107 JS ignoto, stime editoriali/storiche. 13 prioritari, 19 rischio/fragile. La ricerca non si misura dal numero di aggiunte.
+### Archiviazioni r4
 
-## Nuove voci del 13 dicembre (11)
+| ID | Voce | Motivo |
+|---|---|---|
+| b230 | Debian Manpages | Rimozione esplicita dell’autore; non è un giudizio di qualità. |
+| b225 | Organic Maps | Richiede app e download delle mappe. |
+| b226 | Dillo | Browser da installare. |
+| b216 | Kiwix – homepage | Lettore da installare; biblioteca online https://library.kiwix.org/ nello snapshot bloccata da Anubis, non dedurre cessazione. |
+| b073 | RSS-Bridge Twitter/X V2 | Guida di configurazione, non viewer né indice di servizi. Resta il bridge web b017. |
+| b192 | Wttr Help | Guida alle opzioni, non previsione né indice di servizi. Restano endpoint testo e PNG per Rimini. |
+
+I record interi sono conservati in baseline/retired-v2.json; il nome del file è storico. Lo stato retired qui significa esclusione editoriale, non guasto. Per b192 aggiornato anche il ledger 1.0. Debian Manpages non va riproposto senza riapertura esplicita.
+
+### Quattro aggiornamenti di endpoint (ID preservati, URL precedenti come alias)
+
+| Voce | Destinazione / evidenza | Limiti |
+|---|---|---|
+| Piped b066 | https://github.com/TeamPiped/documentation/blob/main/content/docs/public-instances/index.md — wiki https://github.com/TeamPiped/Piped/wiki/Instances rinvia a questa lista | Indice di API, non frontend; il progetto raccomanda https://piped.video/ (pagina JS-only nello snapshot), riproduzione non collaudata. |
+| FreshRSS b125 | https://freshrss.org/cloud-providers.html — elenco ufficiale di istanze e hosting | https://rss.cheredeprince.net/ e https://freshrss.prodottoinrete.com/ negli snapshot non accettano registrazioni; https://rss.hostux.net/ restituisce contenuto incongruente (non dedurre compromissione). Nessuna istanza promossa né iscrizione. |
+| Miniflux b131 | https://reader.miniflux.app/ — login estratto; https://miniflux.app/hosting.html | Hosting a pagamento; niente installazione, nessun accesso autenticato. |
+| SourceHut b158 | https://sr.ht/projects — elenco e paginazione estratti, link dalla homepage https://sourcehut.org/ | Indice dei progetti direttamente consultabile, snapshot datato. |
+
+Gli indici 4get, SearXNG, LibreTranslate, Alternative Front-Ends, Invidious, Redlib, LibRedirect, Kagi Small Web, ANSA RSS e Televideo RSS restano ammessi. Consultati https://4get.ca/instances, https://searx.space/, https://docs.libretranslate.com/community/mirrors/, https://docs.invidious.io/instances/, https://github.com/redlib-org/redlib-instances, https://github.com/libredirect/instances e https://www.televideo.rai.it/televideo/pub/rsslista.jsp. Non sono prove di funzionamento dei servizi collegati. 4get diretto https://4get.ca/ mostra il modulo ma query rappresentativa non recuperabile: non aggiunto. Peso/JS di alcuni indici riclassificato ignoto anziché dedotto.
+
+### Nuovo inserimento
+
+**Low-tech Magazine – italiano** b232 — https://solar.lowtechmagazine.com/it/ : indice e articolo https://solar.lowtechmagazine.com/it/2024/02/how-to-build-a-small-solar-power-system/ estratti in italiano. Lettura documentale riuscita; contenuti originali su tecnologie a basso consumo, longevità e risorse; complementare alla sezione Tecnologia. Il sito avvisa che può essere offline (server solare): flag rischio, non essenziale. Non attestati peso attuale e No-JS. Non copiare contenuti nel catalogo.
+
+### Altre osservazioni e candidati
+
+- Bird.makeup https://bird.makeup/ : form per handle e profilo, non soltanto progetto; profilo non richiesto, dipendenza X. FacilMap https://facilmap.org/ dichiara JS necessario. Transitous https://transitous.org/ elenca client, https://transitous.org/privacy/ descrive widget incorporato; routing non provato, conservazione provvisoria. OpenWeather https://openweathermap.org/ mostra ricerca città e sezione previsioni, dati non disponibili nello snapshot; conservazione provvisoria. Nessuna promozione di stato.
+- HRW text https://text.hrw.org/ : indice testuale recuperato, apertura articolo non riuscita; candidato, non aggiunto. CBC Lite https://lite.cbc.ca/ e International Headlines https://intlheadlines.com/ : recupero inconcludente, non aggiunti. Cartes https://cartes.app/ : interstitial anti-bot, non aggirato. Kiwix Library resta candidata, non aggiunta. Inoreader https://www.inoreader.com/ documenta login e funzioni RSS, ma non necessario affiancarlo ora a Miniflux e TheOldReader. Feedly https://feedly.com/i/welcome rinvia a portale threat intelligence, non aggiunto. Nessuna nuova alternativa video o traduzione verificata in modo adeguato. Ricerca mirata in fonti di progetto, inglese/italiano e directory specialistiche; non audit operativo dei 221 URL.
+- Checker locale: DDG Lite, Marginalia e Wiby tutti inconcludenti per DNS, non dichiarati guasti. GitHub Actions resta gate aperto.
+
+## Storico delle evidenze precedenti (r2 e cicli precedenti)
+
+Le sezioni seguenti documentano decisioni al tempo del ciclo indicato; lo stato attivo corrente è quello sopra e nel JSON. In particolare Debian Manpages, Kiwix, Organic Maps, Dillo, guida RSS-Bridge e Wttr Help sono ora archiviati.
+
+## Nuove voci r2 (3)
+
+| Voce / fonte | Valore | Limite |
+|---|---|---|
+| Televideo RSS — https://www.televideo.rai.it/televideo/pub/rsslista.jsp | Fonte pubblica italiana complementare ad ANSA RSS e Televideo solo testo; indice con sezioni economia, ultima ora, Italia, mondo | Feed individuali non provati; aggregatore necessario; peso e JS ignoti |
+| Debian Manpages — https://manpages.debian.org/ | Manuali Linux dei pacchetti in HTML, selezione per versione/comando; copre documentazione operativa assente | Snapshot 10 agosto; query e peso non provati; non aggiunto anche man7 per limitare sovrapposizione |
+| LibRedirect instances — https://github.com/libredirect/instances | Indice multi-progetto con elenco JSON per individuare alternative a frontend caduti; complemento agli indici specifici Redlib/Invidious | Non è un viewer né certifica istanze. Fallback, rischio, peso/JS ignoti; non richiede installazione per consultare il repository |
+
+## Correzioni e controesempi r2
+
+- Search My Site: il gestore descrive indice moderato di siti personali e software aperto (https://searchmysite.net/). DDG HTML dichiara ricerca senza JS (https://html.duckduckgo.com/html/); Mojeek dichiara indice indipendente e non tracking (https://www.mojeek.com/). Nessuna query collaudata o audit privacy. SearXNG https://searx.space/ è indice con metriche dichiarate, non motore diretto: peso riclassificato ignoto.
+- BreezeWiki https://breezewiki.com/ documenta i mirror e rimozione di risorse; mantenuto come proxy/fallback. RSS-Bridge https://github.com/RSS-Bridge/rss-bridge è progetto attivo nello snapshot, non prova dell'istanza bridge01; TwitterV2 https://github.com/RSS-Bridge/rss-bridge/blob/master/docs/10_Bridge_Specific/TwitterV2.md chiarisce dipendenze e token per certi contenuti, non viewer pronto. Mozhi https://github.com/searxng/searxng/blob/master/searx/settings.yml elenca più endpoint ma l'istanza salvata non era estraibile; Wikimore https://wp.dc09.ru/ inconcludente. Mantenuti come fallback, non dichiarati guasti. Textise https://www.textise.net/ ribadisce limiti anti-bot e cookie wall. CNN Lite e 68k ancora inconcludenti, non promossi né eliminati.
+- Legible News https://legiblenews.com/ (snapshot 9 agosto) e Alterslash https://alterslash.org/ documentano notizie e digest; The Brutalist Report https://brutalist.report/ mostra numerose sezioni (1776 righe estratte), non equivale a pagina leggera. Peso ignoto. Apertium https://wiki.apertium.org/wiki/Interfaces documenta app React; Wiktionary https://www.wiktionary.org/ offre più lingue, non provata ricerca No-JS. Non emersa traduzione web No-JS affidabile da promuovere.
+- Nominatim https://nominatim.openstreetmap.org/ui/search.html titolo demo senza testo nello strumento, e StartRomagna https://infobus.startromagna.it/ con ricerca fermate e geolocalizzazione opzionale: peso ignoto, mantenuti. OSM https://www.openstreetmap.org/ e RaiNews https://www.rainews.it/ confermati come fonti dirette, funzionalità non provate.
+- I restanti 15 recuperi storici sono ora documentati singolarmente nel JSON. In particolare OpenWeather https://openweathermap.org/ è orientato alle API, non una previsione diretta; Yahoo Search https://it.search.yahoo.com/ ha mostrato una schermata di consenso, TripIt https://www.tripit.com/ analoga frizione; TicketOne https://www.ticketone.it/ dichiara gran parte delle funzioni dipendente da JS. Wttr help https://wttr.in/:help documenta formati, ma PNG Rimini non estraibile. MSN Meteo inconcludente. AccuWeather, ilMeteo, Weather Underground, BlaBlaCar, Europcar, Hotels.com, Wired, MondoInTasca hanno pagine estratte, non prove di funzionalità; fonti esatte nelle rispettive evidence. Non rimuovere standard utili senza consenso/motivo.
+
+## Candidati r2 non promossi
+
+- https://www.plainews.com/about, https://intlheadlines.com/about/, https://plaintext.today/about e https://urgent.news/about: aggregatori testuali/riassunti; utilità aggiuntiva rispetto a Legible News e Brutalist non sufficientemente dimostrata; priorità alle fonti dirette e alla verifica editoriale, non moltiplicare riassunti. Ricerca esplorativa https://greycoder.com/a-list-of-text-only-new-sites/ e https://github.com/localjo/awesome-text-only-news; nessuna raccolta copiata.
+- https://man7.org/linux/man-pages/: fonte utile, ma scelta Debian Manpages per ampiezza pacchetti/versioni; https://www.rfc-editor.org/ e https://www.iana.org/domains/root/db: risorse tecniche attendibili, troppo specialistiche per questa raccolta personale generalista; https://open-meteo.com/en/docs è API interessante ma non portale leggero già pronto per uso quotidiano. Gutenberg indice italiano ancora raggiungibile dal sito principale, nessuna nuova duplicazione. MyMemory non estraibile, non reintegrato; CBC Lite e libreria Kiwix ancora da verificare. Nessun nuovo mirror Nitter, nessuna nuova estensione obbligatoria.
+
+## Stato delle decisioni precedenti (storico)
+
+### Nuove voci del primo ciclo del 13 dicembre (11)
 
 | Voce / fonte | Valore aggiunto rispetto al catalogo | Limite / classificazione prudente |
 |---|---|---|
@@ -24,14 +83,14 @@ I due originali contengono 161 e 190 URL distinti (92 in comune, 259 nell’unio
 
 Lobsters (https://lobste.rs/) era già presente: aggiornato b157, non aggiunto due volte. Il validatore ha intercettato il tentativo di duplicazione. Fonti della ricerca Dillo FOSDEM 2025 https://dillo-browser.org/fosdem-2025/ e documentazione del progetto Mwmbl; nessuna collezione o codice copiati. Miniflux già presente: confermato progetto self-host con PostgreSQL o hosting a pagamento, non reader pubblico immediato (https://miniflux.app/).
 
-## Correzioni e monitoraggio del 13 dicembre
+### Correzioni e monitoraggio del primo ciclo del 13 dicembre
 
 - **XCancel**: https://xcancel.com/ restituisce nello snapshot un avviso del gestore di sospensione fino a nuovo avviso. Il repository originale Nitter https://github.com/zedeus/nitter risulta archiviato il 9 ottobre 2026; README documenta contestazione del 24 agosto. Archiviato b074, non promossa alcuna istanza alternativa senza nuova prova. Non si può escludere una futura riapertura. ID riservato e stelle v3 inattive conservate.
 - **68k.news**, CNN Lite, CloudTube: accesso documentale inconcludente, non prova di cessazione. 68k declassato da essenziale/rete debole, peso e JS ignoti; CNN segnalato fragile. Non sostituire automaticamente con mirror. CBC Lite citato da Perkins e directory, ma endpoint bloccato allo strumento; resta candidato.
 - **Textise**: https://www.textise.net/ documenta limiti anti-bot e cookie wall. Tolto dai prioritari, JS ignoto, resta proxy pubblico. **gdir** https://gdir.telae.net/ dichiara No-JS, percorso non testato; chiarito che non è ufficiale Google, tolta etichetta essenziale. **Invidious** indice non è playback, tolta etichetta rete debole. **Foreca** https://foreca.mobi/ include icone e iframe di tracking nello snapshot, JS ignoto. Queste correzioni non derivano da misure di peso.
 - **FrogFind** dichiara DuckDuckGo come motore sottostante, non indice indipendente; Marginalia consiglia Old Search ai browser testuali. Wiby, DDG Lite, NPR, Televideo, Gutenberg, Hacker News e Old Reddit: pagine/indici recuperati, non prove funzionali. Wttr e Viaggiatreno ancora inconcludenti, restano da verificare su rete reale. Link a Quora non testato.
 - **Bird.makeup e LibMedium**: home/form recuperati (https://bird.makeup/ e https://libmedium.batsense.net/), non provati accesso upstream o conversione; fallback, niente dati privati. CCISS https://www.cciss.it/ non accessibile, ma MIT https://www.mit.gov.it/ ne documenta lo scopo stradale. Corretto nome nella candidata precedente; ora aggiunta fonte distinta della Farnesina.
-- **Recuperi 1.0**: HotelAlerts (avvisi email/SMS, eventuale piano a pagamento), FileTransfer (invio file, non testato), FlightStats (funzioni gratuite/premium), Edenred4You (account), Postal Ninja (aggregatore con JS richiesto per molte funzioni, preferire sito corriere per dati privati), forum Telefonino.net (inconcludente). Sei riesaminati documentalmente; restanti 15 da verificare. Non rimossi servizi personali standard senza motivazione.
+- **Recuperi 1.0**: HotelAlerts (avvisi email/SMS, eventuale piano a pagamento), FileTransfer (invio file, non testato), FlightStats (funzioni gratuite/premium), Edenred4You (account), Postal Ninja (aggregatore con JS richiesto per molte funzioni, preferire sito corriere per dati privati), forum Telefonino.net (inconcludente). Sei riesaminati nel primo ciclo; i restanti 15 hanno ricevuto osservazioni in r2 (non prove operative). Non rimossi servizi personali standard senza motivazione.
 - **Candidati non promossi**: RaiNews RSS https://www.rainews.it/rss (archivio indicizzato, elenco effettivo non visibile nello snapshot), libreria online Kiwix (blocco Anubis, non prova guasto), Gutenberg italiano (indice di oltre 3000 righe, già raggiungibile da Gutenberg), Ventusky (funzione cartografica sovrapposta a Meteoblue), Wikidata (complementare per dati strutturati ma non priorità per uso quotidiano), OpenBenches (utilità molto specialistica), altri frontend pubblici (istanze non verificate), utility generiche di testo (nessun vantaggio specifico sufficientemente provato). Nessun nuovo proxy login o mirror Nitter. Non dichiarare alternative No-JS senza prova.
 
 ## Decisioni consolidate del ciclo 11 dicembre (storia e riferimenti)
@@ -86,7 +145,7 @@ I due tentativi HTTP diretti su DuckDuckGo e Marginalia sono falliti nella risol
 
 ## Recuperi storici e candidati non promossi
 
-Nel ciclo precedente sono stati ripristinati 21 servizi distinti presenti solo nella 1.0 (tra cui Wired, MondoInTasca, BlaBlaCar, Europcar, Ticketone, Hotels.com, TripIt, servizi meteo, tracking, Wttr immagine/guida, FileTransfer). Si tratta di recuperi editoriali prudenti per evitare perdite di utilità, **non verificati operativamente**. Il forum con indirizzo telefonino.net viene chiamato Telefonino.net, non HDBlog. Nove URL ricondotti a endpoint equivalenti già nel catalogo (mappa completa in JSON). Gli altri 39 restano in archivio; non riaggiungere vecchi proxy/servizi account senza prova concreta. Recuperi da riesaminare, soprattutto HotelAlerts e servizi storici non documentati in questa ricerca.
+Nel ciclo precedente sono stati ripristinati 21 servizi distinti presenti solo nella 1.0 (tra cui Wired, MondoInTasca, BlaBlaCar, Europcar, Ticketone, Hotels.com, TripIt, servizi meteo, tracking, Wttr immagine/guida, FileTransfer). Si tratta di recuperi editoriali prudenti per evitare perdite di utilità, **non verificati operativamente**. Il forum con indirizzo telefonino.net viene chiamato Telefonino.net, non HDBlog. Nove URL ricondotti a endpoint equivalenti già nel catalogo (mappa completa in JSON). Gli altri 39 restano in archivio; non riaggiungere vecchi proxy/servizi account senza prova concreta. Tutti i 21 recuperi hanno ora osservazioni documentali; restano da collaudare operativamente, incluso HotelAlerts.
 
 CBC Lite: fonte di scoperta https://www.perkins.org/resource/5-free-accessible-news-apps-low-vision/ e https://github.com/localjo/awesome-text-only-news ; https://www.cbc.ca/lite/ non accessibile allo strumento. Candidato, non aggiunto. La libreria web Kiwix https://browse.library.kiwix.org/ ha restituito un blocco Anubis allo strumento: non classificare come guasto, non promuovere come No-JS; aggiunto invece il progetto/documentazione. Wikipedia mobile: link presente sul sito principale ma accesso allo strumento inconcludente; nessuna duplicazione del sito ufficiale per principio. Nitter/XCancel: non aggiungere una serie di mirror solo sulla base di liste non verificate.
 

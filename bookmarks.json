@@ -29,7 +29,7 @@
       "name": "4get – lista istanze ufficiale",
       "url": "https://4get.ca/instances",
       "category": "Ricerca – motori e privacy",
-      "description": "Usa la lista istanze invece del dominio diretto: è più flessibile quando una singola istanza è lenta, bloccata o richiede captcha.",
+      "description": "Indice delle istanze pubbliche di 4get; scegliere un gestore fidato. Non è il motore diretto.",
       "tags": [
         "4get",
         "fallback",
@@ -50,9 +50,9 @@
         "motori",
         "e"
       ],
-      "weight": "lite",
-      "javascript": "none",
-      "type": "unknown",
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "index",
       "status": "unchecked",
       "risk": true,
       "role": "fallback",
@@ -66,7 +66,19 @@
         "risk": "fragile",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://4get.ca/instances",
+          "result": "Elenco con link diretti e suggerimento JS; nessuna istanza testata."
+        }
+      ],
+      "admission": {
+        "mode": "index",
+        "date": "2026-12-13",
+        "basis": "Indice utile consultabile; destinazioni da verificare separatamente."
+      }
     },
     {
       "id": "b002",
@@ -105,7 +117,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b003",
@@ -146,7 +163,12 @@
         "risk": "fragile",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b004",
@@ -184,7 +206,19 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://html.duckduckgo.com/html/",
+          "result": "Pagina identificata come ricerca senza JS dal titolo ufficiale; modulo estratto, query non provata."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b005",
@@ -236,7 +270,12 @@
           "source": "https://lite.duckduckgo.com/",
           "result": "Snapshot modulo ricerca con redirect /lite/ recuperato; query non provata."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b006",
@@ -292,7 +331,12 @@
           "source": "https://marginalia-search.com/",
           "result": "Home recuperata: gestore raccomanda interfaccia Old Search per browser testuali. Ricerca non provata."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b007",
@@ -340,14 +384,19 @@
           "source": "https://old-search.marginalia.nu/",
           "result": "Pagina recuperata, documenta sintassi ricerca e licenza AGPL; risultati non testati."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b008",
       "name": "Mojeek – ricerca indipendente",
       "url": "https://www.mojeek.com/",
       "category": "Ricerca – motori e privacy",
-      "description": "Motore con indice proprio, utile come alternativa stabile e privacy-friendly ai proxy fragili.",
+      "description": "Motore con indice indipendente; il gestore dichiara assenza di tracking. Ricerca e prestazioni da provare.",
       "tags": [
         "affidabile",
         "com",
@@ -383,7 +432,19 @@
         "risk": "fragile",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://www.mojeek.com/",
+          "result": "Home estratta, il gestore dichiara indice indipendente e assenza di tracking; ricerca, peso e privacy non misurati."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b009",
@@ -411,7 +472,7 @@
       ],
       "weight": "lite",
       "javascript": "unknown",
-      "type": "unknown",
+      "type": "independent",
       "status": "unchecked",
       "risk": false,
       "role": "primary",
@@ -425,14 +486,26 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://searchmysite.net/",
+          "result": "Il gestore documenta indice moderato di siti personali, software aperto e assenza di pubblicità."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b010",
       "name": "SearXNG – indice istanze",
       "url": "https://searx.space/",
       "category": "Ricerca – motori e privacy",
-      "description": "Indice di istanze SearXNG: utile come metasearch privacy, meglio ancora se self-hosted o su istanza fidata.",
+      "description": "Indice SearXNG con metriche di istanze pubbliche; non è un motore di ricerca diretto. Preferire istanze fidate.",
       "tags": [
         "https",
         "indice",
@@ -448,9 +521,9 @@
         "space",
         "e"
       ],
-      "weight": "lite",
+      "weight": "unknown",
       "javascript": "unknown",
-      "type": "unknown",
+      "type": "index",
       "status": "unchecked",
       "risk": false,
       "role": "fallback",
@@ -464,7 +537,25 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://searx.space/",
+          "result": "Indice di istanze con metriche e controlli riportati dal gestore; non è il motore né una prova propria di operatività."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://searx.space/",
+          "result": "Tabella di istanze e metriche recuperata; non prova query."
+        }
+      ],
+      "admission": {
+        "mode": "index",
+        "date": "2026-12-13",
+        "basis": "Indice utile consultabile; destinazioni da verificare separatamente."
+      }
     },
     {
       "id": "b011",
@@ -509,7 +600,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b012",
@@ -563,14 +659,19 @@
           "source": "https://wiby.me/",
           "result": "Modulo e link About/Privacy recuperati; query non provata."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b013",
       "name": "BreezeWiki – Fandom leggero",
       "url": "https://breezewiki.com/",
       "category": "Reader, wiki e archivi",
-      "description": "Ancora utile per leggere Fandom senza pesantezze; se compare errore/Cloudflare, prova Phantom o Indie Wiki Buddy.",
+      "description": "Frontend Fandom che dichiara di rimuovere pubblicità e video. La home rinvia alla lista dei mirror; istanza da provare.",
       "tags": [
         "breezewiki",
         "breezewiki.com",
@@ -607,7 +708,19 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://breezewiki.com/",
+          "result": "Pagina del progetto con modulo, esempi e rimando a mirror indipendenti; lettura e peso non provati."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b014",
@@ -670,7 +783,12 @@
           "source": "https://lite.duckduckgo.com/lite/?q=site%3Aquora.com",
           "result": "Accesso documentale inconcludente, nessuna prova della query precompilata."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b015",
@@ -735,7 +853,12 @@
           "source": "https://frogfind.superglobalmegacorp.com/",
           "result": "Modulo recuperato; dichiara DuckDuckGo come motore sottostante, non è un indice indipendente."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b016",
@@ -788,7 +911,12 @@
           "source": "https://libmedium.batsense.net/",
           "result": "Home del proxy recuperata con link demo; conversione articoli non provata."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b017",
@@ -822,7 +950,7 @@
       ],
       "weight": "lite",
       "javascript": "unknown",
-      "type": "project",
+      "type": "proxy",
       "status": "unchecked",
       "risk": false,
       "role": "fallback",
@@ -836,14 +964,26 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://github.com/RSS-Bridge/rss-bridge",
+          "result": "Repository e documentazione del progetto recuperati; non prova dell’istanza pubblica bridge01."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b018",
       "name": "Textise – reader solo testo",
       "url": "https://www.textise.net/",
       "category": "Reader, wiki e archivi",
-      "description": "Reader testuale tramite proxy pubblico; alcuni siti bloccano la conversione. Non inviare URL privati o dati sensibili.",
+      "description": "Proxy di lettura testuale; il gestore segnala limiti per siti con cookie wall o protezione anti-bot. Non inviare dati privati.",
       "tags": [
         "e",
         "immagini",
@@ -893,8 +1033,19 @@
           "method": "consultazione web documentale",
           "source": "https://www.textise.net/",
           "result": "Istruzioni recuperate; il gestore segnala blocchi anti-bot e cookie wall che limitano il reader. Conversione non provata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://www.textise.net/",
+          "result": "Il gestore documenta limiti causati da consenso cookie e firewall anti-bot; conversione non provata."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b019",
@@ -956,7 +1107,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b020",
@@ -1001,7 +1157,19 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://wp.dc09.ru/",
+          "result": "Estrazione web non disponibile; non è prova di guasto. Mantenere fallback fragile, con Wikipedia diretta come alternativa."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b021",
@@ -1046,8 +1214,19 @@
           "method": "consultazione web documentale",
           "source": "https://lite.cnn.com/",
           "result": "Accesso documentale inconcludente; nessuna conferma di funzionamento su dispositivo autore."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://lite.cnn.com/",
+          "result": "Seconda consultazione non estraibile; non prova indisponibilità al browser."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b022",
@@ -1098,8 +1277,19 @@
           "method": "consultazione web documentale",
           "source": "https://68k.news/",
           "result": "Nuovo tentativo documentale inconcludente; non prova di guasto. Rimosse etichette essenziale/rete debole, resta fallback fragile."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://68k.news/",
+          "result": "Seconda consultazione non estraibile; resta fallback fragile."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b023",
@@ -1156,14 +1346,19 @@
           "source": "https://news.ycombinator.com/",
           "result": "Indice pubblico recuperato, crawl due giorni prima della consultazione."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b024",
       "name": "Legible News – news testuali",
       "url": "https://legiblenews.com/",
       "category": "Notizie e RSS – Lite",
-      "description": "Notizie quotidiane in formato minimale, senza feed pesanti: buona aggiunta alla sezione text-only.",
+      "description": "Notizie sintetiche con rimandi alle fonti. Snapshot testuale recuperato, aggiornamento corrente e peso da verificare.",
       "tags": [
         "https",
         "legible",
@@ -1185,7 +1380,7 @@
       ],
       "weight": "lite",
       "javascript": "unknown",
-      "type": "unknown",
+      "type": "independent",
       "status": "unchecked",
       "risk": false,
       "role": "primary",
@@ -1199,7 +1394,19 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://legiblenews.com/",
+          "result": "Snapshot del 9 agosto 2026 con notizie e fonti; attualità e peso non accertati."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b025",
@@ -1254,7 +1461,12 @@
           "source": "https://text.npr.org/",
           "result": "Indice Text-Only datato 6 agosto 2026; snapshot non dimostra aggiornamento odierno."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b026",
@@ -1280,7 +1492,7 @@
       ],
       "weight": "lite",
       "javascript": "unknown",
-      "type": "unknown",
+      "type": "alternative",
       "status": "unchecked",
       "risk": false,
       "role": "primary",
@@ -1294,7 +1506,19 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://alterslash.org/",
+          "result": "Digest non ufficiale con indice e discussioni estratti; il gestore seleziona commenti Slashdot, peso non misurato."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b027",
@@ -1349,14 +1573,19 @@
           "source": "https://www.televideo.rai.it/televideo/pub/solotesto.jsp",
           "result": "Pagina 100 e collegamenti tematici recuperati, inclusi meteo e viabilità; navigazione non provata."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b028",
       "name": "The Brutalist Report",
       "url": "https://brutalist.report/",
       "category": "Notizie e RSS – Lite",
-      "description": "Pagina principale: aggregatore testuale moderno e denso per notizie, tecnologia e fonti diverse.",
+      "description": "Aggregatore di titoli per argomento, con molte fonti. Preferire sezioni mirate; peso complessivo da misurare.",
       "tags": [
         "aggregatore",
         "brutalist",
@@ -1376,9 +1605,9 @@
         "e",
         "rss"
       ],
-      "weight": "lite",
+      "weight": "unknown",
       "javascript": "unknown",
-      "type": "unknown",
+      "type": "independent",
       "status": "unchecked",
       "risk": false,
       "role": "primary",
@@ -1392,7 +1621,19 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://brutalist.report/",
+          "result": "Snapshot con molte sezioni e 1776 righe estratte; testo non equivale a pagina piccola. Peso sconosciuto."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b029",
@@ -1442,7 +1683,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b030",
@@ -1497,7 +1743,12 @@
           "source": "https://www.gutenberg.org/",
           "result": "Catalogo recuperato, download non provato; pubblico dominio secondo diritto USA, verificare diritti locali."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b031",
@@ -1539,7 +1790,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b032",
@@ -1585,7 +1841,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b033",
@@ -1615,7 +1876,7 @@
       ],
       "weight": "standard",
       "javascript": "required",
-      "type": "unknown",
+      "type": "official",
       "status": "unchecked",
       "risk": false,
       "role": "fallback",
@@ -1629,7 +1890,19 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://wiki.apertium.org/wiki/Interfaces",
+          "result": "Documentazione ufficiale descrive apertium.org come app React, non soluzione No-JS."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b034",
@@ -1665,7 +1938,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b035",
@@ -1700,7 +1978,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b036",
@@ -1730,9 +2013,9 @@
         "e",
         "lingue"
       ],
-      "weight": "lite",
+      "weight": "unknown",
       "javascript": "unknown",
-      "type": "unknown",
+      "type": "index",
       "status": "unchecked",
       "risk": false,
       "role": "fallback",
@@ -1746,7 +2029,19 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://docs.libretranslate.com/community/mirrors/",
+          "result": "Pagina mirror consultabile; traduzioni non provate."
+        }
+      ],
+      "admission": {
+        "mode": "index",
+        "date": "2026-12-13",
+        "basis": "Indice utile consultabile; destinazioni da verificare separatamente."
+      }
     },
     {
       "id": "b037",
@@ -1789,7 +2084,12 @@
         "risk": "fragile",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b038",
@@ -1836,7 +2136,19 @@
         "risk": "fragile",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://github.com/searxng/searxng/blob/master/searx/settings.yml",
+          "result": "Mozhi indicato come backend alternativo con più endpoint. La pagina salvata non è risultata estraibile; nessuna prova di traduzione."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b039",
@@ -1879,7 +2191,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b040",
@@ -1931,7 +2248,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b041",
@@ -1968,7 +2290,7 @@
       ],
       "weight": "lite",
       "javascript": "none",
-      "type": "unknown",
+      "type": "official",
       "status": "unchecked",
       "risk": false,
       "role": "primary",
@@ -1982,7 +2304,19 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://www.wiktionary.org/",
+          "result": "Portale multilingue estratto con collegamenti alle edizioni, inclusa italiana. Ricerca senza JS non provata."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b042",
@@ -2025,7 +2359,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b043",
@@ -2073,7 +2412,12 @@
           "source": "https://foreca.mobi/",
           "result": "Pagina mobile recuperata con icone meteo e iframe Google Tag Manager; No-JS non verificato."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b044",
@@ -2119,7 +2463,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b045",
@@ -2157,7 +2506,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b046",
@@ -2209,7 +2563,12 @@
           "source": "https://wttr.in/rimini?lang=it&0",
           "result": "Nuovo accesso documentale inconcludente, endpoint non testato; progetto documenta formati testuali."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b047",
@@ -2250,7 +2609,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b048",
@@ -2290,7 +2654,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b049",
@@ -2334,7 +2703,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b050",
@@ -2388,7 +2762,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b051",
@@ -2433,7 +2812,19 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://facilmap.org/",
+          "result": "La pagina estratta dichiara JS necessario; navigazione mappa non provata."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b052",
@@ -2489,7 +2880,12 @@
           "source": "https://gdir.telae.net/",
           "result": "Modulo recuperato; gestore dichiara No-JS e suggerisce di specificare il Paese. Percorso non provato."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b053",
@@ -2525,7 +2921,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b054",
@@ -2566,14 +2967,19 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b055",
       "name": "Nominatim OSM – cerca luoghi",
       "url": "https://nominatim.openstreetmap.org/ui/search.html",
       "category": "Mappe e trasporti – strumenti",
-      "description": "Ricerca indirizzi e luoghi su OpenStreetMap; utile quando vuoi una ricerca più tecnica e meno pesante delle mappe complete.",
+      "description": "Demo di ricerca geografica Nominatim su dati OSM; interfaccia e peso da verificare.",
       "tags": [
         "mappe",
         "trasporti",
@@ -2607,9 +3013,9 @@
         "livello2",
         "e"
       ],
-      "weight": "lite",
+      "weight": "unknown",
       "javascript": "unknown",
-      "type": "unknown",
+      "type": "official",
       "status": "unchecked",
       "risk": false,
       "role": "primary",
@@ -2623,7 +3029,19 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://nominatim.openstreetmap.org/ui/search.html",
+          "result": "Titolo Nominatim Demo estratto, nessun contenuto leggibile nello strumento; funzione e peso non provati."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b056",
@@ -2682,7 +3100,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b057",
@@ -2724,14 +3147,19 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b058",
       "name": "StartRomagna Infobus – orari live bus",
       "url": "https://infobus.startromagna.it/",
       "category": "Mappe e trasporti – strumenti",
-      "description": "Orari in tempo reale dei bus StartRomagna: utile per fermate, linee e passaggi live nell’area servita.",
+      "description": "Orari live per fermata e Metromare. Ricerca per nome; geolocalizzazione facoltativa per fermate vicine. Peso e JS da provare.",
       "tags": [
         "bus",
         "infobus",
@@ -2754,9 +3182,9 @@
         "js",
         "affidabile"
       ],
-      "weight": "lite",
+      "weight": "unknown",
       "javascript": "unknown",
-      "type": "unknown",
+      "type": "official",
       "status": "unchecked",
       "risk": false,
       "role": "primary",
@@ -2770,14 +3198,26 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://infobus.startromagna.it/",
+          "result": "FAQ ufficiali e modulo per fermate estratti; geolocalizzazione solo per ricerca vicina, aggiornamento Metromare dichiarato ogni 30 secondi."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b059",
       "name": "Transitous – trasporto pubblico open",
       "url": "https://transitous.org/",
       "category": "Mappe e trasporti – strumenti",
-      "description": "Router comunitario per trasporto pubblico basato su dati aperti: interessante come alternativa open ai pianificatori commerciali.",
+      "description": "Routing comunitario con API aperta; il progetto documenta anche widget web. Il percorso di pianificazione diretto non è stato collaudato.",
       "tags": [
         "data",
         "e",
@@ -2817,7 +3257,19 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://transitous.org/",
+          "result": "Homepage con elenco client nello snapshot; documentazione privacy https://transitous.org/privacy/ descrive widget incorporato. Interfaccia e routing da verificare."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Interfaccia web indicata/visibile documentalmente; funzione non provata, conservazione provvisoria di voce ereditata."
+      }
     },
     {
       "id": "b060",
@@ -2855,7 +3307,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b061",
@@ -2913,7 +3370,12 @@
           "source": "https://www.viaggiatreno.it/vt_pax_internet/mobile/numero?lang=IT",
           "result": "Accesso documentale ancora inconcludente, nessuna prova del modulo."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b062",
@@ -2951,7 +3413,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b063",
@@ -2997,7 +3464,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "index",
+        "date": "2026-12-13",
+        "basis": "Indice utile consultabile; destinazioni da verificare separatamente."
+      }
     },
     {
       "id": "b065",
@@ -3053,15 +3525,26 @@
           "method": "consultazione web documentale",
           "source": "https://docs.invidious.io/instances/",
           "result": "Indice di istanze, non servizio di riproduzione; non riclassificare come opzione per rete debole."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://docs.invidious.io/instances/",
+          "result": "Indice ufficiale consultabile, riproduzione non provata."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "index",
+        "date": "2026-12-13",
+        "basis": "Indice utile consultabile; destinazioni da verificare separatamente."
+      }
     },
     {
       "id": "b066",
-      "name": "Piped – progetto e istanze",
-      "url": "https://github.com/TeamPiped/Piped",
+      "name": "Piped – indice delle istanze API",
+      "url": "https://github.com/TeamPiped/documentation/blob/main/content/docs/public-instances/index.md",
       "category": "Indici, redirector e progetti",
-      "description": "Piped è efficiente, ma richiede JavaScript: meglio come fallback, non come ultra-light puro. Frontend video/istanza instabile: YouTube e le istanze pubbliche cambiano spesso.",
+      "description": "Elenco ufficiale delle istanze API; per il frontend il progetto raccomanda piped.video. Riproduzione e disponibilità non verificate.",
       "tags": [
         "com",
         "e",
@@ -3082,30 +3565,44 @@
         "video",
         "youtube"
       ],
-      "weight": "lite",
-      "javascript": "required",
-      "type": "project",
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "index",
       "status": "unchecked",
       "risk": true,
       "role": "fallback",
       "essential": false,
       "emergency": false,
       "last_checked": null,
-      "legacy_urls": [],
+      "legacy_urls": [
+        "https://github.com/TeamPiped/Piped"
+      ],
       "legacy": {
         "level": "4",
         "status": "fallback",
         "risk": "fragile",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://github.com/TeamPiped/documentation/blob/main/content/docs/public-instances/index.md",
+          "result": "Il wiki rinvia alla lista nella documentazione; il frontend diretto mostra richiesta JS nello snapshot, riproduzione non verificata."
+        }
+      ],
+      "admission": {
+        "mode": "index",
+        "date": "2026-12-13",
+        "basis": "Indice utile consultabile; destinazioni da verificare separatamente."
+      }
     },
     {
       "id": "b067",
       "name": "Bird.makeup – segui X dal Fediverse",
       "url": "https://bird.makeup/",
       "category": "Social – frontend e fallback",
-      "description": "Ponte ActivityPub per account pubblici X; non è un viewer web classico e dipende dall’accesso upstream. Funzione non verificata.",
+      "description": "Ponte ActivityPub per account pubblici X, con modulo per aprire un profilo. Dipende da X; lettura dei profili non collaudata.",
       "tags": [
         "activitypub",
         "bird",
@@ -3148,8 +3645,19 @@
           "method": "consultazione web documentale",
           "source": "https://bird.makeup/",
           "result": "Form per profilo pubblico e ponte ActivityPub recuperati; fetch profili non provato, dipendenza da X."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://bird.makeup/",
+          "result": "Form per handle e collegamento al profilo osservati; nessun profilo richiesto."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b068",
@@ -3200,7 +3708,12 @@
         "risk": "fragile",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b069",
@@ -3252,7 +3765,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b070",
@@ -3292,7 +3810,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b071",
@@ -3344,52 +3867,12 @@
           "source": "https://old.reddit.com/",
           "result": "Indice e menu recuperati; lettura thread e requisiti JS non testati."
         }
-      ]
-    },
-    {
-      "id": "b073",
-      "name": "RSS-Bridge – bridge Twitter/X V2",
-      "url": "https://rss-bridge.github.io/rss-bridge/Bridge_Specific/TwitterV2.html",
-      "category": "Social – frontend e fallback",
-      "description": "Power-user/self-host: genera feed RSS dove configurabile, ma richiede setup e non è un semplice viewer.",
-      "tags": [
-        "bridge",
-        "fallback",
-        "feed",
-        "github",
-        "html",
-        "https",
-        "lite",
-        "livello4",
-        "lowband",
-        "poweruser",
-        "rss",
-        "selfhost",
-        "social",
-        "specific",
-        "twitter",
-        "twitterv2",
-        "x",
-        "frontend",
-        "e"
       ],
-      "weight": "lite",
-      "javascript": "unknown",
-      "type": "project",
-      "status": "unchecked",
-      "risk": true,
-      "role": "fallback",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "level": "4",
-        "status": "fallback",
-        "risk": "",
-        "source": "2.0"
-      },
-      "evidence": []
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b075",
@@ -3445,7 +3928,12 @@
           "source": "https://tube.cadence.moe/",
           "result": "Accesso documentale inconcludente, non prova guasto."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b077",
@@ -3486,7 +3974,12 @@
         "risk": "fragile",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b078",
@@ -3529,7 +4022,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b079",
@@ -3563,7 +4061,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b080",
@@ -3595,7 +4098,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b081",
@@ -3629,7 +4137,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b082",
@@ -3666,7 +4179,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b083",
@@ -3704,7 +4222,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b084",
@@ -3737,7 +4260,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b085",
@@ -3777,7 +4305,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b086",
@@ -3810,7 +4343,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b087",
@@ -3842,7 +4380,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b088",
@@ -3876,7 +4419,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b089",
@@ -3921,7 +4469,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b090",
@@ -3955,7 +4508,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b091",
@@ -3996,7 +4554,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b092",
@@ -4037,7 +4600,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b093",
@@ -4071,7 +4639,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b094",
@@ -4105,7 +4678,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b095",
@@ -4144,7 +4722,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b096",
@@ -4192,7 +4775,12 @@
         "risk": "fragile",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b097",
@@ -4227,7 +4815,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b098",
@@ -4264,7 +4857,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b099",
@@ -4301,7 +4899,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b100",
@@ -4338,7 +4941,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b101",
@@ -4378,7 +4986,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b102",
@@ -4415,7 +5028,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b103",
@@ -4453,7 +5071,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b104",
@@ -4494,7 +5117,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b105",
@@ -4530,7 +5158,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b106",
@@ -4570,7 +5203,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b107",
@@ -4608,7 +5246,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b108",
@@ -4660,7 +5303,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b109",
@@ -4697,7 +5345,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b110",
@@ -4732,7 +5385,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b111",
@@ -4768,7 +5426,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b112",
@@ -4808,7 +5471,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b113",
@@ -4844,7 +5512,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b114",
@@ -4881,7 +5554,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b115",
@@ -4934,7 +5612,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b116",
@@ -4975,7 +5658,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b117",
@@ -5013,7 +5701,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b118",
@@ -5050,7 +5743,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b119",
@@ -5088,7 +5786,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b120",
@@ -5125,7 +5828,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b121",
@@ -5167,7 +5875,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b122",
@@ -5201,7 +5914,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b123",
@@ -5235,7 +5953,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b124",
@@ -5270,14 +5993,19 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b125",
-      "name": "FreshRSS – aggregatore RSS self-host",
-      "url": "https://freshrss.org/index.html",
+      "name": "FreshRSS – elenco servizi ospitati",
+      "url": "https://freshrss.org/cloud-providers.html",
       "category": "Notizie e RSS – standard",
-      "description": "Alternativa self-host a Miniflux: aggregatore RSS/Atom leggero e personalizzabile per leggere molti siti da un’unica pagina.",
+      "description": "Elenco ufficiale di istanze pubbliche e hosting. Alcune iscrizioni sono chiuse; verificare condizioni e gestore.",
       "tags": [
         "notizie",
         "rss",
@@ -5311,23 +6039,37 @@
         "livello2",
         "e"
       ],
-      "weight": "lite",
+      "weight": "unknown",
       "javascript": "unknown",
-      "type": "project",
+      "type": "index",
       "status": "unchecked",
       "risk": false,
       "role": "fallback",
       "essential": false,
       "emergency": false,
       "last_checked": null,
-      "legacy_urls": [],
+      "legacy_urls": [
+        "https://freshrss.org/index.html"
+      ],
       "legacy": {
         "level": "2",
         "status": "fallback",
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://freshrss.org/cloud-providers.html",
+          "result": "Elenco consultabile; due istanze campionate (rss.cheredeprince.net e freshrss.prodottoinrete.com) dichiarano iscrizioni chiuse negli snapshot; rss.hostux.net restituisce contenuto incongruente. Nessuna iscrizione eseguita."
+        }
+      ],
+      "admission": {
+        "mode": "index",
+        "date": "2026-12-13",
+        "basis": "Indice utile consultabile; destinazioni da verificare separatamente."
+      }
     },
     {
       "id": "b126",
@@ -5362,7 +6104,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b127",
@@ -5399,7 +6146,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b128",
@@ -5436,7 +6188,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b129",
@@ -5470,7 +6227,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b130",
@@ -5505,14 +6267,19 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b131",
-      "name": "Miniflux – RSS minimal self-host",
-      "url": "https://miniflux.app/",
+      "name": "Miniflux – reader web ospitato",
+      "url": "https://reader.miniflux.app/",
       "category": "Notizie e RSS – standard",
-      "description": "Reader RSS/Atom/JSON Feed libero e minimalista; richiede installazione e PostgreSQL oppure hosting con account. Non è un reader pubblico pronto.",
+      "description": "Lettore RSS/Atom/JSON Feed ospitato dal progetto. Richiede account e hosting a pagamento; nessuna installazione locale.",
       "tags": [
         "e",
         "fallback",
@@ -5534,14 +6301,16 @@
       ],
       "weight": "unknown",
       "javascript": "unknown",
-      "type": "project",
+      "type": "official",
       "status": "unchecked",
       "risk": false,
       "role": "fallback",
       "essential": false,
       "emergency": false,
       "last_checked": null,
-      "legacy_urls": [],
+      "legacy_urls": [
+        "https://miniflux.app/"
+      ],
       "legacy": {
         "level": "2",
         "status": "fallback",
@@ -5554,8 +6323,19 @@
           "method": "consultazione web documentale",
           "source": "https://miniflux.app/",
           "result": "Progetto documenta installazione con PostgreSQL, alternativa hosting a pagamento. Non è un reader già disponibile senza account."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://miniflux.app/hosting.html",
+          "result": "Hosting ufficiale documentato; https://reader.miniflux.app/ mostra form login e scorciatoie nello snapshot. Nessun accesso autenticato."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b132",
@@ -5575,7 +6355,7 @@
       ],
       "weight": "standard",
       "javascript": "unknown",
-      "type": "unknown",
+      "type": "official",
       "status": "unchecked",
       "risk": false,
       "role": "primary",
@@ -5589,7 +6369,19 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://www.rainews.it/",
+          "result": "Home ufficiale estratta con sezioni editoriali e Televideo; non dimostra flusso RSS, peso o No-JS."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b133",
@@ -5623,7 +6415,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b134",
@@ -5657,7 +6454,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b135",
@@ -5692,7 +6494,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b136",
@@ -5729,7 +6536,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b137",
@@ -5764,7 +6576,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b138",
@@ -5802,7 +6619,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b139",
@@ -5838,7 +6660,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b140",
@@ -5875,7 +6702,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b141",
@@ -5911,7 +6743,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b142",
@@ -5956,7 +6793,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b143",
@@ -5994,7 +6836,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b144",
@@ -6032,7 +6879,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b145",
@@ -6087,7 +6939,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b146",
@@ -6132,7 +6989,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b147",
@@ -6187,7 +7049,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b148",
@@ -6209,7 +7076,7 @@
       ],
       "weight": "standard",
       "javascript": "unknown",
-      "type": "unknown",
+      "type": "official",
       "status": "unchecked",
       "risk": false,
       "role": "primary",
@@ -6225,7 +7092,19 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://www.openstreetmap.org/",
+          "result": "Pagina ufficiale e attribuzione licenza aperta estratte; mappe e routing non provati."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b149",
@@ -6284,7 +7163,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b150",
@@ -6320,7 +7204,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b151",
@@ -6356,7 +7245,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b152",
@@ -6417,7 +7311,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b153",
@@ -6475,7 +7374,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b154",
@@ -6511,7 +7415,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b155",
@@ -6552,7 +7461,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b156",
@@ -6596,7 +7510,12 @@
           "source": "https://www.mit.gov.it/",
           "result": "MIT identifica il CCISS come portale informazioni sulla circolazione stradale, distinto dalla Farnesina. Endpoint non accessibile allo strumento."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b157",
@@ -6643,14 +7562,19 @@
           "source": "https://lobste.rs/",
           "result": "Indice con titoli, tag e commenti recuperato; Dillo lo cita tra i siti semplici (https://dillo-browser.org/fosdem-2025/). Nessuna misura JS/traffico."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b158",
-      "name": "SourceHut – forge senza JS",
-      "url": "https://sourcehut.org/",
+      "name": "SourceHut – indice progetti pubblici",
+      "url": "https://sr.ht/projects",
       "category": "Tecnologia",
-      "description": "Forge per progetti software, mailing list, bug tracker e build: niente tracking/pubblicità e funzioni senza JavaScript.",
+      "description": "Esplora direttamente i progetti pubblici della forge SourceHut; accesso e registrazione ufficiali disponibili.",
       "tags": [
         "tecnologia",
         "sourcehut",
@@ -6679,23 +7603,37 @@
         "affidabile",
         "livello1"
       ],
-      "weight": "lite",
-      "javascript": "none",
-      "type": "unknown",
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "index",
       "status": "unchecked",
       "risk": false,
       "role": "primary",
       "essential": false,
       "emergency": false,
       "last_checked": null,
-      "legacy_urls": [],
+      "legacy_urls": [
+        "https://sourcehut.org/"
+      ],
       "legacy": {
         "level": "1",
         "status": "ok",
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://sr.ht/projects",
+          "result": "Elenco progetti e paginazione estratti; snapshot datato, navigazione interattiva non collaudata."
+        }
+      ],
+      "admission": {
+        "mode": "index",
+        "date": "2026-12-13",
+        "basis": "Indice utile consultabile; destinazioni da verificare separatamente."
+      }
     },
     {
       "id": "b159",
@@ -6729,7 +7667,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b160",
@@ -6764,7 +7707,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b161",
@@ -6797,7 +7745,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b162",
@@ -6835,7 +7788,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b163",
@@ -6870,7 +7828,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b164",
@@ -6907,7 +7870,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b165",
@@ -6940,7 +7908,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b166",
@@ -6973,7 +7946,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b167",
@@ -7011,7 +7989,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b168",
@@ -7045,7 +8028,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b169",
@@ -7077,7 +8065,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b170",
@@ -7113,7 +8106,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b171",
@@ -7146,7 +8144,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b172",
@@ -7180,7 +8183,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b173",
@@ -7212,7 +8220,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b174",
@@ -7245,7 +8258,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b175",
@@ -7279,7 +8297,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b176",
@@ -7315,7 +8338,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b177",
@@ -7350,7 +8378,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b178",
@@ -7386,7 +8419,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b179",
@@ -7421,7 +8459,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b180",
@@ -7456,7 +8499,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b181",
@@ -7494,7 +8542,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b182",
@@ -7529,7 +8582,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b183",
@@ -7565,7 +8623,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b184",
@@ -7600,7 +8663,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b185",
@@ -7635,7 +8703,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b186",
@@ -7670,7 +8743,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b187",
@@ -7707,7 +8785,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b188",
@@ -7741,7 +8824,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b189",
@@ -7773,7 +8861,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b190",
@@ -7806,7 +8899,12 @@
         "risk": "",
         "source": "2.0"
       },
-      "evidence": []
+      "evidence": [],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b191",
@@ -7828,40 +8926,30 @@
       "legacy": {
         "source": "1.0 recuperato"
       },
-      "evidence": []
-    },
-    {
-      "id": "b192",
-      "name": "Wttr – Help",
-      "url": "https://wttr.in/:help",
-      "category": "Meteo",
-      "description": "Formato immagine o pagina di guida documentati dal progetto wttr.in; endpoint non verificato.",
-      "tags": [],
-      "weight": "unknown",
-      "javascript": "unknown",
-      "type": "independent",
-      "status": "unchecked",
-      "risk": false,
-      "role": "primary",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "source": "1.0 recuperato"
-      },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://wttr.in/:help",
+          "result": "Formato PNG documentato; URL Rimini non accessibile allo strumento, nessuna misura del peso."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b193",
       "name": "OpenWeatherMap",
       "url": "https://openweathermap.org/",
       "category": "Meteo",
-      "description": "Recuperato dalla raccolta originale; funzionalità da verificare.",
+      "description": "Portale API meteo con sezione previsioni e campo ricerca città; risultati non collaudati. Per previsioni immediate preferire wttr o un sito meteo.",
       "tags": [],
       "weight": "standard",
       "javascript": "unknown",
-      "type": "unknown",
+      "type": "official",
       "status": "unchecked",
       "risk": false,
       "role": "primary",
@@ -7872,7 +8960,25 @@
       "legacy": {
         "source": "1.0 recuperato"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://openweathermap.org/",
+          "result": "Home attuale dedicata soprattutto ad API meteo, documentazione e piani; non un accesso testuale alle previsioni."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://openweathermap.org/",
+          "result": "Campo ricerca città e sezione previsioni nello snapshot; dati non disponibili per giorno mostrato, mappa in caricamento. Nessuna query collaudata."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Interfaccia web indicata/visibile documentalmente; funzione non provata, conservazione provvisoria di voce ereditata."
+      }
     },
     {
       "id": "b194",
@@ -7901,7 +9007,12 @@
           "source": "https://filetransfer.io/",
           "result": "Pagina del servizio recuperata; upload non effettuato."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b195",
@@ -7923,7 +9034,19 @@
       "legacy": {
         "source": "1.0 recuperato"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://www.accuweather.com/",
+          "result": "Home recuperata con previsioni e radar; resta standard."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b196",
@@ -7945,7 +9068,19 @@
       "legacy": {
         "source": "1.0 recuperato"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://www.ilmeteo.it/",
+          "result": "Home e navigazione previsioni italiane estratte; funzioni non provate."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b197",
@@ -7967,7 +9102,19 @@
       "legacy": {
         "source": "1.0 recuperato"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://www.msn.com/it-it/meteo",
+          "result": "Pagina non accessibile allo strumento; nessuna prova di guasto."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b198",
@@ -7989,18 +9136,30 @@
       "legacy": {
         "source": "1.0 recuperato"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://www.wunderground.com/",
+          "result": "Home estratta con rete stazioni, radar e dati storici."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b199",
       "name": "Yahoo Search",
       "url": "https://it.search.yahoo.com/",
       "category": "Ricerca – motori e privacy",
-      "description": "Recuperato dalla raccolta originale; funzionalità da verificare.",
+      "description": "Motore standard; nella consultazione web compare prima una schermata di consenso cookie.",
       "tags": [],
       "weight": "standard",
       "javascript": "unknown",
-      "type": "unknown",
+      "type": "official",
       "status": "unchecked",
       "risk": false,
       "role": "primary",
@@ -8011,7 +9170,19 @@
       "legacy": {
         "source": "1.0 recuperato"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://it.search.yahoo.com/",
+          "result": "Snapshot di redirect verso consenso Yahoo; ricerca non provata, frizione per rete debole."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b200",
@@ -8033,7 +9204,19 @@
       "legacy": {
         "source": "1.0 recuperato"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://www.blablacar.it/",
+          "result": "Home ufficiale con ricerca autobus e passaggi; nessuna prenotazione provata."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b201",
@@ -8062,7 +9245,12 @@
           "source": "https://edenred4you.it/",
           "result": "Redirect a registrazione, area login e privacy policy; nessuna autenticazione."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b202",
@@ -8084,7 +9272,19 @@
       "legacy": {
         "source": "1.0 recuperato"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://www.europcar.com/",
+          "result": "Redirect dello strumento alla localizzazione en-us; offerte noleggio estratte, non testata geolocalizzazione italiana."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b203",
@@ -8113,7 +9313,12 @@
           "source": "https://www.flightstats.com/",
           "result": "Redirect /v2; modulo ricerca volo e distinzione funzioni gratuite/premium recuperati."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b204",
@@ -8142,7 +9347,12 @@
           "source": "https://www.hotelalerts.app/",
           "result": "Pagina servizio recuperata, avvisi email/SMS e piano gratuito con upgrade dichiarati; nessun ordine o registrazione."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b205",
@@ -8164,7 +9374,19 @@
       "legacy": {
         "source": "1.0 recuperato"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://it.hotels.com/",
+          "result": "Home italiana e ricerca alloggi estratte, nessuna prenotazione provata."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b206",
@@ -8186,18 +9408,30 @@
       "legacy": {
         "source": "1.0 recuperato"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://mondointasca.it/",
+          "result": "Snapshot agosto 2026 con sezioni editoriali su turismo e cultura; non verificato aggiornamento corrente."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b207",
       "name": "Ticketone",
       "url": "https://www.ticketone.it/",
       "category": "Intrattenimento",
-      "description": "Recuperato dalla raccolta originale; funzionalità da verificare.",
+      "description": "Biglietteria eventi ufficiale. La pagina dichiara JS necessario per gran parte delle funzioni.",
       "tags": [],
       "weight": "standard",
-      "javascript": "unknown",
-      "type": "unknown",
+      "javascript": "required",
+      "type": "official",
       "status": "unchecked",
       "risk": false,
       "role": "primary",
@@ -8208,14 +9442,26 @@
       "legacy": {
         "source": "1.0 recuperato"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://www.ticketone.it/",
+          "result": "Pagina dichiara che la maggior parte delle funzioni richiede JS; nessun acquisto provato."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b208",
       "name": "TripIt",
       "url": "https://www.tripit.com/",
       "category": "Viaggi, turismo e trasporti",
-      "description": "Recuperato dalla raccolta originale; funzionalità da verificare.",
+      "description": "Organizzazione di itinerari; la consultazione web ha incontrato una schermata cookie. Non inserire dati personali su proxy.",
       "tags": [],
       "weight": "standard",
       "javascript": "unknown",
@@ -8230,7 +9476,19 @@
       "legacy": {
         "source": "1.0 recuperato"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://www.tripit.com/",
+          "result": "Snapshot limitato da schermata di consenso cookie; itinerari non provati."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b209",
@@ -8259,7 +9517,12 @@
           "source": "https://forum.telefonino.net/",
           "result": "Accesso documentale inconcludente; mantenuto per continuità, da ricontrollare."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b210",
@@ -8281,7 +9544,19 @@
       "legacy": {
         "source": "1.0 recuperato"
       },
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://www.wired.it/",
+          "result": "Home e sezioni editoriali italiane estratte; nessuna misura o test funzionale."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b211",
@@ -8310,7 +9585,12 @@
           "source": "https://postal.ninja/",
           "result": "Home dichiara che molte funzioni non vanno senza JS; tracking non provato."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b212",
@@ -8339,7 +9619,12 @@
           "source": "https://it.wikipedia.org/",
           "result": "Pagina o repository documentato; nessun test HTTP diretto, funzionale o No-JS."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b213",
@@ -8368,7 +9653,12 @@
           "source": "https://www.arpae.it/it/temi-ambientali/meteo/previsioni-meteo/previsioni-meteo-regionali/previsioni-regionali",
           "result": "Pagina o repository documentato; nessun test HTTP diretto, funzionale o No-JS."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b214",
@@ -8397,7 +9687,12 @@
           "source": "https://mappe.protezionecivile.gov.it/it/mappe-rischi/bollettino-di-criticita/",
           "result": "Pagina o repository documentato; nessun test HTTP diretto, funzionale o No-JS."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b215",
@@ -8427,42 +9722,19 @@
           "method": "consultazione web documentale",
           "source": "https://github.com/redlib-org/redlib-instances",
           "result": "Pagina o repository documentato; nessun test HTTP diretto, funzionale o No-JS."
-        }
-      ]
-    },
-    {
-      "id": "b216",
-      "name": "Kiwix – preparare letture offline",
-      "url": "https://kiwix.org/en/about/",
-      "category": "Libri / Lettura offline",
-      "description": "Progetto per consultare archivi ZIM offline; occorre scaricare in anticipo gli archivi e usare un lettore compatibile. I download possono essere grandi.",
-      "tags": [
-        "wikipedia",
-        "zim",
-        "offline",
-        "archivi"
-      ],
-      "weight": "unknown",
-      "javascript": "unknown",
-      "type": "project",
-      "status": "unchecked",
-      "risk": false,
-      "role": "primary",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "source": "nuovo 2026-12-11"
-      },
-      "evidence": [
+        },
         {
-          "date": "2026-12-11",
-          "method": "documentazione progetto",
-          "source": "https://get.kiwix.org/en/solutions/applications/kiwix-reader/",
-          "result": "Lettore ZIM documentato; nessun download o test del lettore."
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://github.com/redlib-org/redlib-instances",
+          "result": "Repository dell’elenco consultabile, nessuna istanza provata."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "index",
+        "date": "2026-12-13",
+        "basis": "Indice utile consultabile; destinazioni da verificare separatamente."
+      }
     },
     {
       "id": "b217",
@@ -8498,7 +9770,12 @@
           "source": "https://mwmbl.org/",
           "result": "Home con campo di ricerca e dichiarazione del progetto recuperata; query non provata."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b218",
@@ -8532,7 +9809,12 @@
           "source": "https://blog.kagi.com/small-web",
           "result": "Il progetto documenta sito e feed RSS; interfaccia recuperata da kagi.com/smallweb/, peso e JS non misurati."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "index",
+        "date": "2026-12-13",
+        "basis": "Indice utile consultabile; destinazioni da verificare separatamente."
+      }
     },
     {
       "id": "b219",
@@ -8567,7 +9849,12 @@
           "source": "https://www.dict.org/",
           "result": "Redirect al modulo /bin/Dict, campo ricerca e selettori recuperati; nessuna interrogazione effettuata."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b220",
@@ -8604,7 +9891,12 @@
           "source": "https://liberliber.it/",
           "result": "Catalogo, sezioni opere, EPUB e licenze recuperati; download non provati."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b222",
@@ -8640,7 +9932,12 @@
           "source": "https://www.ansa.it/sito/static/ansa_rss.html",
           "result": "Elenco indicizzato e condizioni di uso documentate; pagina con consent wall nello snapshot. Nessun feed testato."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "index",
+        "date": "2026-12-13",
+        "basis": "Indice utile consultabile; destinazioni da verificare separatamente."
+      }
     },
     {
       "id": "b223",
@@ -8675,7 +9972,12 @@
           "source": "https://terremoti.ingv.it/",
           "result": "Tabella eventi e link di esportazione Text/Atom recuperati; aggiornamento attuale e export non provati."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b224",
@@ -8711,80 +10013,12 @@
           "source": "https://www.rfi.it/it/news-e-media/infomobilita.html",
           "result": "Pagina istituzionale recuperata; markup di tracking osservato, non misurata banda."
         }
-      ]
-    },
-    {
-      "id": "b225",
-      "name": "Organic Maps – mappe offline",
-      "url": "https://organicmaps.app/",
-      "category": "Mappe e trasporti – strumenti",
-      "description": "Progetto di navigazione libera basata su OSM. Richiede installazione e download anticipato delle mappe; non è navigazione web offline.",
-      "tags": [
-        "osm",
-        "foss",
-        "gps",
-        "mappe",
-        "escursioni",
-        "bici",
-        "offline"
       ],
-      "weight": "unknown",
-      "javascript": "unknown",
-      "type": "project",
-      "status": "unchecked",
-      "risk": false,
-      "role": "primary",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "source": "curatela-20261213"
-      },
-      "evidence": [
-        {
-          "date": "2026-12-13",
-          "method": "consultazione web documentale",
-          "source": "https://organicmaps.app/",
-          "result": "Il progetto documenta ricerca e navigazione offline, import/export GPX e mappe scaricabili; app non testata."
-        }
-      ]
-    },
-    {
-      "id": "b226",
-      "name": "Dillo – browser per hardware limitato",
-      "url": "https://dillo-browser.org/",
-      "category": "Indici, redirector e progetti",
-      "description": "Progetto di browser grafico libero e compatto per dispositivi modesti. Supporto a file locali e HTTPS dichiarato; richiede installazione, non è un frontend web.",
-      "tags": [
-        "retrocomputing",
-        "foss",
-        "browser",
-        "vintage",
-        "small",
-        "web"
-      ],
-      "weight": "unknown",
-      "javascript": "unknown",
-      "type": "project",
-      "status": "unchecked",
-      "risk": false,
-      "role": "primary",
-      "essential": false,
-      "emergency": false,
-      "last_checked": null,
-      "legacy_urls": [],
-      "legacy": {
-        "source": "curatela-20261213"
-      },
-      "evidence": [
-        {
-          "date": "2026-12-13",
-          "method": "consultazione web documentale",
-          "source": "https://dillo-browser.org/",
-          "result": "Pagina ufficiale documenta obiettivi e piattaforme, repository migrato a server proprio; non installato."
-        }
-      ]
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b227",
@@ -8819,7 +10053,12 @@
           "source": "https://it.wikivoyage.org/wiki/Pagina_principale",
           "result": "Home, indice guida e ricerca recuperati; non misurato peso."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     },
     {
       "id": "b228",
@@ -8854,7 +10093,145 @@
           "source": "https://www.esteri.it/it/unita_crisi/",
           "result": "Ministero conferma il portale; pagina diretta recuperata senza testo estraibile. Funzione e accessibilità da provare."
         }
-      ]
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
+    },
+    {
+      "id": "b229",
+      "name": "Televideo – indice feed RSS",
+      "url": "https://www.televideo.rai.it/televideo/pub/rsslista.jsp",
+      "category": "Notizie e RSS – Lite",
+      "description": "Elenco ufficiale dei feed per ultima ora, Italia, mondo, economia e altre sezioni. Serve un aggregatore; feed da provare.",
+      "tags": [
+        "rss",
+        "rai",
+        "notizie italiane",
+        "economia",
+        "ultimora"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "index",
+      "status": "unchecked",
+      "risk": false,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "2026-12-13-r2"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://www.televideo.rai.it/televideo/pub/rsslista.jsp",
+          "result": "Indice e sezioni RSS effettivamente estratti; disponibilità dei singoli feed non verificata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://www.televideo.rai.it/televideo/pub/rsslista.jsp",
+          "result": "Pagina di indice recuperata, feed non testati."
+        }
+      ],
+      "admission": {
+        "mode": "index",
+        "date": "2026-12-13",
+        "basis": "Indice utile consultabile; destinazioni da verificare separatamente."
+      }
+    },
+    {
+      "id": "b231",
+      "name": "LibRedirect – indice delle istanze",
+      "url": "https://github.com/libredirect/instances",
+      "category": "Indici, redirector e progetti",
+      "description": "Elenco multi-progetto di istanze alternative mantenuto per LibRedirect. Utile per scoprire sostituti, non garantisce operatività o privacy.",
+      "tags": [
+        "frontend",
+        "istanze",
+        "foss",
+        "proxy",
+        "redlib",
+        "mozhi"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "index",
+      "status": "unchecked",
+      "risk": true,
+      "role": "fallback",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "2026-12-13-r2"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale, snapshot (non test funzionale)",
+          "source": "https://github.com/libredirect/instances",
+          "result": "Repository ufficiale indica lista automatizzata in JSON; non è un viewer, nessuna singola istanza collaudata."
+        },
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://github.com/libredirect/instances",
+          "result": "Repository dell’indice consultabile; operatività delle istanze non provata."
+        }
+      ],
+      "admission": {
+        "mode": "index",
+        "date": "2026-12-13",
+        "basis": "Indice utile consultabile; destinazioni da verificare separatamente."
+      }
+    },
+    {
+      "id": "b232",
+      "name": "Low-tech Magazine – italiano",
+      "url": "https://solar.lowtechmagazine.com/it/",
+      "category": "Tecnologia",
+      "description": "Rivista indipendente su tecnologie a basso consumo, energia e durata. Server solare: può essere offline; articoli in italiano.",
+      "tags": [
+        "low tech",
+        "permacomputing",
+        "energia",
+        "rss",
+        "italiano"
+      ],
+      "weight": "unknown",
+      "javascript": "unknown",
+      "type": "independent",
+      "status": "unchecked",
+      "risk": true,
+      "role": "primary",
+      "essential": false,
+      "emergency": false,
+      "last_checked": null,
+      "legacy_urls": [],
+      "legacy": {
+        "source": "r4"
+      },
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "method": "consultazione web documentale (snapshot, non test funzionale)",
+          "source": "https://solar.lowtechmagazine.com/it/",
+          "result": "Indice italiano e articolo https://solar.lowtechmagazine.com/it/2024/02/how-to-build-a-small-solar-power-system/ estratti; lettura documentale riuscita, snapshot datati; nessun benchmark o prova No-JS. Il sito avvisa che può andare offline."
+        }
+      ],
+      "admission": {
+        "mode": "direct",
+        "date": "2026-12-13",
+        "basis": "Destinazione intesa per la funzione descritta; operatività non attestata dal riesame strutturale."
+      }
     }
   ]
 }

@@ -355,9 +355,9 @@
     "name": "Wttr – Help",
     "url": "https://wttr.in/:help",
     "category": "Meteo – Text based",
-    "decision": "restored",
-    "target_id": "b192",
-    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento."
+    "decision": "archived",
+    "target_id": null,
+    "reason": "Servizio storico distinto e utile; ripristinato senza attestare funzionamento. Revisione r4: Guida alle opzioni wttr, non previsione né indice di servizi; restano i due endpoint Rimini."
   },
   {
     "name": "Foreca Mobile",

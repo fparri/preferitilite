@@ -21,9 +21,9 @@ with sync_playwright() as pw:
  page.locator('#q').fill('motori wiby');assert page.locator('#catalog li:visible').count()==1
  page.locator('#q').fill('credit agricole');assert page.locator('#catalog li:visible').count()==1
  page.locator('#q').fill('zzzznonexistent');assert page.locator('#empty').is_visible() and page.locator('#open').is_disabled()
- page.locator('#reset').click();assert page.locator('#catalog li:visible').count()==n
+ page.locator('header a[href="#indice"]').click();assert page.locator('#indice').is_visible() and page.locator('#catalog li:visible').count()==n;page.locator('#q').fill('wiby');page.locator('#catalog section:visible a[href="#top"]').click();assert page.locator('#indice').is_visible() and page.locator('#catalog li:visible').count()==n;page.locator('#reset').click();assert page.locator('#catalog li:visible').count()==n
  page.locator('#filter').select_option('nojs');assert page.locator('#catalog li:visible').count()==page.locator('#catalog li[data-f~="none"]').count()
- page.locator('#reset').click();page.locator('#catalog li .star').first.click();page.locator('#filter').select_option('favorites');assert page.locator('#catalog li:visible').count()==1
+ page.locator('#reset').click();page.locator('#filter').select_option('lite');assert page.locator('#catalog li:visible').count()==page.locator('#catalog li[data-f~="lite"], #catalog li[data-f~="ultralite"]').count();page.locator('#reset').click();page.locator('#catalog li .star').first.click();page.locator('#filter').select_option('favorites');assert page.locator('#catalog li:visible').count()==1
  (navigate(page) if a.embedded else page.reload());page.locator('#filter').select_option('favorites');assert page.locator('#catalog li:visible').count()==1
  page.locator('summary').click();page.locator('#export').click();data=json.loads(page.locator('#backup').input_value());assert len(data['ids'])==1
  page.locator('#backup').fill('{oops');page.locator('#import').click();assert 'non valido' in page.locator('#storage').inner_text();assert page.locator('#catalog li:visible').count()==1
@@ -31,11 +31,24 @@ with sync_playwright() as pw:
  page.locator('#backup').fill(json.dumps({'https://farside.link/redlib/':1,'https://farside.link/':1}));page.locator('#import').click();assert page.locator('#catalog li:visible').count()==3;assert 'non riconosciute: 1' in page.locator('#storage').text_content()
  page.locator('#backup').fill(json.dumps({'version':1,'ids':['b074']}));page.locator('#import').click();assert page.locator('#catalog li:visible').count()==3;assert 'ID inattivi conservati: 1' in page.locator('#storage').text_content();page.locator('#export').click();assert 'b074' in json.loads(page.locator('#backup').input_value())['ids']
  (navigate(page) if a.embedded else page.reload());page.locator('summary').click();page.locator('#export').click();assert 'b074' in json.loads(page.locator('#backup').input_value())['ids']
+ page.locator('#backup').fill(json.dumps({'version':1,'ids':['b230']}));page.locator('#import').click();page.locator('#export').click();assert 'b230' in json.loads(page.locator('#backup').input_value())['ids'];assert page.locator('#b230').count()==0
+ # Import/export must round-trip even for valid inactive IDs of maximum length.
+ long_ids=['future-'+str(i).zfill(4)+'-'+'a'*52 for i in range(1100)]
+ page.locator('#backup').fill(json.dumps({'version':1,'ids':long_ids}));page.locator('#import').click();assert 'non valido' not in page.locator('#storage').text_content();page.locator('#export').click();large=page.locator('#backup').input_value();assert len(large)>65536
+ page.locator('#import').click();assert 'non valido' not in page.locator('#storage').text_content();assert set(long_ids)<=set(json.loads(large)['ids'])
  assert not errors,errors;assert not any(u!=url and u.startswith(('https:','http:')) for u in requests),requests
  no=browser.new_page(java_script_enabled=False);navigate(no);assert not no.locator('#controls').is_visible();assert no.locator('#catalog li:visible').count()==n;assert no.locator('.star').count()==0
  navigate(no,lite=True);assert no.locator('section li:visible').count()==n;assert no.locator('script').count()==0
  denied=browser.new_page();denied.add_init_script("Object.defineProperty(window,'localStorage',{get:function(){throw Error('denied')}})");navigate(denied,deny=True);denied.locator('#catalog .star').first.click();assert denied.locator('#catalog .star').first.get_attribute('aria-pressed')=='true';assert 'temporanee' in denied.locator('#storage').text_content()
  # Legacy migration on same file origin (cannot read storage of another file).
  mig=browser.new_page();navigate(mig);mig.evaluate("localStorage.clear();localStorage.setItem('preferiti-lowband-stars',JSON.stringify({'https://4get.ca/instances':1}))");(navigate(mig) if a.embedded else mig.reload());mig.locator('#filter').select_option('favorites');assert mig.locator('#catalog li:visible').count()==1
- print('PASS: '+('embedded fixture (storage mocked)' if a.embedded else 'real navigation')+'; Chromium',browser.version,'; links',n,'; multiword/accent search, filters, empty/reset, stars/reload, export/import, no-JS, denied storage, legacy migration, 320px, no remote requests')
+ # Explicit schema regression: no active ultralite item is needed to exercise the filter.
+ import sys,copy
+ sys.path.insert(0,str(Path(__file__).resolve().parents[1]));import build
+ fixture=copy.deepcopy(build.load());fixture['items'][0]['weight']='ultralite'
+ ultra=browser.new_page();ultra.set_content(build.render(fixture));ultra.locator('#filter').select_option('lite');assert ultra.locator('#'+fixture['items'][0]['id']).is_visible();ultra.close()
+ # CSS-less directory and high text scale / dark / print: limited structural checks, not WCAG certification.
+ navigate(no);no.evaluate("document.querySelectorAll('style').forEach(x=>x.remove())");assert no.locator('section li:visible').count()==n and not no.locator('#controls').is_visible()
+ visual=browser.new_page(viewport={'width':320,'height':568},color_scheme='dark');navigate(visual);visual.evaluate("document.documentElement.style.fontSize='200%'");assert visual.evaluate('document.documentElement.scrollWidth <= innerWidth');visual.emulate_media(media='print');assert not visual.locator('#controls').is_visible();visual.close()
+ print('PASS: '+('embedded fixture (storage mocked)' if a.embedded else 'real navigation')+'; Chromium',browser.version,'; links',n,'; multiword/accent search, filters, empty/reset, stars/reload, export/import, no-JS, denied storage, legacy migration, 320px, no remote requests; index/reset, ultralite fixture, large backup, dark/200%/print, CSS-less')
  browser.close()

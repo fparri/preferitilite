@@ -11,7 +11,7 @@ def load():
 def valid_url(url,https=True):
     if not isinstance(url,str) or re.search(r'[\s\x00-\x1f\x7f\\]',url): return False
     try:
-        u=urlsplit(url); return u.scheme in (('https',) if https else ('http','https')) and bool(u.hostname) and not u.username and not u.password and u.port in (None,80,443)
+        u=urlsplit(url); return u.scheme in (('https',) if https else ('http','https')) and bool(u.hostname) and u.username is None and u.password is None and u.port in (None,443 if u.scheme=='https' else 80)
     except ValueError: return False
 
 def validate(data):
@@ -22,6 +22,10 @@ def validate(data):
         if not re.fullmatch(r'[a-z][a-z0-9-]{1,63}',r['id']) or r['id'] in ids: raise ValueError('ID '+r['id'])
         if not valid_url(r['url']) or r['url'] in urls: raise ValueError('URL '+r['url'])
         if r['category'] not in cats: raise ValueError('Categoria')
+        # Editorial admission is explicit, not inferred from URL or HTTP status.
+        a=r.get('admission')
+        if not isinstance(a,dict) or a.get('mode') not in ('direct','index') or not isinstance(a.get('basis'),str) or not a['basis'].strip() or not isinstance(a.get('date'),str) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}',a['date']): raise ValueError('Ammissione non documentata: '+r['id'])
+        if r['type']=='project' or (r['type']=='index') != (a['mode']=='index') or r['status']=='retired': raise ValueError('Voce non ammissibile: '+r['id'])
         for k,opts in {'weight':('ultralite','lite','standard','heavy','unknown'),'javascript':('none','optional','required','unknown'),'type':('official','independent','alternative','proxy','redirector','index','project','unknown'),'status':('unchecked','ok','degraded','unreachable','retired'),'role':('primary','fallback')}.items():
             if r[k] not in opts: raise ValueError(k)
         for k in ('essential','emergency','risk'):
@@ -39,10 +43,10 @@ def validate(data):
     return data
 
 def validate_retired(data, retired):
-    active={r['id'] for r in data['items']}; seen=set()
+    active={r['id'] for r in data['items']}; urls={r['url'] for r in data['items']}; seen=set()
     for entry in retired:
         r=entry['record']; i=r['id']
-        if i in active or i in seen: raise ValueError('ID archiviato riutilizzato: '+i)
+        if i in active or i in seen or r['url'] in urls: raise ValueError('Record archiviato riutilizzato: '+i)
         if r['status']!='retired' or not r['evidence'] or not entry['reason']: raise ValueError('Archivio senza motivazione: '+i)
         seen.add(i)
 
